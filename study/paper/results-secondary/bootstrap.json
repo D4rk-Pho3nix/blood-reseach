@@ -1,0 +1,32 @@
+{
+ "prostate": {
+  "difference": 0.10526576086956521,
+  "interval": [
+   0.08780895852227233,
+   0.12383701049662446
+  ],
+  "replicates": 2000,
+  "distinct_cancers": 9734,
+  "distinct_controls": 230
+ },
+ "bone_soft_tissue": {
+  "difference": 0.012103897849462364,
+  "interval": [
+   0.006438220003816093,
+   0.017956849060496573
+  ],
+  "replicates": 2000,
+  "distinct_cancers": 9717,
+  "distinct_controls": 279
+ },
+ "breast_ovary": {
+  "difference": 0.008960381355932204,
+  "interval": [
+   -0.0009543059171757091,
+   0.021376168574218642
+  ],
+  "replicates": 2000,
+  "distinct_cancers": 9818,
+  "distinct_controls": 59
+ }
+}

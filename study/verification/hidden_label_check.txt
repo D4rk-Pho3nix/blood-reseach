@@ -1,0 +1,17 @@
+chips with a printed hospital label 5365 conflicts 0
+GSE211692 labels [('no cancer', 5643), ('lung cancer', 1699), ('colorectal cancer', 1596), ('gastric cancer', 1418), ('prostate cancer', 1027), ('pancreatic cancer', 851), ('breast cancer', 675), ('esophageal squamous cell cancer', 566), ('biliary tract cancer', 402), ('ovarian cancer', 400), ('bladder cancer', 399), ('hepatocellular cancer', 348), ('benign disease in the bone and soft tissue', 313), ('bone and soft tissue sarcomas', 299), ('intraparenchymal brain tumors', 241), ('benign disease in the prostate', 230), ('benign disease in the breast', 31), ('benign disease in the ovary', 28), ('extraparenchymal brain tumor and benign disease in the brain', 24)]
+   breast cancer {'not linked': 673, 'cancer hospital': 2}
+   benign disease in the breast {'cancer hospital': 31}
+   no cancer {'geriatrics': 2569, 'not linked': 1102, 'Yokohama': 1972}
+   extraparenchymal brain tumor and benign disease in the brain {'not linked': 11, 'cancer hospital': 13}
+   benign disease in the ovary {'cancer hospital': 28}
+   benign disease in the prostate {'cancer hospital': 230}
+   benign disease in the bone and soft tissue {'cancer hospital': 279, 'not linked': 34}
+GSE137140 controls (label, linked hospital, GSE211692 label)
+   ('Non-cancer control', 'Yokohama', 'no cancer') 1971
+   ('Non-cancer control', 'cancer hospital', 'benign disease in the prostate') 93
+   ('Non-cancer control', 'cancer hospital', 'benign disease in the bone and soft tissue') 65
+   ('Non-cancer control', 'cancer hospital', 'benign disease in the breast') 29
+   ('Non-cancer control', 'cancer hospital', 'absent from GSE211692') 10
+   ('Non-cancer control', 'not linked', 'absent from GSE211692') 9
+   ('Non-cancer control', 'cancer hospital', 'breast cancer') 1

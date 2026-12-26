@@ -1,0 +1,10 @@
+true repeat pairs 4349 lowest similarity 0.9833
+different-chip pairs above 0.9: 56207 highest 0.96551
+  threshold 0.95: recall 1.0000 precision 0.9590 false links 186
+  threshold 0.97: recall 1.0000 precision 1.0000 false links 0
+  threshold 0.98: recall 1.0000 precision 1.0000 false links 0
+  threshold 0.985: recall 0.9998 precision 1.0000 false links 0
+  threshold 0.99: recall 0.9995 precision 1.0000 false links 0
+  threshold 0.995: recall 0.9989 precision 1.0000 false links 0
+  threshold 0.999: recall 0.9979 precision 1.0000 false links 0
+hospital label known in both sets 1028 agree 1028 {('Yokohama', 'Yokohama'): 505, ('geriatrics', 'geriatrics'): 313, ('cancer hospital', 'cancer hospital'): 210}

@@ -1,0 +1,9 @@
+{
+ "balanced_accuracy": 0.499,
+ "sensitivity": 0.998,
+ "specificity": 0.0,
+ "specificity_outside": 0.978,
+ "auc": 0.4429745762711865,
+ "brier": 0.030544170669330937,
+ "calibration_slope": -2.078481379519537
+}

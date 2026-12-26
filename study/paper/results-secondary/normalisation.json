@@ -1,0 +1,266 @@
+{
+ "distribution": {
+  "shared_microRNAs": 2552,
+  "GSE59856_samples_without_blanks": 396,
+  "oesophagus": {
+   "forward": {
+    "cancers": {
+     "called_cancer": 555,
+     "total": 566,
+     "share": 0.980565371024735,
+     "interval": [
+      0.9654926218149472,
+      0.9902593590536939
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_hospital": {
+     "called_cancer": 155,
+     "total": 568,
+     "share": 0.272887323943662,
+     "interval": [
+      0.2366367729014501,
+      0.3115191303031558
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 79,
+     "total": 4541,
+     "share": 0.017397049108125964,
+     "interval": [
+      0.013796978756691329,
+      0.021635331899337792
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reverse": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 23,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.14818512891522437
+     ],
+     "left_out_blank": 0
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 122,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.029784160061428706
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reading": "the shape of the value distribution does not explain the missed cancers"
+  },
+  "liver": {
+   "forward": {
+    "cancers": {
+     "called_cancer": 322,
+     "total": 348,
+     "share": 0.9252873563218391,
+     "interval": [
+      0.8924434652574461,
+      0.9506172573075947
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_hospital": {
+     "called_cancer": 42,
+     "total": 568,
+     "share": 0.07394366197183098,
+     "interval": [
+      0.05380878803215671,
+      0.09863842704890768
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 13,
+     "total": 4541,
+     "share": 0.0028628055494384495,
+     "interval": [
+      0.0015251766408408598,
+      0.00489050926749197
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reverse": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 33,
+     "share": 0.030303030303030304,
+     "interval": [
+      0.0007669120750481087,
+      0.15759397227249683
+     ],
+     "left_out_blank": 0
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 122,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.029784160061428706
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reading": "the shape of the value distribution does not explain the missed cancers"
+  },
+  "stomach": {
+   "forward": {
+    "cancers": {
+     "called_cancer": 1374,
+     "total": 1418,
+     "share": 0.9689703808180536,
+     "interval": [
+      0.9585663794978724,
+      0.9773651990831136
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_hospital": {
+     "called_cancer": 22,
+     "total": 568,
+     "share": 0.03873239436619718,
+     "interval": [
+      0.024429756651405163,
+      0.0580560675262583
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 207,
+     "total": 4541,
+     "share": 0.04558467297951993,
+     "interval": [
+      0.039701909624240105,
+      0.052060316247061596
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reverse": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 36,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.09739375591449193
+     ],
+     "left_out_blank": 0
+    },
+    "healthy": {
+     "called_cancer": 84,
+     "total": 122,
+     "share": 0.6885245901639344,
+     "interval": [
+      0.5983838114866487,
+      0.7692605414376904
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reading": "the shape of the value distribution does not explain the missed cancers"
+  }
+ },
+ "slides": {
+  "oesophagus": {
+   "slides_with_a_call": {
+    "called_cancer": 1,
+    "total": 13,
+    "share": 0.07692307692307693,
+    "interval": [
+     0.0019456284973467482,
+     0.3602974352678775
+    ]
+   },
+   "auc": {
+    "slides": 54,
+    "interval": [
+     0.8992981658277711,
+     0.9686823222439661
+    ]
+   },
+   "slides_with_both_groups": 0
+  },
+  "liver": {
+   "slides_with_a_call": {
+    "called_cancer": 1,
+    "total": 15,
+    "share": 0.06666666666666667,
+    "interval": [
+     0.0016864302413527013,
+     0.3194845665783034
+    ]
+   },
+   "auc": {
+    "slides": 56,
+    "interval": [
+     0.8527345275457592,
+     0.9412262618690654
+    ]
+   },
+   "slides_with_both_groups": 0
+  },
+  "stomach": {
+   "slides_with_a_call": {
+    "called_cancer": 0,
+    "total": 13,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.24705263800047092
+    ]
+   },
+   "auc": {
+    "slides": 54,
+    "interval": [
+     0.0019964508108265763,
+     0.04295215816881734
+    ]
+   },
+   "slides_with_both_groups": 0
+  },
+  "bladder": {
+   "slides_with_a_call": {
+    "called_cancer": 1,
+    "total": 40,
+    "share": 0.025,
+    "interval": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ]
+   },
+   "auc": {
+    "slides": 54,
+    "interval": [
+     0.3162239033544452,
+     0.5154291309481033
+    ]
+   },
+   "slides_with_both_groups": 0
+  },
+  "miRBiT, GSE73002": {
+   "slides_with_a_call": {
+    "called_cancer": 0,
+    "total": 20,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.1684334709830853
+    ]
+   }
+  }
+ }
+}

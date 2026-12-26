@@ -1,0 +1,101 @@
+{
+ "note": "secondary: no effect on the verdict; mixed_controls minus outside_only, balanced accuracy",
+ "variants": {
+  "rank": {
+   "prostate": {
+    "difference": 0.09079239130434782,
+    "interval": [
+     0.07393575694846036,
+     0.10828781545322069
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9734,
+    "distinct_controls": 230
+   },
+   "bone_soft_tissue": {
+    "difference": 0.022323163082437276,
+    "interval": [
+     0.015215340241505287,
+     0.03044411097888207
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9717,
+    "distinct_controls": 279
+   },
+   "breast_ovary": {
+    "difference": 0.012896398305084746,
+    "interval": [
+     0.002252870732621826,
+     0.026222074101550398
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9818,
+    "distinct_controls": 59
+   }
+  },
+  "quantile": {
+   "prostate": {
+    "difference": 0.10599130434782608,
+    "interval": [
+     0.08786069040633326,
+     0.12480495156707057
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9734,
+    "distinct_controls": 230
+   },
+   "bone_soft_tissue": {
+    "difference": 0.013856406810035842,
+    "interval": [
+     0.008263111348597188,
+     0.019879540178596364
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9717,
+    "distinct_controls": 279
+   },
+   "breast_ovary": {
+    "difference": 0.010779025423728815,
+    "interval": [
+     0.0006260446646287189,
+     0.02331466961158965
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9818,
+    "distinct_controls": 59
+   }
+  },
+  "filter_rank": {
+   "prostate": {
+    "difference": 0.20159510869565217,
+    "interval": [
+     0.1848667356179332,
+     0.2189423742399931
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9734,
+    "distinct_controls": 230
+   },
+   "bone_soft_tissue": {
+    "difference": 0.06179054659498207,
+    "interval": [
+     0.04744267482659903,
+     0.07809674542991571
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9717,
+    "distinct_controls": 279
+   },
+   "breast_ovary": {
+    "difference": -0.004765466101694914,
+    "interval": [
+     -0.010309230876871009,
+     0.0016087877908434176
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9818,
+    "distinct_controls": 59
+   }
+  }
+ }
+}

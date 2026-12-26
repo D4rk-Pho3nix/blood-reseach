@@ -1,0 +1,68 @@
+{
+ "prostate": {
+  "mixed_minus_outside": {
+   "difference": 0.2906298913043478,
+   "interval": [
+    0.28257823860265907,
+    0.2983467690459048
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9734,
+   "distinct_controls": 230
+  },
+  "learned_minus_fixed_cut_in_mixed": {
+   "difference": 0.18491630434782608,
+   "interval": [
+    0.16765394650237825,
+    0.20283537338581067
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9734,
+   "distinct_controls": 230
+  }
+ },
+ "bone_soft_tissue": {
+  "mixed_minus_outside": {
+   "difference": 0.2355632616487455,
+   "interval": [
+    0.22095175534484507,
+    0.24830721461028693
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9717,
+   "distinct_controls": 279
+  },
+  "learned_minus_fixed_cut_in_mixed": {
+   "difference": 0.2246829301075269,
+   "interval": [
+    0.21130178155765067,
+    0.23665267456757338
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9717,
+   "distinct_controls": 279
+  }
+ },
+ "breast_ovary": {
+  "mixed_minus_outside": {
+   "difference": 0.21232076271186437,
+   "interval": [
+    0.18605683979487003,
+    0.23782215515867816
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9818,
+   "distinct_controls": 59
+  },
+  "learned_minus_fixed_cut_in_mixed": {
+   "difference": 0.2022103813559322,
+   "interval": [
+    0.1764056813278041,
+    0.2260908781562568
+   ],
+   "replicates": 2000,
+   "distinct_cancers": 9818,
+   "distinct_controls": 59
+  }
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "dataset": "GSE201359",
+ "primary": "mirbit",
+ "notes": {
+  "previous_use": "GSE201359 was used before as the external dataset of p055 (Cancer Medicine 2024, doi:10.1002/cam4.70338)",
+  "scan_periods": "cancers were scanned from Apr 2017 to Nov 2018, controls from Dec 2018 to Feb 2019, so cancer status and scan period cannot be separated",
+  "excluded_patients": "the source paper excluded 2 of the 128 cancer patients; they could not be identified in GEO and are included here",
+  "retuned_models": "exploratory: the learned cut-off comes from a redesign made after attempt 1 failed"
+ },
+ "models": {
+  "mirbit": {
+   "name": "miRBiT",
+   "yokohama_cancers": {
+    "called_cancer": 0,
+    "total": 87,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.041514565992637815
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 8,
+   "undetected_values": {
+    "yokohama_cancers": 0,
+    "yokohama_controls": 0,
+    "kanagawa_cancers": 0
+   }
+  },
+  "lung": {
+   "name": "2020 lung model (p793)",
+   "yokohama_cancers": {
+    "called_cancer": 6,
+    "total": 87,
+    "share": 0.06896551724137931,
+    "interval": [
+     0.02572816223179624,
+     0.1440865938618586
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2,
+   "undetected_values": {
+    "yokohama_cancers": 0,
+    "yokohama_controls": 0,
+    "kanagawa_cancers": 0
+   }
+  },
+  "p804": {
+   "name": "p804 4-microRNA model (reconstruction)",
+   "yokohama_cancers": {
+    "called_cancer": 0,
+    "total": 87,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.041514565992637815
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 4,
+   "undetected_values": {
+    "yokohama_cancers": 36,
+    "yokohama_controls": 0,
+    "kanagawa_cancers": 16
+   }
+  },
+  "pair_classifier": {
+   "name": "pair classifier",
+   "yokohama_cancers": {
+    "called_cancer": 5,
+    "total": 87,
+    "share": 0.05747126436781609,
+    "interval": [
+     0.0189218901689693,
+     0.12904245628792563
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 4,
+    "total": 50,
+    "share": 0.08,
+    "interval": [
+     0.02222796365492976,
+     0.19234278359596277
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 8,
+   "undetected_values": {
+    "yokohama_cancers": 50,
+    "yokohama_controls": 1,
+    "kanagawa_cancers": 28
+   }
+  },
+  "mixed_controls__fixed": {
+   "name": "mixed_controls, cut-off 0.5",
+   "yokohama_cancers": {
+    "called_cancer": 0,
+    "total": 87,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.041514565992637815
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  },
+  "mixed_controls__learned": {
+   "name": "mixed_controls, learned cut-off",
+   "yokohama_cancers": {
+    "called_cancer": 0,
+    "total": 87,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.041514565992637815
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  },
+  "outside_only__fixed": {
+   "name": "outside_only, cut-off 0.5",
+   "yokohama_cancers": {
+    "called_cancer": 1,
+    "total": 87,
+    "share": 0.011494252873563218,
+    "interval": [
+     0.00029096694808025735,
+     0.062384320254167264
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 1,
+    "total": 41,
+    "share": 0.024390243902439025,
+    "interval": [
+     0.0006173168932865189,
+     0.12855402038414626
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  },
+  "outside_only__learned": {
+   "name": "outside_only, learned cut-off",
+   "yokohama_cancers": {
+    "called_cancer": 0,
+    "total": 87,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.041514565992637815
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  },
+  "hospital_only__fixed": {
+   "name": "hospital_only, cut-off 0.5",
+   "yokohama_cancers": {
+    "called_cancer": 63,
+    "total": 87,
+    "share": 0.7241379310344828,
+    "interval": [
+     0.6178819134717504,
+     0.8145879588440688
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 34,
+    "total": 50,
+    "share": 0.68,
+    "interval": [
+     0.5330061598852693,
+     0.8047958053371607
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 20,
+    "total": 41,
+    "share": 0.4878048780487805,
+    "interval": [
+     0.32877903577127376,
+     0.6486576061825841
+    ]
+   },
+   "marks": [
+    "high false positives"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  },
+  "hospital_only__learned": {
+   "name": "hospital_only, learned cut-off",
+   "yokohama_cancers": {
+    "called_cancer": 1,
+    "total": 87,
+    "share": 0.011494252873563218,
+    "interval": [
+     0.00029096694808025735,
+     0.062384320254167264
+    ]
+   },
+   "yokohama_controls": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   },
+   "kanagawa_cancers": {
+    "called_cancer": 0,
+    "total": 41,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08604383629402843
+    ]
+   },
+   "marks": [
+    "poor detection"
+   ],
+   "probes": 2565,
+   "undetected_values": {
+    "yokohama_cancers": 140360,
+    "yokohama_controls": 71330,
+    "kanagawa_cancers": 65092
+   }
+  }
+ },
+ "protocol_sha256": "896054c2d04485a9b3775b1c912567df340d7e4593db813a5cb2f5246efc987e",
+ "shared_samples": {
+  "mirbit": 0,
+  "lung": 0,
+  "p804": 0,
+  "pair_classifier": 0,
+  "mixed_controls__fixed": 0,
+  "mixed_controls__learned": 0,
+  "outside_only__fixed": 0,
+  "outside_only__learned": 0,
+  "hospital_only__fixed": 0,
+  "hospital_only__learned": 0
+ }
+}

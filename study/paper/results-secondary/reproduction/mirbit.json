@@ -1,0 +1,28 @@
+{
+ "name": "miRBiT",
+ "published": {
+  "wrong_calls": {
+   "GSE112264": 242,
+   "GSE122497": 340,
+   "GSE137140": 216,
+   "GSE164174": 488
+  }
+ },
+ "own": {
+  "wrong_calls": {
+   "GSE112264": 242,
+   "GSE122497": 340,
+   "GSE137140": 216,
+   "GSE164174": 488
+  }
+ },
+ "difference": {
+  "wrong_calls": {
+   "GSE112264": 0,
+   "GSE122497": 0,
+   "GSE137140": 0,
+   "GSE164174": 0
+  }
+ },
+ "status": "passed"
+}

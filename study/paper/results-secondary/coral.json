@@ -1,0 +1,146 @@
+{
+ "note": "secondary: no effect on the verdict",
+ "arms": {
+  "mixed_controls": {
+   "prostate": {
+    "balanced_accuracy": {
+     "mean": 0.6098483695652174,
+     "sd": 0.033692888067590604,
+     "seeds": 20
+    },
+    "sensitivity": {
+     "mean": 0.9631750000000002,
+     "sd": 0.0060984791028928734,
+     "seeds": 20
+    },
+    "specificity": {
+     "mean": 0.25652173913043474,
+     "sd": 0.06504171610089877,
+     "seeds": 20
+    },
+    "specificity_outside": {
+     "mean": 0.9883,
+     "sd": 0.0059833101206606416,
+     "seeds": 20
+    },
+    "auc": {
+     "mean": 0.8874897826086954,
+     "sd": 0.022235992149686235,
+     "seeds": 20
+    },
+    "brier": {
+     "mean": 0.08720495636019066,
+     "sd": 0.009198899050954348,
+     "seeds": 20
+    },
+    "calibration_slope": {
+     "mean": 0.39374300250330085,
+     "sd": 0.048031252546067396,
+     "seeds": 20
+    }
+   },
+   "bone_soft_tissue": {
+    "balanced_accuracy": {
+     "mean": 0.5114829749103942,
+     "sd": 0.008533884861872966,
+     "seeds": 20
+    },
+    "sensitivity": {
+     "mean": 0.9924999999999999,
+     "sd": 0.002333959815646503,
+     "seeds": 20
+    },
+    "specificity": {
+     "mean": 0.03046594982078853,
+     "sd": 0.018108808059870578,
+     "seeds": 20
+    },
+    "specificity_outside": {
+     "mean": 0.9896499999999999,
+     "sd": 0.005314082581613742,
+     "seeds": 20
+    },
+    "auc": {
+     "mean": 0.81066541218638,
+     "sd": 0.019696486844233262,
+     "seeds": 20
+    },
+    "brier": {
+     "mean": 0.11436119105713871,
+     "sd": 0.0028338408461977384,
+     "seeds": 20
+    },
+    "calibration_slope": {
+     "mean": 0.3844467182884989,
+     "sd": 0.03879337855528623,
+     "seeds": 20
+    }
+   },
+   "breast_ovary": {
+    "balanced_accuracy": {
+     "mean": 0.507252966101695,
+     "sd": 0.009941646704000632,
+     "seeds": 20
+    },
+    "sensitivity": {
+     "mean": 0.9831500000000002,
+     "sd": 0.003013565819319094,
+     "seeds": 20
+    },
+    "specificity": {
+     "mean": 0.03135593220338982,
+     "sd": 0.019266238674042906,
+     "seeds": 20
+    },
+    "specificity_outside": {
+     "mean": 0.9918000000000001,
+     "sd": 0.003791958249825686,
+     "seeds": 20
+    },
+    "auc": {
+     "mean": 0.7811716101694914,
+     "sd": 0.017616311506230064,
+     "seeds": 20
+    },
+    "brier": {
+     "mean": 0.0378082652595001,
+     "sd": 0.0022267231827803107,
+     "seeds": 20
+    },
+    "calibration_slope": {
+     "mean": 0.2569040095100059,
+     "sd": 0.025634484437228686,
+     "seeds": 20
+    }
+   }
+  },
+  "outside_only": {
+   "prostate": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   },
+   "bone_soft_tissue": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   },
+   "breast_ovary": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   }
+  },
+  "hospital_only": {
+   "prostate": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   },
+   "bone_soft_tissue": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   },
+   "breast_ovary": {
+    "status": "not applicable",
+    "reason": "CORAL needs two control sources; the controls of this arm come from one source only"
+   }
+  }
+ }
+}

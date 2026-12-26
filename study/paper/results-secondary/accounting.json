@@ -1,0 +1,273 @@
+{
+ "samples": {
+  "map_rows": 21906,
+  "with_a_cancer_free_label": 8873,
+  "without_chip_code": 282,
+  "also_cancer_or_mixed_label": 29,
+  "only_in_series_outside_the_audit": 2049,
+  "audited": 6513,
+  "audited_by_source": {
+   "Yokohama": 1972,
+   "cancer hospital": 594,
+   "unknown": 1165,
+   "geriatrics": 2782
+  },
+  "audit_against_experiment": {
+   "cancer hospital": {
+    "audit": 594,
+    "experiment": 568,
+    "both": 566,
+    "audit_only_not_in_GSE211692": 28,
+    "audit_only_other": 0,
+    "experiment_only": 2
+   },
+   "Yokohama": {
+    "audit": 1972,
+    "experiment": 1972,
+    "both": 1972,
+    "audit_only_not_in_GSE211692": 0,
+    "audit_only_other": 0,
+    "experiment_only": 0
+   },
+   "geriatrics": {
+    "audit": 2782,
+    "experiment": 2569,
+    "both": 2569,
+    "audit_only_not_in_GSE211692": 213,
+    "audit_only_other": 0,
+    "experiment_only": 0
+   }
+  },
+  "experiment": {
+   "cancer": 9919,
+   "breast_ovary": 59,
+   "outside": 4541,
+   "prostate": 230,
+   "bone_soft_tissue": 279
+  }
+ },
+ "blanks": {
+  "oesophagus, -80 C cancers": {
+   "complete": {
+    "called_cancer": 1,
+    "total": 49,
+    "share": 0.02040816326530612,
+    "interval": [
+     0.0005165564975932861,
+     0.10854176396840694
+    ],
+    "left_out_blank": 1
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 2,
+    "total": 50,
+    "interval": [
+     0.004881433426164382,
+     0.1371376256039674
+    ]
+   }
+  },
+  "liver, -80 C cancers": {
+   "complete": {
+    "called_cancer": 1,
+    "total": 52,
+    "share": 0.019230769230769232,
+    "interval": [
+     0.000486762415492083,
+     0.10255354465211773
+    ],
+    "left_out_blank": 0
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 1,
+    "total": 52,
+    "interval": [
+     0.000486762415492083,
+     0.10255354465211773
+    ]
+   }
+  },
+  "stomach, -80 C cancers": {
+   "complete": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 0,
+    "total": 50,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ]
+   }
+  },
+  "bladder, -80 C cancers": {
+   "complete": {
+    "called_cancer": 1,
+    "total": 120,
+    "share": 0.008333333333333333,
+    "interval": [
+     0.00021095947812170912,
+     0.04555551323359298
+    ],
+    "left_out_blank": 8
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 9,
+    "total": 128,
+    "interval": [
+     0.03265362731921919,
+     0.1292793879545287
+    ]
+   }
+  },
+  "miRBiT, GSE59856 cancers": {
+   "complete": {
+    "called_cancer": 16,
+    "total": 398,
+    "share": 0.04020100502512563,
+    "interval": [
+     0.023150013286299145,
+     0.06446424947876941
+    ],
+    "left_out_blank": 2
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 18,
+    "total": 400,
+    "interval": [
+     0.026884625615141773,
+     0.0701887954953422
+    ]
+   }
+  },
+  "miRBiT, GSE73002 -20 C breast cancer": {
+   "complete": {
+    "called_cancer": 1200,
+    "total": 1205,
+    "share": 0.995850622406639,
+    "interval": [
+     0.9903435055234374,
+     0.9986513775285455
+    ],
+    "left_out_blank": 1
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 1200,
+    "total": 1206,
+    "interval": [
+     0.989202916375911,
+     0.9981720946203988
+    ]
+   }
+  },
+  "miRBiT, GSE73002 -80 C breast cancer": {
+   "complete": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 0,
+    "total": 74,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   }
+  },
+  "breast 2016, GSE73002 -20 C breast cancer": {
+   "complete": {
+    "called_cancer": 1169,
+    "total": 1205,
+    "share": 0.9701244813278008,
+    "interval": [
+     0.9588779912502541,
+     0.9789896852450576
+    ],
+    "left_out_blank": 1
+   },
+   "blanks_against_our_claim": {
+    "called_cancer": 1169,
+    "total": 1206,
+    "interval": [
+     0.9579580606495588,
+     0.9783084274904522
+    ]
+   }
+  }
+ },
+ "datasets": {
+  "GSE211692": {
+   "samples": 16190,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE122497": {
+   "samples": 5531,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE113486": {
+   "samples": 972,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE113740": {
+   "samples": 1817,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE164174": {
+   "samples": 2934,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE139031": {
+   "samples": 580,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE106817": {
+   "samples": 4046,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE137140": {
+   "samples": 3924,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE112264": {
+   "samples": 1591,
+   "microRNAs": 2565,
+   "blank_percent": 0.0
+  },
+  "GSE73002": {
+   "samples": 4113,
+   "microRNAs": 2540,
+   "blank_percent": 0.026955055125767922
+  },
+  "GSE59856": {
+   "samples": 571,
+   "microRNAs": 2555,
+   "blank_percent": 0.02124881332232051
+  },
+  "GSE201359": {
+   "samples": 178,
+   "microRNAs": 2565,
+   "blank_percent": 60.622029480692994
+  }
+ }
+}

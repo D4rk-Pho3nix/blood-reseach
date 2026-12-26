@@ -1,0 +1,32 @@
+{
+ "pairs": [
+  [
+   "hsa-miR-5100",
+   "hsa-miR-6784-5p"
+  ],
+  [
+   "hsa-miR-1290",
+   "hsa-miR-6800-5p"
+  ],
+  [
+   "hsa-miR-6877-5p",
+   "hsa-miR-4655-5p"
+  ],
+  [
+   "hsa-miR-451a",
+   "hsa-miR-4728-5p"
+  ]
+ ],
+ "pair_classifier": {
+  "sensitivity": 0.841,
+  "specificity": 0.5423728813559322,
+  "balanced_accuracy": 0.6916864406779661,
+  "specificity_outside": 0.986
+ },
+ "mirbit": {
+  "sensitivity": 0.998,
+  "specificity": 0.0,
+  "balanced_accuracy": 0.499,
+  "specificity_outside": 0.996
+ }
+}

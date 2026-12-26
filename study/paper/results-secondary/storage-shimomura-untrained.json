@@ -1,0 +1,56 @@
+{
+ "note": "exploratory, post hoc: samples in the miRBiT training data removed",
+ "groups": {
+  "breast_cancer_minus20__all_months": {
+   "called_cancer": 656,
+   "total": 660,
+   "share": 0.9939393939393939,
+   "interval": [
+    0.9845556840669779,
+    0.9983462932757736
+   ],
+   "left_out_blank": 0
+  },
+  "breast_cancer_minus20__may_2015": {
+   "called_cancer": 1,
+   "total": 1,
+   "share": 1.0,
+   "interval": [
+    0.025,
+    1.0
+   ],
+   "left_out_blank": 0
+  },
+  "breast_cancer_minus80__all_months": {
+   "called_cancer": 0,
+   "total": 74,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.04862761623798953
+   ],
+   "left_out_blank": 0
+  },
+  "breast_cancer_minus80__may_2015": {
+   "called_cancer": 0,
+   "total": 55,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.0648707608254246
+   ],
+   "left_out_blank": 0
+  },
+  "benign_breast_minus20__all_months": {
+   "called_cancer": 13,
+   "total": 13,
+   "share": 1.0,
+   "interval": [
+    0.752947361999529,
+    1.0
+   ],
+   "left_out_blank": 0
+  },
+  "benign_breast_minus20__may_2015": null
+ }
+}

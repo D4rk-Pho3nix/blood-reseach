@@ -1,0 +1,12 @@
+GSE112264 1591 cancer if votes>2: wrong 242 {'non_cancer': 242}
+GSE112264 1591 cancer if votes>1: wrong 242 {'non_cancer': 242}
+   called cancer: {'Biliary Tract Cancer': '50/50', 'Bladder Cancer': '50/50', 'Colorectal Cancer': '50/50', 'Esophageal Cancer': '50/50', 'Gastric Cancer': '50/50', 'Glioma': '50/50', 'Hepatocellular Carcinoma': '50/50', 'Lung Cancer': '50/50', 'Negative prostate biopsy': '241/241', 'Pancreatic Cancer': '50/50', 'Prostate Cancer': '809/809', 'Sarcoma': '50/50', 'non-Cancer': '1/41'}
+GSE122497 5531 cancer if votes>2: wrong 328 {'non_cancer': 328}
+GSE122497 5531 cancer if votes>1: wrong 358 {'non_cancer': 358}
+   called cancer: {'Esophageal cancer': '566/566', 'Non-cancer 1': '319/323', 'Non-cancer 2': '9/2670', 'Non-cancer 3': '0/1972'}
+GSE137140 3924 cancer if votes>2: wrong 207 {'non_cancer': 206, 'cancer': 1}
+GSE137140 3924 cancer if votes>1: wrong 216 {'non_cancer': 216}
+   called cancer: {'Lung cancer, post-operation': '180/180', 'Lung cancer, pre-operation': '1565/1566', 'Non-cancer control': '206/2178'}
+GSE164174 2934 cancer if votes>2: wrong 487 {'cancer': 3, 'non_cancer': 484}
+GSE164174 2934 cancer if votes>1: wrong 492 {'non_cancer': 492}
+   called cancer: {'Colorectal Cancer': '48/50', 'Esophageal Cancer': '50/50', 'Gastric Cancer': '1416/1417', 'Non-cancer A': '484/487', 'Non-cancer B': '0/425', 'Non-cancer C': '0/505'}

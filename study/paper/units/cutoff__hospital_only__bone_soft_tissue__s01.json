@@ -1,0 +1,10 @@
+{
+ "balanced_accuracy": 0.7233682795698925,
+ "sensitivity": 0.5005,
+ "specificity": 0.946236559139785,
+ "specificity_outside": 0.7110000000000001,
+ "missed_cancers": 999,
+ "false_alarms": 15,
+ "cut": 8.229900930599115,
+ "cut_probability": 0.9997335082996018
+}

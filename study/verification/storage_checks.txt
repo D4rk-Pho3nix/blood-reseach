@@ -1,0 +1,33 @@
+A. overlap of records: shared GSM 0
+   shared probes 2540
+   best rank correlation of each GSE59856 sample with any GSE73002 sample
+     benign pancreatic or biliary tract diseases 21 min 0.837 median 0.905 max 0.922
+     biliary tract cancer 98 min 0.727 median 0.891 max 0.936
+     colon cancer 50 min 0.716 median 0.872 max 0.939
+     esophagus cancer 50 min 0.801 median 0.894 max 0.93
+     healthy control 150 min 0.771 median 0.906 max 0.935
+     liver cancer 52 min 0.804 median 0.889 max 0.918
+     pancreatic cancer 100 min 0.701 median 0.892 max 0.935
+     stomach cancer 50 min 0.795 median 0.89 max 0.933
+   for scale, true copies in GSE73002 and GSE211692: min 0.617 median 0.869
+   slides 1173 148 shared 2
+B. scan days and slides of the breast cancer storage groups
+   20140902 -80: 19 -20: 0
+   20150501 -80: 48 -20: 0
+   20150508 -80: 7 -20: 50
+   slides shared by -20 and -80: 0 slides of -80: 20
+   -20 days in May 2015 {np.str_('20150508'): 50, np.str_('20150512'): 65, np.str_('20150513'): 58, np.str_('20150514'): 2}
+   calls on 20140902 -80 0 / 19  -20 0 / 0
+   calls on 20150501 -80 0 / 48  -20 0 / 0
+   calls on 20150508 -80 0 / 7  -20 50 / 50
+C. missed breast cancers: -80 74 -20 with all values 5 published total 79
+D. Benjamini-Hochberg over microRNAs, May 2015
+   tested 2415 adjusted p below 0.05: 2350 below 0.001: 2312
+   hsa-miR-4258 median -20 8.97 -80 8.6 AUC 0.738
+   hsa-miR-4730 median -20 7.43 -80 10.25 AUC 0.0
+   hsa-miR-663a median -20 11.99 -80 10.17 AUC 1.0
+   hsa-miR-1228-5p median -20 10.98 -80 12.33 AUC 0.0
+   hsa-miR-6787-5p median -20 9.21 -80 8.33 AUC 0.97
+   hsa-miR-6800-5p median -20 8.27 -80 8.95 AUC 0.02
+   hsa-miR-1469 median -20 11.81 -80 10.72 AUC 0.985
+   hsa-miR-1268a median -20 10.71 -80 11.39 AUC 0.019

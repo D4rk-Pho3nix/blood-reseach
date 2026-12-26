@@ -1,0 +1,83 @@
+{
+ "note": "the main runs use the library's default stopping rule in 32-bit numbers, which stops before full convergence; this check repeats all 180 fits in 64-bit numbers with a strict stopping rule; the main results are unchanged by it",
+ "held_out_types": {
+  "prostate": {
+   "balanced_accuracy": {
+    "mixed_controls": {
+     "strict": 0.5879331521739131,
+     "main": 0.6046907608695652
+    },
+    "outside_only": {
+     "strict": 0.49958749999999996,
+     "main": 0.4994249999999999
+    },
+    "hospital_only": {
+     "strict": 0.6758054347826088,
+     "main": 0.6927152173913044
+    }
+   },
+   "mixed_minus_outside": {
+    "difference": 0.08834565217391303,
+    "interval": [
+     0.07157225773492172,
+     0.1059878300812664
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9734,
+    "distinct_controls": 230
+   }
+  },
+  "bone_soft_tissue": {
+   "balanced_accuracy": {
+    "mixed_controls": {
+     "strict": 0.5135023297491039,
+     "main": 0.513427329749104
+    },
+    "outside_only": {
+     "strict": 0.5017380376344087,
+     "main": 0.5013234318996416
+    },
+    "hospital_only": {
+     "strict": 0.5446510752688172,
+     "main": 0.5421984318996416
+    }
+   },
+   "mixed_minus_outside": {
+    "difference": 0.011764292114695341,
+    "interval": [
+     0.005704650167949934,
+     0.017790708065911383
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9717,
+    "distinct_controls": 279
+   }
+  },
+  "breast_ovary": {
+   "balanced_accuracy": {
+    "mixed_controls": {
+     "strict": 0.5084116525423729,
+     "main": 0.5084603813559321
+    },
+    "outside_only": {
+     "strict": 0.49971250000000006,
+     "main": 0.4995
+    },
+    "hospital_only": {
+     "strict": 0.518772033898305,
+     "main": 0.5249891949152544
+    }
+   },
+   "mixed_minus_outside": {
+    "difference": 0.008699152542372881,
+    "interval": [
+     -0.0008229943850578762,
+     0.02102485261136726
+    ],
+    "replicates": 2000,
+    "distinct_cancers": 9818,
+    "distinct_controls": 59
+   }
+  }
+ }
+}

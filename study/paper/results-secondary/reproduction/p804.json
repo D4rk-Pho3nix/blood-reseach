@@ -1,0 +1,22 @@
+{
+ "name": "p804 4-microRNA model (reconstruction)",
+ "published": {
+  "sensitivity": 0.99,
+  "specificity": 0.99
+ },
+ "own": {
+  "sensitivity": 0.991899852724595,
+  "specificity": 0.9898477157360406
+ },
+ "difference": {
+  "sensitivity": 0.0018998527245950303,
+  "specificity": -0.00015228426395941241
+ },
+ "status": "passed",
+ "unprinted_choices": [
+  "discovery samples: random draw (seed 0) of 208 pre-operation lung cancers, 104 cancer-hospital and 104 Yokohama controls of GSE137140",
+  "weights: equal-variance two-sample t statistics, cancer minus control, in that draw",
+  "scaling to 0-10: by the lowest and highest weighted sum in that draw, not clipped outside it",
+  "an index of exactly 6 counts as cancer"
+ ]
+}

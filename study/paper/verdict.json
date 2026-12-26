@@ -1,0 +1,52 @@
+{
+ "pass": true,
+ "wins": 3,
+ "needed": 3,
+ "rule": {
+  "gain_mode": "absolute",
+  "alpha": 0.05,
+  "min_seeds": 20,
+  "higher_is_better": true,
+  "min_datasets_won": "all",
+  "proposed": "mixed_controls",
+  "baselines": [
+   "outside_only"
+  ],
+  "metric": "balanced_accuracy",
+  "min_gain": 0.05,
+  "datasets": [
+   "prostate",
+   "bone_soft_tissue",
+   "breast_ovary"
+  ]
+ },
+ "per_dataset": {
+  "prostate": {
+   "best_baseline": "outside_only",
+   "gain": 0.29063,
+   "p": 0.0,
+   "alpha_bonferroni": 0.01667,
+   "seeds": 20,
+   "seeds_ok": true,
+   "win": true
+  },
+  "bone_soft_tissue": {
+   "best_baseline": "outside_only",
+   "gain": 0.23556,
+   "p": 0.0,
+   "alpha_bonferroni": 0.01667,
+   "seeds": 20,
+   "seeds_ok": true,
+   "win": true
+  },
+  "breast_ovary": {
+   "best_baseline": "outside_only",
+   "gain": 0.21232,
+   "p": 0.0,
+   "alpha_bonferroni": 0.01667,
+   "seeds": 20,
+   "seeds_ok": true,
+   "win": true
+  }
+ }
+}

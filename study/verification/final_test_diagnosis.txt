@@ -1,0 +1,30 @@
+blank share by dataset: GSE201359 0.606
+GSE211692 blank 0.0 at floor (min) -2.67 0.001 median 1.02 detected/sample >0.5: 1523
+GSE137140 blank 0.0 at floor (min) -4.35 0.001 median 2.82 detected/sample >0.5: 1584
+GSE164174 blank 0.0 at floor (min) -2.17 0.001 median 2.97 detected/sample >0.5: 1559
+GSE106817 blank 0.0 at floor (min) -3.65 0.001 median 2.3 detected/sample >0.5: 1521
+GSE113486 blank 0.0 at floor (min) -2.31 0.001 median 2.39 detected/sample >0.5: 1590
+GSE112264 blank 0.0 at floor (min) -3.45 0.001 median 2.08 detected/sample >0.5: 1502
+GSE122497 blank 0.0 at floor (min) -3.1 0.0 median 1.89 detected/sample >0.5: 1404
+201359 detected per sample by group {np.str_('kanagawa_cancers'): 930, np.str_('yokohama_cancers'): 894, np.str_('yokohama_controls'): 1114} min/median/max -2.297 4.64 15.897 probe order same True 2565
+spearman of probe medians vs GSE211692 0.844 among probes detected in >90% (552, np.float64(0.928))
+same check for GSE113486 0.983
+201359 kanagawa_cancers {'miR-4258': 7.44, 'miR-4730': 10.06, 'miR-663a': 10.45, 'miR-1228-5p': 12.21, 'miR-6787-5p': 8.74, 'miR-6800-5p': 9.04, 'miR-1469': 10.38, 'miR-1268a': 11.61, 'miR-1268b': 10.41, 'miR-6075': 8.73, 'miR-5100': 9.74, 'miR-1290': 3.17, 'miR-1343-3p': 6.59, 'miR-149-3p': 9.73, 'miR-2861': 12.59, 'miR-4463': 10.43}
+201359 yokohama_cancers {'miR-4258': 8.61, 'miR-4730': 11.16, 'miR-663a': 10.22, 'miR-1228-5p': 12.11, 'miR-6787-5p': 8.5, 'miR-6800-5p': 8.93, 'miR-1469': 10.32, 'miR-1268a': 11.3, 'miR-1268b': 10.15, 'miR-6075': 8.41, 'miR-5100': 8.91, 'miR-1290': 3.05, 'miR-1343-3p': 7.26, 'miR-149-3p': 9.71, 'miR-2861': 12.48, 'miR-4463': 10.55}
+201359 yokohama_controls {'miR-4258': 8.72, 'miR-4730': 11.3, 'miR-663a': 10.28, 'miR-1228-5p': 12.01, 'miR-6787-5p': 8.71, 'miR-6800-5p': 8.95, 'miR-1469': 10.24, 'miR-1268a': 11.24, 'miR-1268b': 10.27, 'miR-6075': 8.58, 'miR-5100': 9.22, 'miR-1290': 6.16, 'miR-1343-3p': 7.13, 'miR-149-3p': 9.6, 'miR-2861': 12.33, 'miR-4463': 10.8}
+211692 cancer {'miR-4258': 10.33, 'miR-4730': 7.7, 'miR-663a': 12.3, 'miR-1228-5p': 10.89, 'miR-6787-5p': 9.41, 'miR-6800-5p': 7.86, 'miR-1469': 11.91, 'miR-1268a': 10.53, 'miR-1268b': 9.53, 'miR-6075': 8.89, 'miR-5100': 13.73, 'miR-1290': 9.73, 'miR-1343-3p': 8.47, 'miR-149-3p': 9.7, 'miR-2861': 12.16, 'miR-4463': 10.54}
+211692 outside {'miR-4258': 8.29, 'miR-4730': 10.23, 'miR-663a': 10.48, 'miR-1228-5p': 12.01, 'miR-6787-5p': 7.92, 'miR-6800-5p': 8.84, 'miR-1469': 10.57, 'miR-1268a': 11.24, 'miR-1268b': 10.07, 'miR-6075': 8.22, 'miR-5100': 10.25, 'miR-1290': 5.63, 'miR-1343-3p': 5.83, 'miR-149-3p': 9.38, 'miR-2861': 12.32, 'miR-4463': 10.7}
+211692 prostate {'miR-4258': 10.09, 'miR-4730': 7.75, 'miR-663a': 11.95, 'miR-1228-5p': 11.15, 'miR-6787-5p': 9.99, 'miR-6800-5p': 8.11, 'miR-1469': 11.63, 'miR-1268a': 10.51, 'miR-1268b': 9.77, 'miR-6075': 8.45, 'miR-5100': 10.12, 'miR-1290': 6.32, 'miR-1343-3p': 8.57, 'miR-149-3p': 9.66, 'miR-2861': 12.06, 'miR-4463': 10.67}
+hsa-miR-4258 > hsa-miR-4730 {np.str_('kanagawa_cancers'): 0.0, np.str_('yokohama_cancers'): 0.0, np.str_('yokohama_controls'): 0.0} {'cancer': 0.99, 'outside': 0.0, 'prostate': 1.0}
+hsa-miR-663a > hsa-miR-1228-5p {np.str_('kanagawa_cancers'): 0.0, np.str_('yokohama_cancers'): 0.0, np.str_('yokohama_controls'): 0.0} {'cancer': 0.98, 'outside': 0.0, 'prostate': 0.97}
+hsa-miR-6787-5p > hsa-miR-6800-5p {np.str_('kanagawa_cancers'): 0.24, np.str_('yokohama_cancers'): 0.29, np.str_('yokohama_controls'): 0.42} {'cancer': 0.99, 'outside': 0.02, 'prostate': 1.0}
+hsa-miR-1469 > hsa-miR-1268a {np.str_('kanagawa_cancers'): 0.0, np.str_('yokohama_cancers'): 0.03, np.str_('yokohama_controls'): 0.02} {'cancer': 1.0, 'outside': 0.04, 'prostate': 1.0}
+post hoc ranking AUC Yokohama mixed_controls 0.462
+post hoc ranking AUC Yokohama outside_only 0.308
+post hoc ranking AUC Yokohama hospital_only 0.6
+lung index AUC 0.494 {np.str_('kanagawa_cancers'): -2.79, np.str_('yokohama_cancers'): -2.6, np.str_('yokohama_controls'): -2.69}
+GSE211692 {'bladder cancer': (399, 399)}
+GSE113486 {'Bladder Cancer': (392, 392)}
+{np.str_('kanagawa_cancers'): {0: 31, 1: 10}, np.str_('yokohama_cancers'): {0: 60, 1: 26, 2: 1}, np.str_('yokohama_controls'): {0: 29, 1: 20, 2: 1}} blank in the 8 probes 0
+blank share in arms probes 0.606
+{'url': 'https://ftp.ncbi.nlm.nih.gov/geo/series/GSE201nnn/GSE201359/matrix/GSE201359_series_matrix.txt.gz', 'file': 'GSE201359_series_matrix.txt.gz', 'bytes': 415673, 'sha256': 'f3e32d5f6a8c88900854d033366eb04926c84df5e9d0517b2aedcc8819c378dd'}

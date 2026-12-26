@@ -1,0 +1,11 @@
+/data/*
+!/data/models/
+/.venv/
+/.r/
+/requirements.txt
+__pycache__/
+.pytest_cache/
+*.npz
+/study/verification/data/mirbit-lists/
+/study/paper/progress.jsonl
+*-paper-PMC*.xml

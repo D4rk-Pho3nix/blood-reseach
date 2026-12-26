@@ -1,0 +1,362 @@
+{
+ "breast 2016": {
+  "GSE73002": {
+   "breast cancer, -80 C (training)": {
+    "called_cancer": 64,
+    "total": 74,
+    "share": 0.8648648648648649,
+    "interval": [
+     0.765490199205302,
+     0.9332490187373166
+    ],
+    "left_out_blank": 0
+   },
+   "breast cancer, -20 C (test)": {
+    "called_cancer": 1169,
+    "total": 1205,
+    "share": 0.9701244813278008,
+    "interval": [
+     0.9588779912502541,
+     0.9789896852450576
+    ],
+    "left_out_blank": 1
+   },
+   "benign breast disease, -20 C": {
+    "called_cancer": 49,
+    "total": 54,
+    "share": 0.9074074074074074,
+    "interval": [
+     0.79699845281371,
+     0.969247214732477
+    ],
+    "left_out_blank": 0
+   },
+   "prostate disease, -80 C": {
+    "called_cancer": 10,
+    "total": 93,
+    "share": 0.10752688172043011,
+    "interval": [
+     0.05278219907570873,
+     0.1888675746684229
+    ],
+    "left_out_blank": 0
+   },
+   "healthy, training part": {
+    "called_cancer": 224,
+    "total": 1343,
+    "share": 0.16679076693968728,
+    "interval": [
+     0.14722684733246602,
+     0.18782451553777
+    ],
+    "left_out_blank": 0
+   },
+   "healthy, test part": {
+    "called_cancer": 212,
+    "total": 1343,
+    "share": 0.15785554728220402,
+    "interval": [
+     0.13874841167243063,
+     0.17847272646496654
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "GSE59856, all -80 C": {
+   "cancers of other types": {
+    "called_cancer": 170,
+    "total": 399,
+    "share": 0.42606516290726815,
+    "interval": [
+     0.37699750884199396,
+     0.4762376401505102
+    ],
+    "left_out_blank": 1
+   },
+   "benign": {
+    "called_cancer": 11,
+    "total": 21,
+    "share": 0.5238095238095238,
+    "interval": [
+     0.29780683878364417,
+     0.7428693735935925
+    ],
+    "left_out_blank": 0
+   },
+   "healthy": {
+    "called_cancer": 2,
+    "total": 150,
+    "share": 0.013333333333333334,
+    "interval": [
+     0.0016188270298397504,
+     0.04733301949633556
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "minus80": {
+  "oesophagus": {
+   "as published": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 49,
+     "share": 0.02040816326530612,
+     "interval": [
+      0.0005165564975932861,
+      0.10854176396840694
+     ],
+     "left_out_blank": 1
+    },
+    "cancer_free": {
+     "called_cancer": 1,
+     "total": 150,
+     "share": 0.006666666666666667,
+     "interval": [
+      0.00016877114310994754,
+      0.03658316774058025
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "same normalisation": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 49,
+     "share": 0.02040816326530612,
+     "interval": [
+      0.0005165564975932861,
+      0.10854176396840694
+     ],
+     "left_out_blank": 1
+    },
+    "cancer_free": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    },
+    "auc": {
+     "auc": 0.9368707482993197,
+     "interval": [
+      0.8964625850340137,
+      0.9718401360544218
+     ]
+    }
+   },
+   "at 95% specificity": {
+    "sensitivity": 0.7959183673469388,
+    "interval": [
+     0.32653061224489793,
+     0.8979591836734694
+    ]
+   }
+  },
+  "liver": {
+   "as published": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 52,
+     "share": 0.019230769230769232,
+     "interval": [
+      0.000486762415492083,
+      0.10255354465211773
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_free": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "same normalisation": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 52,
+     "share": 0.019230769230769232,
+     "interval": [
+      0.000486762415492083,
+      0.10255354465211773
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_free": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    },
+    "auc": {
+     "auc": 0.8566666666666667,
+     "interval": [
+      0.7961346153846154,
+      0.9097467948717948
+     ]
+    }
+   },
+   "at 95% specificity": {
+    "sensitivity": 0.6346153846153846,
+    "interval": [
+     0.25,
+     0.7692307692307693
+    ]
+   }
+  },
+  "stomach": {
+   "as published": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_free": {
+     "called_cancer": 91,
+     "total": 150,
+     "share": 0.6066666666666667,
+     "interval": [
+      0.5236848599831525,
+      0.685347369989403
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "same normalisation": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_free": {
+     "called_cancer": 87,
+     "total": 150,
+     "share": 0.58,
+     "interval": [
+      0.49675905312956353,
+      0.6600167856652137
+     ],
+     "left_out_blank": 0
+    },
+    "auc": {
+     "auc": 0.024133333333333333,
+     "interval": [
+      0.00813,
+      0.045473333333333296
+     ]
+    }
+   },
+   "at 95% specificity": {
+    "sensitivity": 0.0,
+    "interval": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "bladder": {
+   "as published": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 120,
+     "share": 0.008333333333333333,
+     "interval": [
+      0.00021095947812170912,
+      0.04555551323359298
+     ],
+     "left_out_blank": 8
+    },
+    "cancer_free": {
+     "called_cancer": 0,
+     "total": 49,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07251926366427738
+     ],
+     "left_out_blank": 1
+    }
+   },
+   "same normalisation": {
+    "cancers": {
+     "called_cancer": 1,
+     "total": 120,
+     "share": 0.008333333333333333,
+     "interval": [
+      0.00021095947812170912,
+      0.04555551323359298
+     ],
+     "left_out_blank": 8
+    },
+    "cancer_free": {
+     "called_cancer": 0,
+     "total": 49,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07251926366427738
+     ],
+     "left_out_blank": 1
+    },
+    "auc": {
+     "auc": 0.41258503401360547,
+     "interval": [
+      0.3285416666666667,
+      0.49541241496598637
+     ]
+    }
+   },
+   "at 95% specificity": {
+    "sensitivity": 0.125,
+    "interval": [
+     0.025,
+     0.20833333333333334
+    ]
+   }
+  }
+ },
+ "overlap": {
+  "oesophagus": {
+   "cancers_not_in_own_dataset": 0,
+   "rate": null
+  },
+  "liver": {
+   "cancers_not_in_own_dataset": 3,
+   "rate": null
+  },
+  "stomach": {
+   "cancers_not_in_own_dataset": 1,
+   "rate": null
+  },
+  "bladder": {
+   "cancers_not_in_own_dataset": 8,
+   "rate": null
+  },
+  "ovary": {
+   "cancers_not_in_own_dataset": 8,
+   "rate": null
+  }
+ }
+}

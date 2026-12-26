@@ -1,0 +1,16 @@
+{
+ "name": "2020 lung model (p793)",
+ "published": {
+  "sensitivity": 0.95,
+  "specificity": 0.99
+ },
+ "own": {
+  "sensitivity": 0.9553001277139208,
+  "specificity": 0.990358126721763
+ },
+ "difference": {
+  "sensitivity": 0.005300127713920855,
+  "specificity": 0.0003581267217630524
+ },
+ "status": "passed"
+}

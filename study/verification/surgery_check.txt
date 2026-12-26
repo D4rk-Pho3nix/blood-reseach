@@ -1,0 +1,5 @@
+slides {'control cancer hospital': 117, 'Lung cancer, pre-operation': 465, 'control unlinked': 7, 'control Yokohama': 559, 'Lung cancer, post-operation': 48}
+post-operation slides shared with {'control cancer hospital': 0, 'Lung cancer, pre-operation': 0, 'control unlinked': 0, 'control Yokohama': 0}
+other samples on post-operation slides, any dataset {}
+cancer-hospital control slides shared with pre-operation 0 of 117 | Yokohama control slides shared with pre-operation 0 of 559 | Yokohama with cancer-hospital controls 0
+slide prefixes {'control cancer hospital': ['SH4Y', 'SH51', 'SH52', 'SH77', 'SH78'], 'Lung cancer, pre-operation': ['SH57', 'SH58', 'SH59', 'SH5X', 'SH5Y', 'SH5Z', 'SH61', 'SH6X', 'SH76'], 'control unlinked': ['SH51'], 'control Yokohama': ['SH4Z', 'SH51', 'SH52', 'SH53', 'SH54', 'SH55', 'SH56', 'SH5X'], 'Lung cancer, post-operation': ['SH83', 'SH87']}

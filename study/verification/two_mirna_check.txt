@@ -1,0 +1,33 @@
+GSE112264
+   ('Biliary Tract Cancer', ''): called lung cancer 36/50, mean index 0.58
+   ('Bladder Cancer', ''): called lung cancer 46/50, mean index 1.29
+   ('Colorectal Cancer', ''): called lung cancer 30/50, mean index 0.52
+   ('Esophageal Cancer', ''): called lung cancer 38/50, mean index 0.39
+   ('Gastric Cancer', ''): called lung cancer 49/50, mean index 1.53
+   ('Glioma', ''): called lung cancer 8/50, mean index -0.84
+   ('Hepatocellular Carcinoma', ''): called lung cancer 31/50, mean index 0.42
+   ('Lung Cancer', ''): called lung cancer 47/50, mean index 1.30
+   ('Negative prostate biopsy', ''): called lung cancer 9/241, mean index -1.27
+   ('Pancreatic Cancer', ''): called lung cancer 19/50, mean index -0.28
+   ('Prostate Cancer', ''): called lung cancer 211/809, mean index -0.46
+   ('Sarcoma', ''): called lung cancer 38/50, mean index 0.44
+   ('non-Cancer', 'Yokohama'): called lung cancer 0/18, mean index -2.73
+   ('non-Cancer', 'geriatrics'): called lung cancer 2/23, mean index -2.29
+GSE122497
+   ('Esophageal cancer', ''): called lung cancer 424/566, mean index 0.48
+   ('Non-cancer 1', ''): called lung cancer 63/323, mean index -1.13
+   ('Non-cancer 2', ''): called lung cancer 104/2670, mean index -2.39
+   ('Non-cancer 3', ''): called lung cancer 15/1972, mean index -2.85
+GSE137140
+   ('Lung cancer, post-operation', ''): called lung cancer 0/180, mean index -4.30
+   ('Lung cancer, pre-operation', ''): called lung cancer 1496/1566, mean index 1.45
+   ('Non-cancer control', ''): called lung cancer 0/9, mean index -2.20
+   ('Non-cancer control', 'Yokohama'): called lung cancer 15/1971, mean index -2.85
+   ('Non-cancer control', 'cancer hospital'): called lung cancer 6/198, mean index -1.54
+GSE164174
+   ('Colorectal Cancer', ''): called lung cancer 31/50, mean index 0.53
+   ('Esophageal Cancer', ''): called lung cancer 40/50, mean index 0.59
+   ('Gastric Cancer', ''): called lung cancer 1363/1417, mean index 1.46
+   ('Non-cancer A', ''): called lung cancer 67/487, mean index -1.11
+   ('Non-cancer B', ''): called lung cancer 13/425, mean index -2.60
+   ('Non-cancer C', ''): called lung cancer 2/505, mean index -2.89

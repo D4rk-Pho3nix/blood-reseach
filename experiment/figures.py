@@ -1,0 +1,163 @@
+import json
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
+
+PAPER = Path(__file__).resolve().parent.parent / "study/paper"
+OUT = PAPER / "figures"
+WARM, COLD = "#d9570f", "#257de0"
+INK, SOFT, GRID = "#191919", "#666666", "#e4e4e4"
+WIDTH = 7.1
+STYLE = {"-20 C": (WARM, "s"), "-80 C": (COLD, "o")}
+NAMES = {"-20 C": "−20 °C route", "-80 C": "−80 °C route"}
+plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgecolor": SOFT, "axes.linewidth": 0.6, "text.color": INK, "axes.labelcolor": INK,
+                     "xtick.color": SOFT, "ytick.color": INK, "svg.fonttype": "none", "pdf.fonttype": 42, "svg.hashsalt": "serum"})
+
+
+def read(name):
+    return json.loads((PAPER / f"results-secondary/{name}.json").read_text())
+
+
+def save(figure, name):
+    OUT.mkdir(exist_ok=True)
+    for kind, extra in (("pdf", {"metadata": {"CreationDate": None}}), ("svg", {"metadata": {"Date": None}}), ("png", {"dpi": 400})):
+        figure.savefig(OUT / f"{name}.{kind}", bbox_inches="tight", facecolor="white", **extra)
+    plt.close(figure)
+
+
+def point(axis, y, rate, route, seen):
+    colour, marker = STYLE[route]
+    low, high = (100 * q for q in rate["interval"])
+    axis.plot([low, high], [y, y], color=colour, lw=1.4, solid_capstyle="round", zorder=2, clip_on=False)
+    axis.plot(100 * rate["called_cancer"] / rate["total"], y, marker, ms=6, mfc="white" if seen else colour, mec=colour, mew=1.3, zorder=3, clip_on=False)
+    axis.annotate(f"{rate['called_cancer']:,}/{rate['total']:,}", (1.03, y), xycoords=("axes fraction", "data"), va="center", color=INK, fontsize=7)
+
+
+def percent_axis(axis, label):
+    axis.set(xlim=(-2, 102), xlabel=label, xticks=range(0, 101, 25))
+    axis.grid(axis="x", color=GRID, lw=0.6)
+    axis.set_axisbelow(True)
+    axis.spines[["top", "right", "left"]].set_visible(False)
+    axis.tick_params(axis="y", length=0)
+
+
+def legend(figure, **where):
+    marks = [Line2D([], [], color=c, marker=m, ms=6, lw=1.4, label=NAMES[r]) for r, (c, m) in STYLE.items()]
+    marks += [Line2D([], [], color=SOFT, marker="D", ms=5, lw=0, label="not used to build the model"),
+              Line2D([], [], color=SOFT, marker="D", ms=5, lw=0, mfc="white", label="includes samples used to build the model")]
+    figure.legend(handles=marks, frameon=False, fontsize=7, **where)
+
+
+def study():
+    counts = read("accounting")
+    s, d = counts["samples"], counts["datasets"]
+    figure, axis = plt.subplots(figsize=(WIDTH, 4.7))
+    axis.set(xlim=(0, 100), ylim=(0, 70))
+    axis.axis("off")
+
+    def box(x, y, w, h, title, lines, edge=SOFT, fill="white"):
+        axis.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.9", fc=fill, ec=edge, lw=1.1))
+        axis.text(x + w / 2, y + h - 1.6, title, ha="center", va="top", fontsize=7.6, fontweight="bold")
+        axis.text(x + w / 2, y + h - 4.7, "\n".join(lines), ha="center", va="top", fontsize=6.4, linespacing=1.45)
+
+    def arrow(start, end):
+        axis.add_patch(FancyArrowPatch(start, end, arrowstyle="-|>", mutation_scale=8, color=SOFT, lw=0.9, shrinkA=1, shrinkB=1))
+
+    warm, cold = "#fdf1ea", "#ecf4fd"
+    box(1, 54, 47, 14, "−20 °C route", ["biobank serum, Tokyo hospital campus", "cancers and benign patients of the cancer hospital", "one week at 4 °C before freezing, as two papers state"], WARM, warm)
+    box(52, 54, 47, 14, "−80 °C route", ["geriatrics centre and Yokohama clinic: cancer-free only", "74 breast cancers of the cancer hospital (GSE73002)", "GSE59856 and GSE201359: cancers and controls"], COLD, cold)
+    box(1, 37, 98, 11, "Linking of physical samples by chip code",
+        [f"{len(d)} GEO series in the analyses   |   sample map of {s['map_rows']:,} entries   |   {s['audited']:,} distinct cancer-free samples audited",
+         "removes repeated samples, finds samples used to build a model"])
+    box(1, 20, 98, 11, "Published models, formula and cut-off unchanged",
+        ["entry condition: reproduce the published accuracy", "8 cancer-specific indices and miRBiT from printed rules, 1 rebuilt model   |   1 rebuilt model failed and was left out"])
+    small = [("Calls by source", ["cancer-free samples", "GSE211692 and", "8 further series"]),
+             ("One hospital", ["breast cancers by route", "GSE73002", "exploratory"]),
+             ("Cancers at −80 °C", ["GSE59856: 398 of 400", "evaluable for miRBiT", "GSE201359: 128"]),
+             ("Training experiment", ["mixed or outside controls", "attempt 1: locked, failed", "attempt 2: exploratory"])]
+    for i, (title, lines) in enumerate(small):
+        x = 1 + i * 25
+        box(x, 0.5, 23, 13.5, title, lines)
+        arrow((x + 11.5, 20), (x + 11.5, 14))
+    arrow((24.5, 54), (24.5, 48))
+    arrow((75.5, 54), (75.5, 48))
+    arrow((50, 37), (50, 31))
+    save(figure, "figure1_study")
+
+
+def routes():
+    models, robust, kojima, shimomura, final, extra = (read(n) for n in ("multi-model", "robustness", "storage-kojima", "storage-shimomura", "final-test", "figure-data"))
+    breast, groups = robust["breast 2016"]["GSE73002"], shimomura["groups"]
+    places = final["models"]["mirbit"]
+    rows = [(f"{n.capitalize()} index", models[n]["gse211692"]["own_cancer_minus20"], True, models[n]["minus80"]["cancers"], False) for n in ("oesophagus", "liver", "stomach", "bladder")]
+    rows += [("miRBiT: bladder cancer", extra["mirbit_bladder_GSE211692"], True, None, False),
+             ("miRBiT: urothelial cancer, Yokohama", None, False, places["yokohama_cancers"], False),
+             ("miRBiT: urothelial cancer, Kanagawa", None, False, places["kanagawa_cancers"], False),
+             ("miRBiT: six cancer types, second campus", None, False, kojima["all_cancers"]["mirbit"], False),
+             ("miRBiT: breast cancer, one hospital*", groups["breast_cancer_minus20"]["mirbit"], True, groups["breast_cancer_minus80"]["mirbit"], False),
+             ("Breast 2016 index, one hospital*", breast["breast cancer, -20 C (test)"], False, breast["breast cancer, -80 C (training)"], True)]
+    figure, axis = plt.subplots(figsize=(WIDTH * 0.62, 4.6))
+    for i, (_, warm, warm_seen, cold, cold_seen) in enumerate(rows):
+        if warm:
+            point(axis, i - (0.17 if cold else 0), warm, "-20 C", warm_seen)
+        if cold:
+            point(axis, i + (0.17 if warm else 0), cold, "-80 C", cold_seen)
+    axis.set(yticks=range(len(rows)), yticklabels=[r[0] for r in rows], ylim=(len(rows) - 0.5, -0.7))
+    percent_axis(axis, "Cancers found, % (exact 95% interval)")
+    axis.annotate("found/tested", (1.03, -0.62), xycoords=("axes fraction", "data"), va="center", color=SOFT, fontsize=6.6)
+    legend(figure, loc="lower center", bbox_to_anchor=(0.4, -0.07), ncol=2)
+    save(figure, "figure2_routes")
+
+
+def hospital():
+    data, groups, breast = read("figure-data")["one_hospital"], read("storage-shimomura")["groups"], read("robustness")["breast 2016"]["GSE73002"]
+    benign = {"miRBiT": groups["benign_breast_minus20"]["mirbit"], "Breast 2016": breast["benign breast disease, -20 C"]}
+    figure, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.7), sharey=True, gridspec_kw={"wspace": 0.34})
+    labels = ["Breast cancer, all", "Breast cancer, May 2015", "Breast cancer, 8 May 2015\n(only shared scan day)", "Benign breast disease"]
+    for axis, model, title in zip(axes, ("miRBiT", "Breast 2016"), ("a  miRBiT", "b  Breast 2016 index")):
+        for i, period in enumerate(("all", "May 2015", "8 May 2015")):
+            point(axis, i - 0.17, data[period]["-20 C"][model], "-20 C", model == "miRBiT" and data[period]["-20 C"]["also_in_GSE211692"] > 0)
+            point(axis, i + 0.17, data[period]["-80 C"][model], "-80 C", model == "Breast 2016" or data[period]["-80 C"]["also_in_GSE211692"] > 0)
+        point(axis, 3, benign[model], "-20 C", model == "miRBiT" and data["benign_also_in_GSE211692"] > 0)
+        axis.axhline(2.55, color=SOFT, lw=0.6, ls=(0, (3, 3)))
+        axis.set(yticks=range(4), yticklabels=labels, ylim=(3.5, -0.6))
+        axis.set_title(title, loc="left", fontsize=8.2, fontweight="bold")
+        percent_axis(axis, "Called cancer, % (exact 95% interval)")
+    legend(figure, loc="lower center", bbox_to_anchor=(0.45, -0.2), ncol=2)
+    save(figure, "figure4_one_hospital")
+
+
+def ranking():
+    curves, models = read("figure-data")["roc"], read("multi-model")
+    figure, axes = plt.subplots(1, 4, figsize=(WIDTH, 2.35), sharey=True, gridspec_kw={"wspace": 0.12})
+    for axis, name, letter in zip(axes, ("oesophagus", "liver", "stomach", "bladder"), "abcd"):
+        c, area = curves[name], models[name]["minus80"]["auc"]
+        axis.plot([0, 1], [0, 1], color=SOFT, lw=0.7, ls=(0, (3, 3)))
+        axis.plot(c["false_positive_rate"], c["sensitivity"], color=COLD, lw=1.6, drawstyle="steps-post", clip_on=False)
+        axis.plot(*c["at_published_cut"], "D", ms=6.5, mfc=INK, mec="white", mew=1.0, zorder=4, clip_on=False)
+        axis.set(xlim=(0, 1), ylim=(0, 1), xticks=(0, 0.5, 1), yticks=(0, 0.5, 1), aspect="equal")
+        axis.set_xticklabels(("0", "0.5", "1"))
+        axis.set_yticklabels(("0", "0.5", "1"))
+        axis.set_title(f"{letter}  {name.capitalize()}", loc="left", fontsize=8, fontweight="bold")
+        high = name in ("oesophagus", "liver")
+        axis.text(0.96 if high else 0.05, 0.10 if high else 0.95, f"AUC {area['auc']:.2f}\n({area['interval'][0]:.2f} to {area['interval'][1]:.2f})", ha="right" if high else "left", va="bottom" if high else "top", fontsize=6.8)
+        axis.spines[["top", "right"]].set_visible(False)
+        axis.set_xlabel(f"{c['cancers']} cancers, {c['cancer_free']} cancer-free", fontsize=6.6, color=SOFT)
+    axes[0].set_ylabel("Sensitivity")
+    figure.supxlabel("False-positive rate", fontsize=7.5, y=0.0)
+    figure.legend(handles=[Line2D([], [], color=COLD, lw=1.8, label="ROC curve, −80 °C route"), Line2D([], [], color=INK, marker="D", mec="white", ms=6.5, lw=0, label="published cut-off")],
+                  frameon=False, fontsize=7, loc="lower center", bbox_to_anchor=(0.5, -0.15), ncol=2)
+    save(figure, "figure3_ranking")
+
+
+if __name__ == "__main__":
+    study()
+    routes()
+    hospital()
+    ranking()
+    print(sorted(p.name for p in OUT.iterdir()))

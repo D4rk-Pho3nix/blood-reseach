@@ -1,0 +1,557 @@
+{
+ "mirbit": {
+  "name": "miRBiT",
+  "distinct_cancer_free_samples": 6513,
+  "rates": {
+   "sources": {
+    "Yokohama": {
+     "called_cancer": 9,
+     "total": 1972,
+     "share": 0.004563894523326572,
+     "interval": [
+      0.0020889624815041427,
+      0.008645939392475877
+     ]
+    },
+    "cancer hospital": {
+     "called_cancer": 594,
+     "total": 594,
+     "share": 1.0,
+     "interval": [
+      0.9938090088802495,
+      1.0
+     ]
+    },
+    "geriatrics": {
+     "called_cancer": 9,
+     "total": 2782,
+     "share": 0.003235082674335011,
+     "interval": [
+      0.0014803199489166355,
+      0.006132273144658364
+     ]
+    },
+    "unknown": {
+     "called_cancer": 48,
+     "total": 1165,
+     "share": 0.041201716738197426,
+     "interval": [
+      0.030532410896192116,
+      0.05425876562249238
+     ]
+    }
+   },
+   "benign_types": {
+    "bone_soft_tissue": {
+     "called_cancer": 328,
+     "total": 328,
+     "share": 1.0,
+     "interval": [
+      0.9888164226974583,
+      1.0
+     ]
+    },
+    "breast_ovary": {
+     "called_cancer": 60,
+     "total": 60,
+     "share": 1.0,
+     "interval": [
+      0.9403705077138331,
+      1.0
+     ]
+    },
+    "prostate": {
+     "called_cancer": 241,
+     "total": 241,
+     "share": 1.0,
+     "interval": [
+      0.9848099961256375,
+      1.0
+     ]
+    }
+   },
+   "samples_with_differing_calls": 1,
+   "samples_with_several_copies": 5344
+  },
+  "source_difference": {
+   "difference": 0.9962137147665124,
+   "interval": [
+    0.9943205721497687,
+    0.997896508203618
+   ],
+   "bootstraps": 2000,
+   "p": 9.999000099990002e-05,
+   "permutations": 10000
+  },
+  "partial_confounder_test": {
+   "status": "cannot run",
+   "reason": "every cancer sample comes from one source: cancer hospital"
+  },
+  "without_training_samples": {
+   "overlap": 6243,
+   "remaining": 270,
+   "rates": {
+    "sources": {
+     "cancer hospital": {
+      "called_cancer": 28,
+      "total": 28,
+      "share": 1.0,
+      "interval": [
+       0.8765638814997362,
+       1.0
+      ]
+     },
+     "geriatrics": {
+      "called_cancer": 1,
+      "total": 213,
+      "share": 0.004694835680751174,
+      "interval": [
+       0.00011885588436269604,
+       0.025878953838187023
+      ]
+     },
+     "unknown": {
+      "called_cancer": 13,
+      "total": 29,
+      "share": 0.4482758620689655,
+      "interval": [
+       0.2644553037067049,
+       0.6430612891960847
+      ]
+     }
+    },
+    "benign_types": {
+     "bone_soft_tissue": {
+      "called_cancer": 17,
+      "total": 17,
+      "share": 1.0,
+      "interval": [
+       0.8049356770309067,
+       1.0
+      ]
+     },
+     "breast_ovary": {
+      "called_cancer": 1,
+      "total": 1,
+      "share": 1.0,
+      "interval": [
+       0.025,
+       1.0
+      ]
+     },
+     "prostate": {
+      "called_cancer": 11,
+      "total": 11,
+      "share": 1.0,
+      "interval": [
+       0.7150858470818455,
+       1.0
+      ]
+     }
+    },
+    "samples_with_differing_calls": 0,
+    "samples_with_several_copies": 113
+   },
+   "source_difference": {
+    "difference": 0.9953051643192489,
+    "interval": [
+     0.9859154929577465,
+     1.0
+    ],
+    "bootstraps": 2000,
+    "p": 9.999000099990002e-05,
+    "permutations": 10000
+   }
+  },
+  "after_surgery": {
+   "mark": "supporting",
+   "note": "supporting: after-surgery samples ran on their own slides; not part of any source difference",
+   "called_cancer": 180,
+   "total": 180,
+   "share": 1.0,
+   "interval": [
+    0.979714795429887,
+    1.0
+   ]
+  }
+ },
+ "lung": {
+  "name": "2020 lung model (p793)",
+  "distinct_cancer_free_samples": 6513,
+  "rates": {
+   "sources": {
+    "Yokohama": {
+     "called_cancer": 15,
+     "total": 1972,
+     "share": 0.007606490872210953,
+     "interval": [
+      0.004263362837763253,
+      0.012514762607843889
+     ]
+    },
+    "cancer hospital": {
+     "called_cancer": 83,
+     "total": 594,
+     "share": 0.13973063973063973,
+     "interval": [
+      0.11285540450990544,
+      0.17024593877688435
+     ]
+    },
+    "geriatrics": {
+     "called_cancer": 105,
+     "total": 2782,
+     "share": 0.037742631200575125,
+     "interval": [
+      0.03097148302388134,
+      0.04550700045765087
+     ]
+    },
+    "unknown": {
+     "called_cancer": 31,
+     "total": 1165,
+     "share": 0.026609442060085836,
+     "interval": [
+      0.018149838566658392,
+      0.03755865580447344
+     ]
+    }
+   },
+   "benign_types": {
+    "bone_soft_tissue": {
+     "called_cancer": 79,
+     "total": 328,
+     "share": 0.24085365853658536,
+     "interval": [
+      0.1955783752506283,
+      0.2908772791481884
+     ]
+    },
+    "breast_ovary": {
+     "called_cancer": 8,
+     "total": 60,
+     "share": 0.13333333333333333,
+     "interval": [
+      0.05936442270535719,
+      0.24592222113041984
+     ]
+    },
+    "prostate": {
+     "called_cancer": 9,
+     "total": 241,
+     "share": 0.03734439834024896,
+     "interval": [
+      0.01721598012304293,
+      0.06970523403062023
+     ]
+    }
+   },
+   "samples_with_differing_calls": 0,
+   "samples_with_several_copies": 5344
+  },
+  "source_difference": {
+   "difference": 0.1144887381740558,
+   "interval": [
+    0.08670609120230492,
+    0.14185139503292635
+   ],
+   "bootstraps": 2000,
+   "p": 9.999000099990002e-05,
+   "permutations": 10000
+  },
+  "partial_confounder_test": {
+   "status": "cannot run",
+   "reason": "every cancer sample comes from one source: cancer hospital"
+  },
+  "without_training_samples": {
+   "overlap": [
+    203,
+    208
+   ],
+   "remaining": 4340,
+   "rates": {
+    "sources": {
+     "Yokohama": {
+      "called_cancer": 0,
+      "total": 1,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.975
+      ]
+     },
+     "cancer hospital": {
+      "called_cancer": 77,
+      "total": 397,
+      "share": 0.19395465994962216,
+      "interval": [
+       0.15620757587696335,
+       0.23633516751918804
+      ]
+     },
+     "geriatrics": {
+      "called_cancer": 105,
+      "total": 2782,
+      "share": 0.037742631200575125,
+      "interval": [
+       0.03097148302388134,
+       0.04550700045765087
+      ]
+     },
+     "unknown": {
+      "called_cancer": 31,
+      "total": 1160,
+      "share": 0.026724137931034484,
+      "interval": [
+       0.018228376650989437,
+       0.0377196292943787
+      ]
+     }
+    },
+    "benign_types": {
+     "bone_soft_tissue": {
+      "called_cancer": 77,
+      "total": 256,
+      "share": 0.30078125,
+      "interval": [
+       0.24525180244483566,
+       0.360992181320945
+      ]
+     },
+     "breast_ovary": {
+      "called_cancer": 7,
+      "total": 31,
+      "share": 0.22580645161290322,
+      "interval": [
+       0.09594216834575112,
+       0.41096386613867336
+      ]
+     },
+     "prostate": {
+      "called_cancer": 6,
+      "total": 144,
+      "share": 0.041666666666666664,
+      "interval": [
+       0.015442109136087415,
+       0.08848289652973124
+      ]
+     }
+    },
+    "samples_with_differing_calls": 0,
+    "samples_with_several_copies": 3174
+   },
+   "source_difference": {
+    "difference": 0.15622559059999946,
+    "interval": [
+     0.11771467374333734,
+     0.19583043324393962
+    ],
+    "bootstraps": 2000,
+    "p": 9.999000099990002e-05,
+    "permutations": 10000
+   },
+   "removed": 2173,
+   "note": "the 208 discovery controls are not marked in GEO; the rates leave out every GSE137140 sample"
+  },
+  "after_surgery": {
+   "mark": "supporting",
+   "note": "supporting: after-surgery samples ran on their own slides; not part of any source difference",
+   "called_cancer": 0,
+   "total": 180,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.020285204570112986
+   ]
+  }
+ },
+ "p804": {
+  "name": "p804 4-microRNA model (reconstruction)",
+  "distinct_cancer_free_samples": 6513,
+  "rates": {
+   "sources": {
+    "Yokohama": {
+     "called_cancer": 21,
+     "total": 1972,
+     "share": 0.010649087221095335,
+     "interval": [
+      0.006603700261063048,
+      0.016232415443579454
+     ]
+    },
+    "cancer hospital": {
+     "called_cancer": 27,
+     "total": 594,
+     "share": 0.045454545454545456,
+     "interval": [
+      0.03016524697998797,
+      0.06544743970455001
+     ]
+    },
+    "geriatrics": {
+     "called_cancer": 19,
+     "total": 2782,
+     "share": 0.006829618979151689,
+     "interval": [
+      0.0041167377580478524,
+      0.010644835074093454
+     ]
+    },
+    "unknown": {
+     "called_cancer": 10,
+     "total": 1165,
+     "share": 0.008583690987124463,
+     "interval": [
+      0.004123667075477093,
+      0.01572889277158887
+     ]
+    }
+   },
+   "benign_types": {
+    "bone_soft_tissue": {
+     "called_cancer": 0,
+     "total": 328,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.01118357730254172
+     ]
+    },
+    "breast_ovary": {
+     "called_cancer": 28,
+     "total": 60,
+     "share": 0.4666666666666667,
+     "interval": [
+      0.33669913625045217,
+      0.6000350974156974
+     ]
+    },
+    "prostate": {
+     "called_cancer": 0,
+     "total": 241,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.01519000387436258
+     ]
+    }
+   },
+   "samples_with_differing_calls": 0,
+   "samples_with_several_copies": 5344
+  },
+  "source_difference": {
+   "difference": 0.03704057826901748,
+   "interval": [
+    0.020206251974236828,
+    0.05451257420651612
+   ],
+   "bootstraps": 2000,
+   "p": 9.999000099990002e-05,
+   "permutations": 10000
+  },
+  "partial_confounder_test": {
+   "status": "cannot run",
+   "reason": "every cancer sample comes from one source: cancer hospital"
+  },
+  "without_training_samples": {
+   "overlap": 207,
+   "remaining": 6306,
+   "rates": {
+    "sources": {
+     "Yokohama": {
+      "called_cancer": 21,
+      "total": 1868,
+      "share": 0.011241970021413276,
+      "interval": [
+       0.006972051445164034,
+       0.017133450996699162
+      ]
+     },
+     "cancer hospital": {
+      "called_cancer": 27,
+      "total": 491,
+      "share": 0.054989816700611,
+      "interval": [
+       0.03654769181676336,
+       0.07900163359538988
+      ]
+     },
+     "geriatrics": {
+      "called_cancer": 19,
+      "total": 2782,
+      "share": 0.006829618979151689,
+      "interval": [
+       0.0041167377580478524,
+       0.010644835074093454
+      ]
+     },
+     "unknown": {
+      "called_cancer": 10,
+      "total": 1165,
+      "share": 0.008583690987124463,
+      "interval": [
+       0.004123667075477093,
+       0.01572889277158887
+      ]
+     }
+    },
+    "benign_types": {
+     "bone_soft_tissue": {
+      "called_cancer": 0,
+      "total": 289,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.012683170739466636
+      ]
+     },
+     "breast_ovary": {
+      "called_cancer": 28,
+      "total": 45,
+      "share": 0.6222222222222222,
+      "interval": [
+       0.46541011264637283,
+       0.7623217552722018
+      ]
+     },
+     "prostate": {
+      "called_cancer": 0,
+      "total": 192,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.01902952216877982
+      ]
+     }
+    },
+    "samples_with_differing_calls": 0,
+    "samples_with_several_copies": 5137
+   },
+   "source_difference": {
+    "difference": 0.046387666162976585,
+    "interval": [
+     0.02633729715524604,
+     0.0675006022381359
+    ],
+    "bootstraps": 2000,
+    "p": 9.999000099990002e-05,
+    "permutations": 10000
+   }
+  },
+  "after_surgery": {
+   "mark": "supporting",
+   "note": "supporting: after-surgery samples ran on their own slides; not part of any source difference",
+   "called_cancer": 0,
+   "total": 180,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.020285204570112986
+   ]
+  }
+ },
+ "p008": {
+  "name": "CR-miRNA signature (reconstruction)",
+  "status": "not audited: reproduction failed"
+ }
+}

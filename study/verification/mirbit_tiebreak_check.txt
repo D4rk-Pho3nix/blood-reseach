@@ -1,0 +1,12 @@
+(True, True, True) {'GSE112264': 242, 'GSE122497': 340, 'GSE137140': 216, 'GSE164174': 488} MATCH
+(True, True, False) {'GSE112264': 242, 'GSE122497': 339, 'GSE137140': 215, 'GSE164174': 488} 
+(True, False, True) {'GSE112264': 242, 'GSE122497': 334, 'GSE137140': 207, 'GSE164174': 488} 
+(True, False, False) {'GSE112264': 242, 'GSE122497': 333, 'GSE137140': 206, 'GSE164174': 488} 
+(False, True, True) {'GSE112264': 242, 'GSE122497': 353, 'GSE137140': 217, 'GSE164174': 491} 
+(False, True, False) {'GSE112264': 242, 'GSE122497': 352, 'GSE137140': 216, 'GSE164174': 491} 
+(False, False, True) {'GSE112264': 242, 'GSE122497': 347, 'GSE137140': 208, 'GSE164174': 491} 
+(False, False, False) {'GSE112264': 242, 'GSE122497': 346, 'GSE137140': 207, 'GSE164174': 491} 
+closest tie rule (0, (True, True, True))
+distinct cancer-free, cancer hospital 611 / 611
+distinct cancer-free, outside 17 / 4754
+lung set {('Non-cancer control', 'cancer hospital'): '198/198', ('Lung cancer, pre-operation', ''): '1565/1566', ('Non-cancer control', 'source unknown'): '9/9', ('Non-cancer control', 'outside'): '8/1971', ('Lung cancer, post-operation', ''): '180/180'}

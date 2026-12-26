@@ -1,0 +1,15 @@
+GSM ids whose chip differs between series: 0
+CR-miRNA ten sets: records 38997 | distinct GSM 38668 | distinct chip 17183 | paper reports 38223
+  external-set samples also in development sets: 12018 of 16190
+miRBiT training labels Counter({'cancer': 9921, 'non_cancer': 6269})
+  GSE122497_metadatah {'test': 5531, 'seen': 5301, 'same_gsm': 0, 'same_label': 5299}
+  GSE106817_metadatah {'test': 4046, 'seen': 3906, 'same_gsm': 0, 'same_label': 3831}
+  GSE137140_metadatah {'test': 3924, 'seen': 3710, 'same_gsm': 0, 'same_label': 3709}
+  GSE113740_metadatah {'test': 1817, 'seen': 1669, 'same_gsm': 0, 'same_label': 1669}
+  GSE112264_metadatah {'test': 1591, 'seen': 1576, 'same_gsm': 0, 'same_label': 1572}
+  GSE139031_metadatah {'test': 580, 'seen': 578, 'same_gsm': 0, 'same_label': 561}
+  GSE113486_noduplicate {'test': 643, 'seen': 615, 'same_gsm': 0, 'same_label': 614}
+  GSE164174_metadatah {'test': 2934, 'seen': 2934, 'same_gsm': 0, 'same_label': 2934}
+  GSE73002_metadatafull {'test': 4016, 'seen': 1375, 'same_gsm': 0, 'same_label': 1365}
+miRBiT total {'test': 25082, 'seen': 21664, 'same_gsm': 0, 'same_label': 21554, 'n8': 21066, 's8': 20289} | share seen 86.4% | without GSE73002 20289 of 21066 = 96.3%
+GSE73002 removed 97 | of these, GSM or chip in another set: 0 2

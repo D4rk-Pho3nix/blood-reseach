@@ -1,0 +1,111 @@
+{
+ "GSE211692": {
+  "storage route": {
+   "utility": {
+    "adjusted_mutual_information": 0.7881402080173754,
+    "interval": [
+     0.7754536323084609,
+     0.8008953710956046
+    ]
+   },
+   "cancer": null,
+   "cancer_free": {
+    "adjusted_mutual_information": 0.9953000828603059,
+    "interval": [
+     0.9906001657206118,
+     1.0032488239438941
+    ],
+    "balanced_accuracy": 0.9998898920942524,
+    "samples": 5109,
+    "values": 2,
+    "folds": 5
+   }
+  },
+  "sex": {
+   "utility": {
+    "adjusted_mutual_information": 0.011448563913243276,
+    "interval": [
+     0.00782674904407418,
+     0.014196482843069637
+    ]
+   },
+   "cancer": {
+    "adjusted_mutual_information": 0.050395993092462406,
+    "interval": [
+     0.04276736833460388,
+     0.05766756502693354
+    ],
+    "balanced_accuracy": 0.6324937020205867,
+    "samples": 9919,
+    "values": 2,
+    "folds": 5
+   },
+   "cancer_free": {
+    "adjusted_mutual_information": 0.12612671940934048,
+    "interval": [
+     0.10981452691732255,
+     0.14104979670083334
+    ],
+    "balanced_accuracy": 0.7060510876901511,
+    "samples": 5109,
+    "values": 2,
+    "folds": 5
+   }
+  },
+  "age": {
+   "utility": {
+    "adjusted_mutual_information": 0.038548068293336964,
+    "interval": [
+     0.03477607094179843,
+     0.04142880479946242
+    ]
+   },
+   "cancer": {
+    "adjusted_mutual_information": 0.010323256328424114,
+    "interval": [
+     0.004564865984197801,
+     0.009455283910988644
+    ],
+    "balanced_accuracy": 0.08740148469700555,
+    "samples": 9872,
+    "values": 15,
+    "folds": 5
+   },
+   "cancer_free": {
+    "adjusted_mutual_information": 0.13867289967856664,
+    "interval": [
+     0.12499220045001233,
+     0.1402879955474878
+    ],
+    "balanced_accuracy": 0.1567269235852541,
+    "samples": 5066,
+    "values": 13,
+    "folds": 5
+   }
+  }
+ },
+ "GSE73002": {
+  "all breast cancers": {
+   "adjusted_mutual_information": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ],
+   "balanced_accuracy": 1.0,
+   "samples": 1280,
+   "values": 2,
+   "folds": 5
+  },
+  "May 2015": {
+   "adjusted_mutual_information": 1.0,
+   "interval": [
+    1.0,
+    1.0
+   ],
+   "balanced_accuracy": 1.0,
+   "samples": 230,
+   "values": 2,
+   "folds": 5
+  }
+ }
+}

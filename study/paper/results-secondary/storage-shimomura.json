@@ -1,0 +1,283 @@
+{
+ "planned_result": "none: copy agreement below 0.9",
+ "status": "exploratory, outside the plan (storage-test-deviation-2.md)",
+ "intervals_as_in_plan": "supported",
+ "copy_agreement": {
+  "GSE211692": {
+   "shared_chips": 1377,
+   "median_correlation": 0.8365894433865998,
+   "lowest_correlation": 0.5501368466572719
+  },
+  "GSE106817": {
+   "shared_chips": 937,
+   "median_correlation": 0.844880416623423,
+   "lowest_correlation": 0.5850742284135257
+  }
+ },
+ "identity": {
+  "shared_chips": 1377,
+  "best_match_is_itself": 0.9709513435003632,
+  "same_call": 0.9985475671750181
+ },
+ "groups": {
+  "breast_cancer_minus20": {
+   "mirbit": {
+    "called_cancer": 1200,
+    "total": 1205,
+    "share": 0.995850622406639,
+    "interval": [
+     0.9903435055234374,
+     0.9986513775285455
+    ],
+    "left_out_blank": 1
+   },
+   "medians": {
+    "hsa-miR-4258": 9.22823429107666,
+    "hsa-miR-4730": 7.291885852813721,
+    "hsa-miR-663a": 11.96776008605957,
+    "hsa-miR-1228-5p": 11.041176795959473,
+    "hsa-miR-6787-5p": 9.287179946899414,
+    "hsa-miR-6800-5p": 8.278632164001465,
+    "hsa-miR-1469": 11.741739273071289,
+    "hsa-miR-1268a": 10.785263061523438
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.9858921161825727,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.9286307053941909,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 0.9900414937759336,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.9684647302904564
+   }
+  },
+  "breast_cancer_minus80": {
+   "mirbit": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   },
+   "medians": {
+    "hsa-miR-4258": 8.644487380981445,
+    "hsa-miR-4730": 10.317134857177734,
+    "hsa-miR-663a": 10.184885025024414,
+    "hsa-miR-1228-5p": 12.31486701965332,
+    "hsa-miR-6787-5p": 8.30678939819336,
+    "hsa-miR-6800-5p": 8.946004867553711,
+    "hsa-miR-1469": 10.599925994873047,
+    "hsa-miR-1268a": 11.405511856079102
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.0,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.0,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 0.02702702702702703,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.0
+   }
+  },
+  "benign_breast_minus20": {
+   "mirbit": {
+    "called_cancer": 54,
+    "total": 54,
+    "share": 1.0,
+    "interval": [
+     0.9339684857555782,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "medians": {
+    "hsa-miR-4258": 8.940383911132812,
+    "hsa-miR-4730": 7.259119987487793,
+    "hsa-miR-663a": 11.815223693847656,
+    "hsa-miR-1228-5p": 11.015494346618652,
+    "hsa-miR-6787-5p": 9.063828468322754,
+    "hsa-miR-6800-5p": 8.24015998840332,
+    "hsa-miR-1469": 11.610447883605957,
+    "hsa-miR-1268a": 10.703903198242188
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.9814814814814815,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.8703703703703703,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 0.9814814814814815,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.9629629629629629
+   }
+  },
+  "prostate_disease_minus80": {
+   "mirbit": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ],
+    "left_out_blank": 0
+   },
+   "medians": {
+    "hsa-miR-4258": 8.313950538635254,
+    "hsa-miR-4730": 10.85250473022461,
+    "hsa-miR-663a": 10.16360855102539,
+    "hsa-miR-1228-5p": 11.841543197631836,
+    "hsa-miR-6787-5p": 8.429594039916992,
+    "hsa-miR-6800-5p": 8.630528450012207,
+    "hsa-miR-1469": 10.170171737670898,
+    "hsa-miR-1268a": 11.405905723571777
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.0,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.0,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 0.27956989247311825,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.0
+   }
+  },
+  "breast_cancer_minus20_201505": {
+   "mirbit": {
+    "called_cancer": 175,
+    "total": 175,
+    "share": 1.0,
+    "interval": [
+     0.9791413046509426,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "medians": {
+    "hsa-miR-4258": 8.971637725830078,
+    "hsa-miR-4730": 7.430737495422363,
+    "hsa-miR-663a": 11.987205505371094,
+    "hsa-miR-1228-5p": 10.982522964477539,
+    "hsa-miR-6787-5p": 9.20596981048584,
+    "hsa-miR-6800-5p": 8.270273208618164,
+    "hsa-miR-1469": 11.807674407958984,
+    "hsa-miR-1268a": 10.710192680358887
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.9828571428571429,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.9885714285714285,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 1.0,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.9942857142857143
+   }
+  },
+  "breast_cancer_minus80_201505": {
+   "mirbit": {
+    "called_cancer": 0,
+    "total": 55,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0648707608254246
+    ],
+    "left_out_blank": 0
+   },
+   "medians": {
+    "hsa-miR-4258": 8.59862995147705,
+    "hsa-miR-4730": 10.245261192321777,
+    "hsa-miR-663a": 10.173433303833008,
+    "hsa-miR-1228-5p": 12.329764366149902,
+    "hsa-miR-6787-5p": 8.327632904052734,
+    "hsa-miR-6800-5p": 8.953027725219727,
+    "hsa-miR-1469": 10.724079132080078,
+    "hsa-miR-1268a": 11.386635780334473
+   },
+   "rules": {
+    "hsa-miR-4258 > hsa-miR-4730": 0.0,
+    "hsa-miR-663a > hsa-miR-1228-5p": 0.0,
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": 0.03636363636363636,
+    "hsa-miR-1469 > hsa-miR-1268a": 0.0
+   }
+  }
+ },
+ "other_models": {
+  "lung": {
+   "breast_cancer_minus20": {
+    "called_cancer": 34,
+    "total": 1206,
+    "share": 0.028192371475953566,
+    "interval": [
+     0.01960133436524932,
+     0.03917465679570836
+    ],
+    "left_out_blank": 0
+   },
+   "breast_cancer_minus80": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   },
+   "benign_breast_minus20": {
+    "called_cancer": 8,
+    "total": 54,
+    "share": 0.14814814814814814,
+    "interval": [
+     0.06619757716129676,
+     0.27119768856212295
+    ],
+    "left_out_blank": 0
+   },
+   "prostate_disease_minus80": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "p804": {
+   "breast_cancer_minus20": {
+    "called_cancer": 1,
+    "total": 1206,
+    "share": 0.0008291873963515755,
+    "interval": [
+     2.0992986927988415e-05,
+     0.004611189473301202
+    ],
+    "left_out_blank": 0
+   },
+   "breast_cancer_minus80": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   },
+   "benign_breast_minus20": {
+    "called_cancer": 0,
+    "total": 54,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.06603151424442182
+    ],
+    "left_out_blank": 0
+   },
+   "prostate_disease_minus80": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "separating_storage_in_one_month": {
+  "microRNAs": 2415,
+  "auc_above_0.9": 1775,
+  "auc_below_0.1": 59
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "reference": "GSE211692",
+ "sets": {
+  "GSE106817": {
+   "shared_chips": 3906,
+   "median_correlation": 0.999997079372406,
+   "lowest_correlation": 0.9921019673347473
+  },
+  "GSE112264": {
+   "shared_chips": 1576,
+   "median_correlation": 0.9999976754188538,
+   "lowest_correlation": 0.9825323820114136
+  },
+  "GSE113486": {
+   "shared_chips": 944,
+   "median_correlation": 0.9999982118606567,
+   "lowest_correlation": 0.527129054069519
+  },
+  "GSE113740": {
+   "shared_chips": 1669,
+   "median_correlation": 0.9999992251396179,
+   "lowest_correlation": 0.989344596862793
+  },
+  "GSE122497": {
+   "shared_chips": 5301,
+   "median_correlation": 0.9999955892562866,
+   "lowest_correlation": 0.9779155850410461
+  },
+  "GSE124158-GPL18941": {
+   "shared_chips": 0
+  },
+  "GSE124158-GPL21263": {
+   "shared_chips": 1021,
+   "median_correlation": 0.020486660301685333,
+   "lowest_correlation": -0.02686889097094536
+  },
+  "GSE137140": {
+   "shared_chips": 3710,
+   "median_correlation": 0.9999987483024597,
+   "lowest_correlation": 0.9946110844612122
+  },
+  "GSE139031": {
+   "shared_chips": 578,
+   "median_correlation": 0.9999926090240479,
+   "lowest_correlation": 0.9996798634529114
+  },
+  "GSE164174": {
+   "shared_chips": 2934,
+   "median_correlation": 0.9999991059303284,
+   "lowest_correlation": 0.9936343431472778
+  }
+ }
+}

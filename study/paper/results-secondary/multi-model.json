@@ -1,0 +1,451 @@
+{
+ "oesophagus": {
+  "reproduction": {
+   "published": [
+    0.96,
+    0.98
+   ],
+   "own": [
+    0.9770318021201413,
+    0.9838872104733132
+   ],
+   "cancers": 566,
+   "free": 4965,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 49,
+    "total": 568,
+    "share": 0.08626760563380281,
+    "interval": [
+     0.06450153846436697,
+     0.1124470065546442
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 65,
+    "total": 4541,
+    "share": 0.014314027747192249,
+    "interval": [
+     0.011064172251962712,
+     0.018208472559682803
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 553,
+    "total": 566,
+    "share": 0.9770318021201413,
+    "interval": [
+     0.9610439177398368,
+     0.9877150420655907
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "minus80": {
+   "cancers": {
+    "called_cancer": 1,
+    "total": 49,
+    "share": 0.02040816326530612,
+    "interval": [
+     0.0005165564975932861,
+     0.10854176396840694
+    ],
+    "left_out_blank": 1
+   },
+   "cancer_free": {
+    "called_cancer": 1,
+    "total": 150,
+    "share": 0.006666666666666667,
+    "interval": [
+     0.00016877114310994754,
+     0.03658316774058025
+    ],
+    "left_out_blank": 0
+   },
+   "marks": [
+    "misses cancers at -80 C"
+   ],
+   "auc": {
+    "auc": 0.9365986394557824,
+    "interval": [
+     0.8957789115646259,
+     0.9715714285714285
+    ]
+   }
+  }
+ },
+ "bladder": {
+  "reproduction": {
+   "published": [
+    0.965,
+    0.89
+   ],
+   "own": [
+    0.9438775510204082,
+    0.903448275862069
+   ],
+   "cancers": 392,
+   "free": 580,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 24,
+    "total": 568,
+    "share": 0.04225352112676056,
+    "interval": [
+     0.02725716605205868,
+     0.06221973794727387
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 291,
+    "total": 4541,
+    "share": 0.06408280114512221,
+    "interval": [
+     0.05713185849403486,
+     0.07160054526546716
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 377,
+    "total": 399,
+    "share": 0.9448621553884712,
+    "interval": [
+     0.9177080051699261,
+     0.9651265240867695
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "minus80": {
+   "cancers": {
+    "called_cancer": 1,
+    "total": 120,
+    "share": 0.008333333333333333,
+    "interval": [
+     0.00021095947812170912,
+     0.04555551323359298
+    ],
+    "left_out_blank": 8
+   },
+   "cancer_free": {
+    "called_cancer": 0,
+    "total": 49,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07251926366427738
+    ],
+    "left_out_blank": 1
+   },
+   "marks": [
+    "misses cancers at -80 C"
+   ],
+   "auc": {
+    "auc": 0.41258503401360547,
+    "interval": [
+     0.3285416666666667,
+     0.49541241496598637
+    ]
+   }
+  }
+ },
+ "liver": {
+  "reproduction": {
+   "published": [
+    0.977,
+    0.984
+   ],
+   "own": [
+    0.9623188405797102,
+    0.9843587069864442
+   ],
+   "cancers": 345,
+   "free": 959,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 39,
+    "total": 568,
+    "share": 0.06866197183098592,
+    "interval": [
+     0.04927756670117901,
+     0.0926705935339741
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 14,
+    "total": 4541,
+    "share": 0.0030830213609337152,
+    "interval": [
+     0.001686509826919384,
+     0.00516738091355372
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 335,
+    "total": 348,
+    "share": 0.9626436781609196,
+    "interval": [
+     0.9369666520588612,
+     0.9799620449974129
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "minus80": {
+   "cancers": {
+    "called_cancer": 1,
+    "total": 52,
+    "share": 0.019230769230769232,
+    "interval": [
+     0.000486762415492083,
+     0.10255354465211773
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "marks": [
+    "misses cancers at -80 C"
+   ],
+   "auc": {
+    "auc": 0.9008974358974359,
+    "interval": [
+     0.8530576923076924,
+     0.9406474358974359
+    ]
+   }
+  }
+ },
+ "stomach": {
+  "reproduction": {
+   "published": [
+    0.983,
+    0.977
+   ],
+   "own": [
+    0.9894142554693014,
+    0.9654199011997178
+   ],
+   "cancers": 1417,
+   "free": 1417,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 26,
+    "total": 568,
+    "share": 0.045774647887323945,
+    "interval": [
+     0.030116106485822476,
+     0.0663535519457672
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 222,
+    "total": 4541,
+    "share": 0.04888791015194891,
+    "interval": [
+     0.04279793554512238,
+     0.05556601200480945
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 1403,
+    "total": 1418,
+    "share": 0.9894217207334274,
+    "interval": [
+     0.98261267031455,
+     0.9940676689127756
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "minus80": {
+   "cancers": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 91,
+    "total": 150,
+    "share": 0.6066666666666667,
+    "interval": [
+     0.5236848599831525,
+     0.685347369989403
+    ],
+    "left_out_blank": 0
+   },
+   "marks": [
+    "misses cancers at -80 C",
+    "calls everyone cancer"
+   ],
+   "auc": {
+    "auc": 0.018,
+    "interval": [
+     0.005463333333333333,
+     0.03466999999999998
+    ]
+   }
+  }
+ },
+ "glioma": {
+  "reproduction": {
+   "published": [
+    0.95,
+    0.97
+   ],
+   "own": [
+    0.9588235294117647,
+    0.9681528662420382
+   ],
+   "cancers": 170,
+   "free": 314,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 35,
+    "total": 568,
+    "share": 0.061619718309859156,
+    "interval": [
+     0.043292030604325585,
+     0.08465924638408029
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 336,
+    "total": 4541,
+    "share": 0.07399251266240917,
+    "interval": [
+     0.06654492068434649,
+     0.08199331661735897
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": null
+  }
+ },
+ "ovary": {
+  "reproduction": {
+   "published": [
+    0.99,
+    1.0
+   ],
+   "own": [
+    0.99375,
+    0.9873142442914099
+   ],
+   "cancers": 320,
+   "free": 2759,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 190,
+    "total": 568,
+    "share": 0.3345070422535211,
+    "interval": [
+     0.29577302768577685,
+     0.3749733265532525
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 8,
+    "total": 4541,
+    "share": 0.0017617264919621229,
+    "interval": [
+     0.0007608856492538814,
+     0.0034683367713276903
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 394,
+    "total": 400,
+    "share": 0.985,
+    "interval": [
+     0.9676387055192249,
+     0.9944758904954193
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "breast 2016": {
+  "reproduction": {
+   "published": [
+    0.973,
+    0.829
+   ],
+   "own": [
+    0.9701244813278008,
+    0.8131710808876164
+   ],
+   "cancers": 1206,
+   "free": 1397,
+   "status": "passed"
+  },
+  "gse211692": {
+   "benign_minus20": {
+    "called_cancer": 477,
+    "total": 568,
+    "share": 0.8397887323943662,
+    "interval": [
+     0.8069898134524156,
+     0.8690022056573834
+    ],
+    "left_out_blank": 0
+   },
+   "outside_minus80": {
+    "called_cancer": 933,
+    "total": 4541,
+    "share": 0.20546135212508257,
+    "interval": [
+     0.19379200308242497,
+     0.2175106868823421
+    ],
+    "left_out_blank": 0
+   },
+   "own_cancer_minus20": {
+    "called_cancer": 630,
+    "total": 675,
+    "share": 0.9333333333333333,
+    "interval": [
+     0.9118088589303418,
+     0.9509607880440016
+    ],
+    "left_out_blank": 0
+   }
+  }
+ }
+}

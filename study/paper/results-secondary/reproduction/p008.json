@@ -1,0 +1,26 @@
+{
+ "name": "CR-miRNA signature (reconstruction)",
+ "published": {
+  "sensitivity": 0.9451,
+  "specificity": 0.9949
+ },
+ "own": {
+  "sensitivity": 0.9811510936397541,
+  "specificity": 0.9546977189344393
+ },
+ "difference": {
+  "sensitivity": 0.036051093639754006,
+  "specificity": -0.040202281065560674
+ },
+ "status": "failed",
+ "unprinted_choices": [
+  "GSE113468 in the text is read as GSE113486",
+  "development samples: one record per chip code (lowest-numbered dataset), cancer or cancer-free by every label, without after-surgery and exosome/serum samples",
+  "missing values: replaced by the mean of the probe in the same dataset, then by the overall mean",
+  "ComBat without covariates; GSE211692 is adjusted as its own batch towards the development sets, without its labels",
+  "LASSO: linear, 5-fold cross-validated penalty at minimum error; recursive elimination: random forest importance down to the printed 306 microRNAs",
+  "support vector: radial kernel, C = 1, gamma 'scale'; AdaBoost: 150 trees of depth 3; neither is tuned",
+  "gradient boosting: 100 trees of depth 2 on 10-fold out-of-fold outputs of the two models",
+  "all 24 mixed brain records of GSE211692 count as non-cancer, as in the 6,269 controls of the miRBiT list"
+ ]
+}

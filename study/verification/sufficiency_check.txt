@@ -1,0 +1,15 @@
+eleven sets: records 43110 distinct chips 19862
+cancer-hospital controls, distinct 600 | outside controls, distinct 4754 | both 0
+cancer-hospital controls already in miRBiT training 583
+  GSE110317 958 in miRBiT training 444 in the eleven sets 957 [('Breast Cancer', 921), ('Benign Breast Disease', 37)]
+  GSE110651 147 in miRBiT training 0 in the eleven sets 0 [('metastatic breast cancer', 147)]
+  GSE117064 1785 in miRBiT training 1732 in the eleven sets 1741 [('', 1785)]
+  GSE119159 139 in miRBiT training 0 in the eleven sets 139 [('chronic hepatitis C', 139)]
+  GSE120584 0 in miRBiT training 0 in the eleven sets 0 []
+  GSE140249 142 in miRBiT training 0 in the eleven sets 0 [('PBC', 52), ('AIH', 49), ('Healthy', 27), ('OS', 14)]
+  GSE150693 0 in miRBiT training 0 in the eleven sets 0 []
+  GSE201359 178 in miRBiT training 0 in the eleven sets 0 [('UC', 128), ('HV', 30), ('DM', 20)]
+  GSE212211-GPL18941 206 in miRBiT training 0 in the eleven sets 0 [('hepatocellular carcinoma', 206)]
+  GSE212211-GPL21263 220 in miRBiT training 0 in the eleven sets 0 [('hepatocellular carcinoma', 177), ('Cholangiocellular carcinoma', 41), ('Gall bladder cancer', 2)]
+  GSE59856 0 in miRBiT training 0 in the eleven sets 0 []
+  GSE85589 0 in miRBiT training 0 in the eleven sets 0 []

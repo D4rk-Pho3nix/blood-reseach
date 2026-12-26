@@ -1,0 +1,13 @@
+records 16190 distinct chips 16190
+records with age or sex 16190
+cancer records 9921 called cancer-free in another set 2
+{'breast_ovary': 59, 'geriatrics': 2569, 'prostate': 230, 'bone_soft_tissue': 279, 'Yokohama': 1972, 'cancer': 9921}
+slides breast_ovary 47 shared with {'geriatrics': 0, 'prostate': 0, 'bone_soft_tissue': 0, 'Yokohama': 0, 'cancer': 46}
+slides geriatrics 856 shared with {'breast_ovary': 0, 'prostate': 0, 'bone_soft_tissue': 0, 'Yokohama': 0, 'cancer': 0}
+slides prostate 67 shared with {'breast_ovary': 0, 'geriatrics': 0, 'bone_soft_tissue': 0, 'Yokohama': 0, 'cancer': 0}
+slides bone_soft_tissue 131 shared with {'breast_ovary': 0, 'geriatrics': 0, 'prostate': 0, 'Yokohama': 0, 'cancer': 21}
+slides Yokohama 559 shared with {'breast_ovary': 0, 'geriatrics': 0, 'prostate': 0, 'bone_soft_tissue': 0, 'cancer': 4}
+slides cancer 2776 shared with {'breast_ovary': 46, 'geriatrics': 0, 'prostate': 0, 'bone_soft_tissue': 21, 'Yokohama': 4}
+held out prostate 230 | other hospital controls for training 338
+held out bone_soft_tissue 279 | other hospital controls for training 289
+held out breast_ovary 59 | other hospital controls for training 509

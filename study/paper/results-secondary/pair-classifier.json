@@ -1,0 +1,120 @@
+{
+ "mark": "secondary",
+ "note": "miRBiT was trained on all of GSE211692, so on every test sample used here; this comparison favours miRBiT",
+ "held_out_types": {
+  "prostate": {
+   "pair_classifier": {
+    "sensitivity": {
+     "mean": 0.7073500000000001,
+     "sd": 0.05745160434753118
+    },
+    "specificity": {
+     "mean": 0.6613043478260869,
+     "sd": 0.19509404246269893
+    },
+    "balanced_accuracy": {
+     "mean": 0.6843271739130434,
+     "sd": 0.0920821835685015
+    },
+    "specificity_outside": {
+     "mean": 0.9860499999999999,
+     "sd": 0.022509588600135907
+    }
+   },
+   "mirbit": {
+    "sensitivity": {
+     "mean": 0.9977,
+     "sd": 0.0009375219295680703
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "balanced_accuracy": {
+     "mean": 0.49885,
+     "sd": 0.00046876096478403514
+    },
+    "specificity_outside": {
+     "mean": 0.9955499999999999,
+     "sd": 0.0018771478925557043
+    }
+   }
+  },
+  "bone_soft_tissue": {
+   "pair_classifier": {
+    "sensitivity": {
+     "mean": 0.716125,
+     "sd": 0.10710716166040146
+    },
+    "specificity": {
+     "mean": 0.8697132616487453,
+     "sd": 0.12276085492346456
+    },
+    "balanced_accuracy": {
+     "mean": 0.7929191308243727,
+     "sd": 0.1011690768670798
+    },
+    "specificity_outside": {
+     "mean": 0.9483499999999999,
+     "sd": 0.06410868649575131
+    }
+   },
+   "mirbit": {
+    "sensitivity": {
+     "mean": 0.9977250000000002,
+     "sd": 0.0010818478344213358
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "balanced_accuracy": {
+     "mean": 0.4988625000000001,
+     "sd": 0.0005409239172106679
+    },
+    "specificity_outside": {
+     "mean": 0.9967500000000001,
+     "sd": 0.001585294261245163
+    }
+   }
+  },
+  "breast_ovary": {
+   "pair_classifier": {
+    "sensitivity": {
+     "mean": 0.8362250000000001,
+     "sd": 0.012916202594945782
+    },
+    "specificity": {
+     "mean": 0.5313559322033898,
+     "sd": 0.019266238674042924
+    },
+    "balanced_accuracy": {
+     "mean": 0.6837904661016949,
+     "sd": 0.011204909711984028
+    },
+    "specificity_outside": {
+     "mean": 0.9793500000000002,
+     "sd": 0.010121758740456135
+    }
+   },
+   "mirbit": {
+    "sensitivity": {
+     "mean": 0.9977,
+     "sd": 0.0008944271909999212
+    },
+    "specificity": {
+     "mean": 0.0,
+     "sd": 0.0
+    },
+    "balanced_accuracy": {
+     "mean": 0.49885,
+     "sd": 0.0004472135954999606
+    },
+    "specificity_outside": {
+     "mean": 0.9957500000000001,
+     "sd": 0.0016819474927657696
+    }
+   }
+  }
+ }
+}

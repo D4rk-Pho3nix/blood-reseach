@@ -1,0 +1,20 @@
+{
+ "note": "post hoc check, added after the retune verdict: the best balanced accuracy any cut-off could reach on the test samples themselves. It uses test labels, so it is a ceiling and not a method",
+ "held_out_types": {
+  "prostate": {
+   "mixed_controls": 0.8342032608695652,
+   "outside_only": 0.6080201086956522,
+   "hospital_only": 0.8540527173913045
+  },
+  "bone_soft_tissue": {
+   "mixed_controls": 0.7584643817204301,
+   "outside_only": 0.6170986559139784,
+   "hospital_only": 0.7475417114695341
+  },
+  "breast_ovary": {
+   "mixed_controls": 0.7401419491525425,
+   "outside_only": 0.5722523305084746,
+   "hospital_only": 0.7569521186440679
+  }
+ }
+}

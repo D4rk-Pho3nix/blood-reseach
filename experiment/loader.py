@@ -20,7 +20,9 @@ LOCKS = {"GSE211692": ("success.json", "success.lock"), "GSE201359": ("final-tes
          "multi-model": ("multi-model-plan.md", "multi-model-plan.lock"),
          "gaudit": ("gaudit-plan.md", "gaudit-plan.lock"),
          "robustness": ("robustness-plan.md", "robustness-plan.lock"),
-         "normalisation": ("normalisation-plan.md", "normalisation-plan.lock")}
+         "normalisation": ("normalisation-plan.md", "normalisation-plan.lock"),
+         "planted": ("planted-plan.md", "planted-plan.lock"),
+         "crossroute": ("crossroute-plan.md", "crossroute-plan.lock")}
 
 
 class LockError(RuntimeError):

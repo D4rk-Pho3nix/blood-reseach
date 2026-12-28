@@ -12,18 +12,18 @@
 
 | Series | Samples | Cancer / cancer-free / other | Storage stated in the source paper | Normalisation | Blank values, % | Use |
 | --- | --- | --- | --- | --- | --- | --- |
-| GSE211692 [p009] | 16,190 | 9,921 / 6,245 / 24 | biobank and outside samples differ; temperatures in the papers below | internal controls | 0.00 | audit, training, miRBiT training set |
-| GSE122497 [p837] | 5,531 | 566 / 4,965 / 0 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, oesophagus index |
-| GSE113486 [p838] | 972 | 872 / 100 / 0 | cancers -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, bladder index |
-| GSE113740 [p824] | 1,817 | 645 / 1,033 / 139 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C; cancers one week at 4 °C first; liver disease patients of Osaka -80 °C | internal controls | 0.00 | audit, liver index |
-| GSE164174 [p797] | 2,934 | 1,517 / 1,417 / 0 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, stomach index |
-| GSE139031 [p841] | 580 | 240 / 314 / 26 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, brain index |
-| GSE106817 [p839] | 4,046 | 1,179 / 2,788 / 79 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C; biobank serum one week at 4 °C first | internal controls | 0.00 | audit, ovary index |
-| GSE137140 [p793] | 3,924 | 1,746 / 2,178 / 0 | all -20 °C; conflicts with the papers above, see text | internal controls | 0.00 | audit, lung index |
-| GSE112264 [p850] | 1,591 | 1,309 / 282 / 0 | cancers -20 °C; outside controls -80 °C | internal controls | 0.00 | audit |
-| GSE73002 [p835] | 4,113 | 1,280 / 2,833 / 0 | breast cancer: 74 at -80 °C, 1,206 at -20 °C; benign breast disease -20 °C; other patients -80 °C | internal controls | 0.03 | one hospital, two routes |
-| GSE59856 [p836] | 571 | 400 / 171 / 0 | all -80 °C, serum within a day | quantile | 0.02 | second campus |
-| GSE201359 [p814] | 178 | 128 / 50 / 0 | all -80 °C, serum at once, at most 5 months | internal controls | 60.62 | external hospitals |
+| GSE211692 [p009, p856] | 16,190 | 9,921 / 6,245 / 24 | biobank and outside samples differ; temperatures in the papers below | internal controls | 0.00 | audit, training, miRBiT training set, reverse test |
+| GSE122497 [p837, p857] | 5,531 | 566 / 4,965 / 0 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, oesophagus index |
+| GSE113486 [p838, p858] | 972 | 872 / 100 / 0 | cancers -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, bladder index |
+| GSE113740 [p824, p859] | 1,817 | 645 / 1,033 / 139 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C; cancers one week at 4 °C first; liver disease patients of Osaka -80 °C | internal controls | 0.00 | audit, liver index |
+| GSE164174 [p797, p860] | 2,934 | 1,517 / 1,417 / 0 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, stomach index |
+| GSE139031 [p841, p861] | 580 | 240 / 314 / 26 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C | internal controls | 0.00 | audit, brain index |
+| GSE106817 [p839, p862] | 4,046 | 1,179 / 2,788 / 79 | cancers -20 °C; hospital controls -20 °C; outside controls -80 °C; biobank serum one week at 4 °C first | internal controls | 0.00 | audit, ovary index |
+| GSE137140 [p793, p863] | 3,924 | 1,746 / 2,178 / 0 | all -20 °C; conflicts with the papers above, see text | internal controls | 0.00 | audit, lung index |
+| GSE112264 [p850, p864] | 1,591 | 1,309 / 282 / 0 | cancers -20 °C; outside controls -80 °C | internal controls | 0.00 | audit |
+| GSE73002 [p835, p865] | 4,113 | 1,280 / 2,833 / 0 | breast cancer: 74 at -80 °C, 1,206 at -20 °C; benign breast disease -20 °C; other patients -80 °C | internal controls | 0.03 | one hospital, two routes |
+| GSE59856 [p836, p866] | 571 | 400 / 171 / 0 | all -80 °C, serum within a day | quantile | 0.02 | second campus, reverse test |
+| GSE201359 [p814, p867] | 178 | 128 / 50 / 0 | all -80 °C, serum at once, at most 5 months | internal controls | 60.62 | external hospitals |
 
 ### From the sample map to the audited samples
 
@@ -138,6 +138,86 @@
 | miR-6831-5p | 0.203839 | 6.10 / 5.30 | higher | 4.98 / 5.05 | lower |
 | miR-4695-5p | -0.411172 | 8.29 / 8.09 | higher | 8.81 / 8.66 | higher |
 
+### Pancreatic and biliary index on cancers of the two storage routes
+
+| Cancer | Own data, -80 C route | GSE211692, -20 C route | Gap in points (95% interval) | -20 C route, value distribution of GSE59856 |
+| --- | --- | --- | --- | --- |
+| Pancreatic cancer | 89/100 (89.0%; 81.2 to 94.4%) | 173/851 (20.3%; 17.7 to 23.2%) | 68.7 (60.5 to 74.1) | 62/851 (7.3%; 5.6 to 9.2%) |
+| Biliary tract cancer | 78/98 (79.6%; 70.3 to 87.1%) | 74/402 (18.4%; 14.7 to 22.5%) | 61.2 (51.3 to 68.8) | 29/402 (7.2%; 4.9 to 10.2%) |
+
+### All printed formulas of the pancreatic and biliary study
+
+| Formula | Pancreatic, -80 C | Biliary, -80 C | Pancreatic, -20 C | Biliary, -20 C | Cancer hospital, cancer-free, -20 C | Outside controls, -80 C |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 89/100 (89.0%; 81.2 to 94.4%) | 76/98 (77.6%; 68.0 to 85.4%) | 467/851 (54.9%; 51.5 to 58.3%) | 209/402 (52.0%; 47.0 to 57.0%) | 116/568 (20.4%; 17.2 to 24.0%) | 1455/4541 (32.0%; 30.7 to 33.4%) |
+| 2 | 85/100 (85.0%; 76.5 to 91.4%) | 71/98 (72.4%; 62.5 to 81.0%) | 330/851 (38.8%; 35.5 to 42.1%) | 209/402 (52.0%; 47.0 to 57.0%) | 104/568 (18.3%; 15.2 to 21.7%) | 360/4541 (7.9%; 7.2 to 8.8%) |
+| 3 | 86/100 (86.0%; 77.6 to 92.1%) | 76/98 (77.6%; 68.0 to 85.4%) | 339/851 (39.8%; 36.5 to 43.2%) | 216/402 (53.7%; 48.7 to 58.7%) | 114/568 (20.1%; 16.9 to 23.6%) | 224/4541 (4.9%; 4.3 to 5.6%) |
+| 4 | 89/100 (89.0%; 81.2 to 94.4%) | 78/98 (79.6%; 70.3 to 87.1%) | 173/851 (20.3%; 17.7 to 23.2%) | 74/402 (18.4%; 14.7 to 22.5%) | 37/568 (6.5%; 4.6 to 8.9%) | 32/4541 (0.7%; 0.5 to 1.0%) |
+| 5a | 87/100 (87.0%; 78.8 to 92.9%) | 78/98 (79.6%; 70.3 to 87.1%) | 168/851 (19.7%; 17.1 to 22.6%) | 71/402 (17.7%; 14.1 to 21.7%) | 36/568 (6.3%; 4.5 to 8.7%) | 28/4541 (0.6%; 0.4 to 0.9%) |
+| 5b | 89/100 (89.0%; 81.2 to 94.4%) | 78/98 (79.6%; 70.3 to 87.1%) | 124/851 (14.6%; 12.3 to 17.1%) | 44/402 (10.9%; 8.1 to 14.4%) | 26/568 (4.6%; 3.0 to 6.6%) | 17/4541 (0.4%; 0.2 to 0.6%) |
+| 6a | 89/100 (89.0%; 81.2 to 94.4%) | 78/98 (79.6%; 70.3 to 87.1%) | 122/851 (14.3%; 12.0 to 16.9%) | 45/402 (11.2%; 8.3 to 14.7%) | 26/568 (4.6%; 3.0 to 6.6%) | 17/4541 (0.4%; 0.2 to 0.6%) |
+| 6b | 89/100 (89.0%; 81.2 to 94.4%) | 77/98 (78.6%; 69.1 to 86.2%) | 204/851 (24.0%; 21.1 to 27.0%) | 75/402 (18.7%; 15.0 to 22.8%) | 56/568 (9.9%; 7.5 to 12.6%) | 40/4541 (0.9%; 0.6 to 1.2%) |
+| 7 | 88/100 (88.0%; 80.0 to 93.6%) | 77/98 (78.6%; 69.1 to 86.2%) | 161/851 (18.9%; 16.3 to 21.7%) | 58/402 (14.4%; 11.1 to 18.2%) | 49/568 (8.6%; 6.5 to 11.2%) | 28/4541 (0.6%; 0.4 to 0.9%) |
+| 8 | 88/100 (88.0%; 80.0 to 93.6%) | 77/98 (78.6%; 69.1 to 86.2%) | 166/851 (19.5%; 16.9 to 22.3%) | 61/402 (15.2%; 11.8 to 19.1%) | 49/568 (8.6%; 6.5 to 11.2%) | 28/4541 (0.6%; 0.4 to 0.9%) |
+| 9a | 87/100 (87.0%; 78.8 to 92.9%) | 79/98 (80.6%; 71.4 to 87.9%) | 137/851 (16.1%; 13.7 to 18.7%) | 28/402 (7.0%; 4.7 to 9.9%) | 46/568 (8.1%; 6.0 to 10.7%) | 35/4541 (0.8%; 0.5 to 1.1%) |
+| 9b | 88/100 (88.0%; 80.0 to 93.6%) | 77/98 (78.6%; 69.1 to 86.2%) | 146/851 (17.2%; 14.7 to 19.9%) | 32/402 (8.0%; 5.5 to 11.1%) | 45/568 (7.9%; 5.8 to 10.5%) | 33/4541 (0.7%; 0.5 to 1.0%) |
+| 10 | 87/100 (87.0%; 78.8 to 92.9%) | 79/98 (80.6%; 71.4 to 87.9%) | 123/851 (14.5%; 12.2 to 17.0%) | 25/402 (6.2%; 4.1 to 9.0%) | 36/568 (6.3%; 4.5 to 8.7%) | 32/4541 (0.7%; 0.5 to 1.0%) |
+
+### Pancreatic and biliary index by stage, -20 C route
+
+| Stage | Pancreatic cancer | Biliary tract cancer |
+| --- | --- | --- |
+| 1 | 9/25 (36.0%; 18.0 to 57.5%) | 12/68 (17.6%; 9.5 to 28.8%) |
+| 2 | 29/131 (22.1%; 15.4 to 30.2%) | 8/43 (18.6%; 8.4 to 33.4%) |
+| 3 | 45/218 (20.6%; 15.5 to 26.6%) | 17/81 (21.0%; 12.7 to 31.5%) |
+| 4 | 76/383 (19.8%; 16.0 to 24.2%) | 20/103 (19.4%; 12.3 to 28.4%) |
+| not stated | 14/94 (14.9%; 8.4 to 23.7%) | 17/107 (15.9%; 9.5 to 24.2%) |
+
+### Gap in sensitivity between storage routes
+
+| Model | Gap in points (95% interval) |
+| --- | --- |
+| Oesophagus | 95.7 (86.9 to 97.6) |
+| Liver | 94.3 (85.8 to 96.5) |
+| Stomach | 98.9 (91.8 to 99.4) |
+| Bladder | 93.7 (89.0 to 95.6) |
+| Pancreatic cancer | 68.7 (60.5 to 74.1) |
+| Biliary tract cancer | 61.2 (51.3 to 68.8) |
+| miRBiT, breast, one hospital | 99.6 (94.6 to 99.8) |
+
+### miRBiT calls where both routes share the haemolysis marker level, GSE73002
+
+| Shared level | Marker, log2 | -20 C route | -80 C route |
+| --- | --- | --- | --- |
+| Full range of both routes | -2.66 to 5.49 | 1192/1197 (99.6%; 99.0 to 99.9%) | 0/74 (0.0%; 0.0 to 4.9%) |
+| 5th to 95th percentiles of both routes | 0.90 to 1.62 | 193/194 (99.5%; 97.2 to 100.0%) | 0/4 (0.0%; 0.0 to 60.2%) |
+
+### Cancers found by age and sex
+
+| Group | Oesophagus, -20 C | Oesophagus, -80 C | Liver, -20 C | Liver, -80 C | Stomach, -20 C | Stomach, -80 C | Bladder, -20 C |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| All | 553/566 | 1/49 | 335/348 | 1/52 | 1403/1418 | 0/50 | 377/399 |
+| Men | 461/471 | 0/43 | 258/270 | 0/41 | 992/1002 | 0/31 | 270/289 |
+| Women | 92/95 | 1/6 | 77/78 | 1/11 | 411/416 | 0/19 | 107/110 |
+| Below 60 | 109/111 | 1/9 | 54/59 | unknown | 367/369 | 0/10 | 69/75 |
+| 60 to 69 | 244/250 | 0/17 | 126/130 | unknown | 518/525 | 0/16 | 133/140 |
+| 70 and older | 200/205 | 0/23 | 155/159 | unknown | 518/524 | 0/24 | 175/184 |
+| Men, below 60 | 84/86 | 0/7 | 46/50 | unknown | 244/245 | 0/4 | 51/57 |
+| Men, 60 to 69 | 208/212 | 0/16 | 102/106 | unknown | 389/392 | 0/12 | 100/107 |
+| Men, 70 and older | 169/173 | 0/20 | 110/114 | unknown | 359/365 | 0/15 | 119/125 |
+| Women, below 60 | 25/25 | 1/2 | 8/9 | unknown | 123/124 | 0/6 | 18/18 |
+| Women, 60 to 69 | 36/38 | 0/1 | 24/24 | unknown | 129/133 | 0/4 | 33/33 |
+| Women, 70 and older | 31/32 | 0/3 | 45/45 | unknown | 159/159 | 0/9 | 56/59 |
+
+### Change of the stomach index between storage routes
+
+| microRNA | Weight | Mean change, log2 | Effect on the index |
+| --- | --- | --- | --- |
+| miR-4257 | 2.06054 | -2.57 | -5.30 |
+| miR-6785-5p | -1.25451 | 0.44 | -0.55 |
+| miR-187-5p | 0.834875 | 0.66 | 0.55 |
+| miR-5739 | -1.07189 | -0.90 | 0.96 |
+
 ### Printed formulas used without change
 
 | Model | Index, log2 values | Constant | Called cancer if |
@@ -150,6 +230,7 @@
 | Ovary | + 0.581 miR-320a + 0.691 miR-665 - 0.704 miR-3184-5p - 0.313 miR-6717-5p - 1.302 miR-4459 + 0.729 miR-6076 + 0.676 miR-3195 + 0.716 miR-1275 + 0.672 miR-3185 - 0.384 miR-4640-5p | -9.375 | index of 0 or more |
 | Breast 2016 | + 0.25 miR-1246 + 0.49 miR-1307-3p - 1.06 miR-4634 + 1.89 miR-6875-5p + 0.31 miR-6861-5p | -13.94 | index of 0 or more |
 | Lung 2020 | - 3.56049 miR-1268b + 1.99039 miR-6075 | 16.7999 | index of 0 or more |
+| Pancreatic and biliary | + 1.202 miR-6075 - 0.927 miR-6799-5p - 0.22 miR-125a-3p + 0.711 miR-6836-3p | -8.549 | index of 0 or more |
 | miRBiT | votes: miR-4258 > miR-4730; miR-663a > miR-1228-5p; miR-6787-5p > miR-6800-5p; miR-1469 > miR-1268a | none | 3 or 4 votes, or 2 votes including the first |
 
 ### Printed formulas applied to their own datasets, sensitivity / specificity

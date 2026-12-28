@@ -41,6 +41,7 @@ unzip -j /tmp/mirbit.zip 'data/test/*.csv' data/train/meta_train_full.csv -d stu
 | Follow-up checks | `python experiment/robustness.py` | `robustness.json` |
 | Normalisation control, slides | `python experiment/normalisation.py` | `normalisation.json` |
 | Counter-evidence | `python experiment/counter.py` | `counter.json` |
+| Reverse test, haemolysis marker, age and sex, gaps | `python experiment/crossroute.py` | `crossroute.json` |
 | Sample accounting, figure data | `python experiment/accounting.py`, `python experiment/figure_data.py` | `accounting.json`, `figure-data.json` |
 | Tables of the paper | `python experiment/tables.py` | `P/tables.md` |
 | Figures (needs `requirements-figures.txt`) | `python3 experiment/figures.py` | `P/figures/` |
@@ -61,6 +62,9 @@ Final test: `loader.py` and `secondary.py` were extended after the protocol was 
 3. Run it: `final_test.py run` writes a file identical to the locked one byte by byte, and refuses a second run.
 `normalisation.py`, `counter.py`, `accounting.py`, `figure_data.py`, `tables.py`, the miRBiT reproduction and the source audit were also run in a fresh clone of the code repository, with no change in any result file.
 Not checked: another computer.
+
+## Added on 28 Dec 2026
+`crossroute.py` follows `P/crossroute-plan.md`. Its results were known in a rough form before the plan was hashed. Two things were changed after the first run: samples with a blank miRBiT input are left out of the haemolysis comparison, as everywhere else (1,197 in place of 1,198 samples), and the calls in cancer-free people were counted for all 13 formulas and not only for the main one.
 
 ## Data availability
 All expression data are public in NCBI GEO under the accessions in `data-sources.json`. No new samples were collected. The sample map holds GEO accessions and chip codes, no personal data.

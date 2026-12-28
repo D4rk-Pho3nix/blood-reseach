@@ -56,8 +56,8 @@ def legend(figure, **where):
 def study():
     counts = read("accounting")
     s, d = counts["samples"], counts["datasets"]
-    figure, axis = plt.subplots(figsize=(WIDTH, 4.7))
-    axis.set(xlim=(0, 100), ylim=(0, 70))
+    figure, axis = plt.subplots(figsize=(WIDTH, 5.95))
+    axis.set(xlim=(0, 100), ylim=(-19.2, 72))
     axis.axis("off")
 
     def box(x, y, w, h, title, lines, edge=SOFT, fill="white"):
@@ -69,39 +69,47 @@ def study():
         axis.add_patch(FancyArrowPatch(start, end, arrowstyle="-|>", mutation_scale=8, color=SOFT, lw=0.9, shrinkA=1, shrinkB=1))
 
     warm, cold = "#fdf1ea", "#ecf4fd"
-    box(1, 54, 47, 14, "−20 °C route", ["biobank serum, Tokyo hospital campus", "cancers and benign patients of the cancer hospital", "one week at 4 °C before freezing, as two papers state"], WARM, warm)
+    axis.text(50, 69.2, "Storage as stated in the source papers, by group", ha="center", va="bottom", fontsize=6.8, color=SOFT)
+    box(1, 54, 47, 14, "−20 °C route", ["biobank serum, Tokyo hospital campus", "cancers and benign patients of the cancer hospital", "one week at 4 °C before freezing (two papers)"], WARM, warm)
     box(52, 54, 47, 14, "−80 °C route", ["geriatrics centre and Yokohama clinic: cancer-free only", "74 breast cancers of the cancer hospital (GSE73002)", "GSE59856 and GSE201359: cancers and controls"], COLD, cold)
     box(1, 37, 98, 11, "Linking of physical samples by chip code",
         [f"{len(d)} GEO series in the analyses   |   sample map of {s['map_rows']:,} entries   |   {s['audited']:,} distinct cancer-free samples audited",
          "removes repeated samples, finds samples used to build a model"])
-    box(1, 20, 98, 11, "Published models, formula and cut-off unchanged",
-        ["entry condition: reproduce the published accuracy", "8 cancer-specific indices and miRBiT from printed rules, 1 rebuilt model   |   1 rebuilt model failed and was left out"])
-    small = [("Calls by source", ["cancer-free samples", "GSE211692 and", "8 further series"]),
-             ("One hospital", ["breast cancers by route", "GSE73002", "exploratory"]),
-             ("Cancers at −80 °C", ["GSE59856: 398 of 400", "evaluable for miRBiT", "GSE201359: 128"]),
-             ("Training experiment", ["mixed or outside controls", "attempt 1: locked, failed", "attempt 2: exploratory"])]
-    for i, (title, lines) in enumerate(small):
-        x = 1 + i * 25
+    box(1, 20, 73, 11, "Published models, formula and cut-off unchanged",
+        ["entry condition: reproduce the published accuracy", "9 cancer-specific indices, miRBiT and 1 rebuilt model passed; 1 failed"])
+    box(76, 20, 23, 11, "Training experiment", ["secondary, GSE211692", "three control mixes"])
+    tests = [("Cancer-free samples", ["calls by source hospital", "GSE211692 and", "8 further series"]),
+             ("Other storage route", ["−80 °C: 4 indices, miRBiT", "400 and 128 cancers", "−20 °C: 1 index*"]),
+             ("One hospital", ["both routes, GSE73002", "1,206 and 74 cancers", "exploratory"]),
+             ("Locked success rule", ["attempt 1: failed", "attempt 2: exploratory", "external test: GSE201359"])]
+    for x, (title, lines) in zip((1, 26, 51, 76), tests):
         box(x, 0.5, 23, 13.5, title, lines)
         arrow((x + 11.5, 20), (x + 11.5, 14))
+        if x < 76:
+            arrow((x + 11.5, 0.5), (x + 11.5, -4.5))
+    box(1, -18.7, 73, 14.2, "Checks of the pattern",
+        ["value distribution   |   chip slides   |   blank values   |   overlap with training samples", "haemolysis marker*   |   age and sex*   |   all printed versions of one index*", "counter-evidence: breast index; liver disease patients stored at −80 °C (GSE113740)"])
     arrow((24.5, 54), (24.5, 48))
     arrow((75.5, 54), (75.5, 48))
-    arrow((50, 37), (50, 31))
+    arrow((37.5, 37), (37.5, 31))
+    arrow((87.5, 37), (87.5, 31))
     save(figure, "figure1_study")
 
 
 def routes():
     models, robust, kojima, shimomura, final, extra = (read(n) for n in ("multi-model", "robustness", "storage-kojima", "storage-shimomura", "final-test", "figure-data"))
+    back = read("crossroute")["reverse"]
     breast, groups = robust["breast 2016"]["GSE73002"], shimomura["groups"]
     places = final["models"]["mirbit"]
     rows = [(f"{n.capitalize()} index", models[n]["gse211692"]["own_cancer_minus20"], True, models[n]["minus80"]["cancers"], False) for n in ("oesophagus", "liver", "stomach", "bladder")]
+    rows += [(f"Pancreatic and biliary index: {short}*", back["minus20"][kind], False, back["minus80"][kind], True) for short, kind in (("pancreatic", "pancreatic cancer"), ("biliary", "biliary tract cancer"))]
     rows += [("miRBiT: bladder cancer", extra["mirbit_bladder_GSE211692"], True, None, False),
              ("miRBiT: urothelial cancer, Yokohama", None, False, places["yokohama_cancers"], False),
              ("miRBiT: urothelial cancer, Kanagawa", None, False, places["kanagawa_cancers"], False),
              ("miRBiT: six cancer types, second campus", None, False, kojima["all_cancers"]["mirbit"], False),
              ("miRBiT: breast cancer, one hospital*", groups["breast_cancer_minus20"]["mirbit"], True, groups["breast_cancer_minus80"]["mirbit"], False),
              ("Breast 2016 index, one hospital*", breast["breast cancer, -20 C (test)"], False, breast["breast cancer, -80 C (training)"], True)]
-    figure, axis = plt.subplots(figsize=(WIDTH * 0.62, 4.6))
+    figure, axis = plt.subplots(figsize=(WIDTH * 0.62, 5.3))
     for i, (_, warm, warm_seen, cold, cold_seen) in enumerate(rows):
         if warm:
             point(axis, i - (0.17 if cold else 0), warm, "-20 C", warm_seen)
@@ -117,7 +125,7 @@ def routes():
 def hospital():
     data, groups, breast = read("figure-data")["one_hospital"], read("storage-shimomura")["groups"], read("robustness")["breast 2016"]["GSE73002"]
     benign = {"miRBiT": groups["benign_breast_minus20"]["mirbit"], "Breast 2016": breast["benign breast disease, -20 C"]}
-    figure, axes = plt.subplots(1, 2, figsize=(WIDTH, 2.7), sharey=True, gridspec_kw={"wspace": 0.34})
+    figure, axes = plt.subplots(1, 2, figsize=(WIDTH - 1.4, 2.7), sharey=True, gridspec_kw={"wspace": 0.44})
     labels = ["Breast cancer, all", "Breast cancer, May 2015", "Breast cancer, 8 May 2015\n(only shared scan day)", "Benign breast disease"]
     for axis, model, title in zip(axes, ("miRBiT", "Breast 2016"), ("a  miRBiT", "b  Breast 2016 index")):
         for i, period in enumerate(("all", "May 2015", "8 May 2015")):

@@ -37,9 +37,9 @@
 35. Storage duration, freeze-thaw cycles and processing delay are not published per sample.
 36. Adjusted mutual information intervals by bootstrap fail for attributes with many categories; age intervals are not reported.
 37. The one-week refrigerator step is printed in two of the source papers (liver, ovary); whether it holds for every biobank sample is not known.
-38. Stage and age were not matched between the -20 C and -80 C cancers.
+38. Stage, age and sex were not matched between the -20 C and -80 C cancers. GEO holds age and sex per patient for GSE211692 and GSE59856 (no age for its liver cancers), none for GSE201359.
 39. No overlap-free -20 C sensitivity can be computed: nearly all -20 C cancers in GSE211692 are in the models' own datasets.
-40. The one model trained on -80 C cancers (breast 2016) finds cancer on both routes, so the failure is not universal.
+40. One of the two models trained on -80 C cancers (breast 2016) finds cancer on both routes, so the failure is not universal. The other (pancreas and biliary tract 2015) misses most cancers of the -20 C route.
 41. GSE201359 holds urothelial cancers; 14 of the 126 patients in its publication had upper-tract disease without bladder cancer.
 42. 174 of the 175 cancers of the -20 C route scanned in May 2015 are in the training collection of miRBiT, so the comparison within one month uses training samples on that side.
 43. The lung paper states -20 C for the Yokohama controls, five other papers state -80 C for the same clinic. The paper follows the five.
@@ -49,3 +49,7 @@
 47. The -80 C route is not one protocol: up to a day before serum separation in GSE59856, at once in GSE201359. Haemolysis is not reported.
 48. The normalisation control copies only the last step of quantile normalisation and raised false alarms of the oesophagus index in benign patients (49 to 155 of 568).
 49. Plans have no external time stamp and the study was not registered.
+50. GEO holds no storage field. Temperatures are stated by the source papers for groups and were assigned through the group labels in GEO (for GSE73002: `TR_B` 74 samples at -80 C, `TS_B` 1,206 at -20 C). No single sample was confirmed. The GEO summary of GSE73002 describes all 1,280 breast samples as biobank samples, the paper separates the 74.
+51. Only an experiment that divides serum of the same people over both routes can show the cause.
+52. The reverse test uses one index. It was prompted by an external reader and its rough results were known before the plan was hashed. Among the 13 printed formulas the share of -20 C pancreatic cancers found runs from 14.3% to 54.9%.
+53. The haemolysis marker (miR-451a minus miR-23a-3p) has published limits only for PCR. Between the 5th and 95th percentiles of both routes only 4 samples of the -80 C route remain.

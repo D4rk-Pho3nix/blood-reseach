@@ -1,0 +1,264 @@
+{
+ "indices": {
+  "oesophagus": {
+   "cancers": 566,
+   "group_size": 49,
+   "no_difference": {
+    "marked": 0.0,
+    "fisher_below_0.05": 0.021,
+    "pass": true
+   },
+   "known_shift": {
+    "found": {
+     "0.0": {
+      "audit": 553,
+      "expected": 553
+     },
+     "0.25": {
+      "audit": 357,
+      "expected": 357
+     },
+     "0.5": {
+      "audit": 52,
+      "expected": 52
+     },
+     "1.0": {
+      "audit": 1,
+      "expected": 1
+     },
+     "2.0": {
+      "audit": 0,
+      "expected": 0
+     }
+    },
+    "pass": true
+   },
+   "known_sensitivity": {
+    "marked": {
+     "0.05": 1.0,
+     "0.2": 0.997,
+     "0.5": 0.021,
+     "0.9": 0.0
+    },
+    "pass": true
+   },
+   "transplant": {
+    "minus20_values_in_minus80_rows": [
+     49,
+     50
+    ],
+    "same_samples_at_home": [
+     49,
+     50
+    ],
+    "cancer_free_unchanged": true,
+    "minus80_values_in_GSE211692": [
+     1,
+     49
+    ],
+    "real_audit": [
+     1,
+     49
+    ],
+    "pass": true
+   }
+  },
+  "liver": {
+   "cancers": 348,
+   "group_size": 52,
+   "no_difference": {
+    "marked": 0.0,
+    "fisher_below_0.05": 0.029,
+    "pass": true
+   },
+   "known_shift": {
+    "found": {
+     "0.0": {
+      "audit": 335,
+      "expected": 335
+     },
+     "0.25": {
+      "audit": 116,
+      "expected": 116
+     },
+     "0.5": {
+      "audit": 4,
+      "expected": 4
+     },
+     "1.0": {
+      "audit": 0,
+      "expected": 0
+     },
+     "2.0": {
+      "audit": 0,
+      "expected": 0
+     }
+    },
+    "pass": true
+   },
+   "known_sensitivity": {
+    "marked": {
+     "0.05": 1.0,
+     "0.2": 0.995,
+     "0.5": 0.016,
+     "0.9": 0.0
+    },
+    "pass": true
+   },
+   "transplant": {
+    "minus20_values_in_minus80_rows": [
+     49,
+     52
+    ],
+    "same_samples_at_home": [
+     49,
+     52
+    ],
+    "cancer_free_unchanged": true,
+    "minus80_values_in_GSE211692": [
+     1,
+     52
+    ],
+    "real_audit": [
+     1,
+     52
+    ],
+    "pass": true
+   }
+  },
+  "stomach": {
+   "cancers": 1418,
+   "group_size": 50,
+   "no_difference": {
+    "marked": 0.0,
+    "fisher_below_0.05": 0.014,
+    "pass": true
+   },
+   "known_shift": {
+    "found": {
+     "0.0": {
+      "audit": 1403,
+      "expected": 1403
+     },
+     "0.25": {
+      "audit": 1062,
+      "expected": 1062
+     },
+     "0.5": {
+      "audit": 197,
+      "expected": 197
+     },
+     "1.0": {
+      "audit": 0,
+      "expected": 0
+     },
+     "2.0": {
+      "audit": 0,
+      "expected": 0
+     }
+    },
+    "pass": true
+   },
+   "known_sensitivity": {
+    "marked": {
+     "0.05": 1.0,
+     "0.2": 0.994,
+     "0.5": 0.017,
+     "0.9": 0.0
+    },
+    "pass": true
+   },
+   "transplant": {
+    "minus20_values_in_minus80_rows": [
+     49,
+     50
+    ],
+    "same_samples_at_home": [
+     49,
+     50
+    ],
+    "cancer_free_unchanged": true,
+    "minus80_values_in_GSE211692": [
+     0,
+     50
+    ],
+    "real_audit": [
+     0,
+     50
+    ],
+    "pass": true
+   }
+  },
+  "bladder": {
+   "cancers": 399,
+   "group_size": 120,
+   "no_difference": {
+    "marked": 0.0,
+    "fisher_below_0.05": 0.034,
+    "pass": true
+   },
+   "known_shift": {
+    "found": {
+     "0.0": {
+      "audit": 377,
+      "expected": 377
+     },
+     "0.25": {
+      "audit": 80,
+      "expected": 80
+     },
+     "0.5": {
+      "audit": 2,
+      "expected": 2
+     },
+     "1.0": {
+      "audit": 0,
+      "expected": 0
+     },
+     "2.0": {
+      "audit": 0,
+      "expected": 0
+     }
+    },
+    "pass": true
+   },
+   "known_sensitivity": {
+    "marked": {
+     "0.05": 1.0,
+     "0.2": 1.0,
+     "0.5": 0.018,
+     "0.9": 0.0
+    },
+    "pass": true
+   },
+   "transplant": {
+    "minus20_values_in_minus80_rows": [
+     122,
+     128
+    ],
+    "same_samples_at_home": [
+     122,
+     128
+    ],
+    "cancer_free_unchanged": true,
+    "minus80_values_in_GSE211692": [
+     1,
+     120
+    ],
+    "real_audit": [
+     1,
+     120
+    ],
+    "pass": true
+   }
+  }
+ },
+ "mirbit": {
+  "samples": 16190,
+  "called_before": 10540,
+  "calls_changed_by_a_constant": 0,
+  "called_after_lowering": 0,
+  "pass": true
+ },
+ "reading": "the audit gives the planted answer"
+}

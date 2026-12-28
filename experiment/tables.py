@@ -1,5 +1,6 @@
 from typing import NamedTuple
 
+import crossroute
 import guard
 import multimodel
 import published
@@ -27,18 +28,18 @@ class Dataset(NamedTuple):
 CONTROLS = "internal controls"
 BIOBANK = "cancers -20 °C; hospital controls -20 °C; outside controls -80 °C"
 DATASETS = (
-    Dataset("GSE211692", "p009", "9,921 / 6,245 / 24", "biobank and outside samples differ; temperatures in the papers below", CONTROLS, "audit, training, miRBiT training set"),
-    Dataset("GSE122497", "p837", "566 / 4,965 / 0", BIOBANK, CONTROLS, "audit, oesophagus index"),
-    Dataset("GSE113486", "p838", "872 / 100 / 0", "cancers -20 °C; outside controls -80 °C", CONTROLS, "audit, bladder index"),
-    Dataset("GSE113740", "p824", "645 / 1,033 / 139", BIOBANK + "; cancers one week at 4 °C first; liver disease patients of Osaka -80 °C", CONTROLS, "audit, liver index"),
-    Dataset("GSE164174", "p797", "1,517 / 1,417 / 0", BIOBANK, CONTROLS, "audit, stomach index"),
-    Dataset("GSE139031", "p841", "240 / 314 / 26", BIOBANK, CONTROLS, "audit, brain index"),
-    Dataset("GSE106817", "p839", "1,179 / 2,788 / 79", BIOBANK + "; biobank serum one week at 4 °C first", CONTROLS, "audit, ovary index"),
-    Dataset("GSE137140", "p793", "1,746 / 2,178 / 0", "all -20 °C; conflicts with the papers above, see text", CONTROLS, "audit, lung index"),
-    Dataset("GSE112264", "p850", "1,309 / 282 / 0", "cancers -20 °C; outside controls -80 °C", CONTROLS, "audit"),
-    Dataset("GSE73002", "p835", "1,280 / 2,833 / 0", "breast cancer: 74 at -80 °C, 1,206 at -20 °C; benign breast disease -20 °C; other patients -80 °C", CONTROLS, "one hospital, two routes"),
-    Dataset("GSE59856", "p836", "400 / 171 / 0", "all -80 °C, serum within a day", "quantile", "second campus"),
-    Dataset("GSE201359", "p814", "128 / 50 / 0", "all -80 °C, serum at once, at most 5 months", CONTROLS, "external hospitals"),
+    Dataset("GSE211692", "p009, p856", "9,921 / 6,245 / 24", "biobank and outside samples differ; temperatures in the papers below", CONTROLS, "audit, training, miRBiT training set, reverse test"),
+    Dataset("GSE122497", "p837, p857", "566 / 4,965 / 0", BIOBANK, CONTROLS, "audit, oesophagus index"),
+    Dataset("GSE113486", "p838, p858", "872 / 100 / 0", "cancers -20 °C; outside controls -80 °C", CONTROLS, "audit, bladder index"),
+    Dataset("GSE113740", "p824, p859", "645 / 1,033 / 139", BIOBANK + "; cancers one week at 4 °C first; liver disease patients of Osaka -80 °C", CONTROLS, "audit, liver index"),
+    Dataset("GSE164174", "p797, p860", "1,517 / 1,417 / 0", BIOBANK, CONTROLS, "audit, stomach index"),
+    Dataset("GSE139031", "p841, p861", "240 / 314 / 26", BIOBANK, CONTROLS, "audit, brain index"),
+    Dataset("GSE106817", "p839, p862", "1,179 / 2,788 / 79", BIOBANK + "; biobank serum one week at 4 °C first", CONTROLS, "audit, ovary index"),
+    Dataset("GSE137140", "p793, p863", "1,746 / 2,178 / 0", "all -20 °C; conflicts with the papers above, see text", CONTROLS, "audit, lung index"),
+    Dataset("GSE112264", "p850, p864", "1,309 / 282 / 0", "cancers -20 °C; outside controls -80 °C", CONTROLS, "audit"),
+    Dataset("GSE73002", "p835, p865", "1,280 / 2,833 / 0", "breast cancer: 74 at -80 °C, 1,206 at -20 °C; benign breast disease -20 °C; other patients -80 °C", CONTROLS, "one hospital, two routes"),
+    Dataset("GSE59856", "p836, p866", "400 / 171 / 0", "all -80 °C, serum within a day", "quantile", "second campus, reverse test"),
+    Dataset("GSE201359", "p814, p867", "128 / 50 / 0", "all -80 °C, serum at once, at most 5 months", CONTROLS, "external hospitals"),
 )
 TYPES = {"prostate": "Prostate", "bone_soft_tissue": "Bone and soft tissue", "breast_ovary": "Breast and ovary"}
 
@@ -174,9 +175,37 @@ def counter_tables():
             table("Direction of the microRNAs of the bladder index", ["microRNA", "Weight", "Own data, cancer / free", "In cancer", "GSE201359, cancer / free", "In cancer"], genes)]
 
 
+def points(gap):
+    low, high = (100 * q for q in gap["interval"])
+    return f"{100 * gap['difference']:.1f} ({low:.1f} to {high:.1f})"
+
+
+def crossroute_tables():
+    data = read("crossroute")
+    back, marker, ages, gaps = (data[k] for k in ("reverse", "haemolysis", "age_and_sex", "gaps"))
+    names = {"pancreatic cancer": "Pancreatic cancer", "biliary tract cancer": "Biliary tract cancer"}
+    main = [[label, cell(back["minus80"][k]), cell(back["minus20"][k]), points(gaps[k]), cell(back["minus20_mapped"][k])] for k, label in names.items()]
+    sizes = [[n, *(cell(r[route][k]) for route in ("minus80", "minus20") for k in names), cell(r["cancer_free"]["benign_minus20"]), cell(r["cancer_free"]["outside_minus80"])]
+             for n, r in back["all_printed_formulas"].items()]
+    stage = [["not stated" if s == "NA" else s, *(cell(back["minus20_by_stage"][k][s]) for k in names)] for s in ("1", "2", "3", "4", "NA")]
+    short = lambda r: "unknown" if r is None else f"{r['called_cancer']}/{r['total']}"
+    columns = [(n, route) for n, parts in ages.items() for route in parts]
+    people = [[g.capitalize(), *(short(ages[n][route][g]) for n, route in columns)] for g in next(iter(ages["oesophagus"].values()))]
+    spans = [[label, f"{marker[k]['range'][0]:.2f} to {marker[k]['range'][1]:.2f}", cell(marker[k]["-20 C"]), cell(marker[k]["-80 C"])]
+             for k, label in (("full range", "Full range of both routes"), ("percentiles 5 to 95", "5th to 95th percentiles of both routes"))]
+    parts = [[p, f"{r['weight']:g}", f"{r['change']:.2f}", f"{r['effect']:.2f}"] for p, r in data["stomach"].items()]
+    return [table("Pancreatic and biliary index on cancers of the two storage routes", ["Cancer", "Own data, -80 C route", "GSE211692, -20 C route", "Gap in points (95% interval)", "-20 C route, value distribution of GSE59856"], main),
+            table("All printed formulas of the pancreatic and biliary study", ["Formula", "Pancreatic, -80 C", "Biliary, -80 C", "Pancreatic, -20 C", "Biliary, -20 C", "Cancer hospital, cancer-free, -20 C", "Outside controls, -80 C"], sizes),
+            table("Pancreatic and biliary index by stage, -20 C route", ["Stage", *names.values()], stage),
+            table("Gap in sensitivity between storage routes", ["Model", "Gap in points (95% interval)"], [[n if n.startswith("miRBiT") else n.capitalize(), points(g)] for n, g in gaps.items()]),
+            table("miRBiT calls where both routes share the haemolysis marker level, GSE73002", ["Shared level", "Marker, log2", "-20 C route", "-80 C route"], spans),
+            table("Cancers found by age and sex", ["Group", *(f"{n.capitalize()}, {route}" for n, route in columns)], people),
+            table("Change of the stomach index between storage routes", ["microRNA", "Weight", "Mean change, log2", "Effect on the index"], parts)]
+
+
 def formula_table():
     signed = lambda weights: " ".join(f"{'-' if w < 0 else '+'} {abs(w):g} {name.replace('hsa-', '')}" for name, w in weights.items())
-    entries = [(n.capitalize(), m.weights, m.constant) for n, m in multimodel.MODELS.items()] + [("Lung 2020", published.LUNG_WEIGHTS, published.LUNG_CONSTANT)]
+    entries = [(n.capitalize(), m.weights, m.constant) for n, m in multimodel.MODELS.items()] + [("Lung 2020", published.LUNG_WEIGHTS, published.LUNG_CONSTANT), ("Pancreatic and biliary", *crossroute.PRINTED["4"])]
     rules = "; ".join(f"{a} > {b}".replace("hsa-", "") for a, b in published.MIRBIT_RULES)
     return [table("Printed formulas used without change", ["Model", "Index, log2 values", "Constant", "Called cancer if"],
                   [*([n, signed(w), f"{c:.10g}", "index of 0 or more"] for n, w, c in entries), ["miRBiT", f"votes: {rules}", "none", "3 or 4 votes, or 2 votes including the first"]])]
@@ -187,4 +216,4 @@ def store(path, text):
 
 
 if __name__ == "__main__":
-    store(PAPER / "tables.md", "\n\n".join([*dataset_table(), *accounting_table(), *blank_table(), *overlap_table(), *external_table(), *normalisation_table(), *counter_tables(), *formula_table(), *reproduction_table(), *source_table(), *storage_table(), *training_table(), *shortcut_table()]))
+    store(PAPER / "tables.md", "\n\n".join([*dataset_table(), *accounting_table(), *blank_table(), *overlap_table(), *external_table(), *normalisation_table(), *counter_tables(), *crossroute_tables(), *formula_table(), *reproduction_table(), *source_table(), *storage_table(), *training_table(), *shortcut_table()]))

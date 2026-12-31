@@ -22,7 +22,29 @@ LOCKS = {"GSE211692": ("success.json", "success.lock"), "GSE201359": ("final-tes
          "robustness": ("robustness-plan.md", "robustness-plan.lock"),
          "normalisation": ("normalisation-plan.md", "normalisation-plan.lock"),
          "planted": ("planted-plan.md", "planted-plan.lock"),
-         "crossroute": ("crossroute-plan.md", "crossroute-plan.lock")}
+         "crossroute": ("crossroute-plan.md", "crossroute-plan.lock"),
+         "rivals": ("gap-review/rivals-plan.md", "gap-review/rivals-plan.lock"),
+         "periods": ("gap-review/periods-plan.md", "gap-review/periods-plan.lock"),
+         "surgery": ("gap-review/surgery-plan.md", "gap-review/surgery-plan.lock"),
+         "same_month": ("gap-review/same-month-plan.md", "gap-review/same-month-plan.lock"),
+         "slide_series": ("gap-review/slide-series-plan.md", "gap-review/slide-series-plan.lock"),
+         "benign_types": ("gap-review/benign-types-plan.md", "gap-review/benign-types-plan.lock"),
+         "further_rules": ("gap-review/further-rules-plan.md", "gap-review/further-rules-plan.lock"),
+         "later_rules": ("gap-review/later-rules-plan.md", "gap-review/later-rules-plan.lock"),
+         "twelve_markers": ("gap-review/twelve-markers-plan.md", "gap-review/twelve-markers-plan.lock"),
+         "thirteen_cancers": ("gap-review/thirteen-cancers-plan.md", "gap-review/thirteen-cancers-plan.lock"),
+         "completion": ("gap-review/completion-plan.md", "gap-review/completion-plan.lock"),
+         "rebuilt": ("gap-review/rebuilt-plan.md", "gap-review/rebuilt-plan.lock"),
+         "draws": ("gap-review/draws-plan.md", "gap-review/draws-plan.lock"),
+         "late_series": ("gap-review/late-series-plan.md", "gap-review/late-series-plan.lock"),
+         "inside_route": ("gap-review/inside-route-plan.md", "gap-review/inside-route-plan.lock"),
+         "inside_hospital": ("gap-review/inside-hospital-plan.md", "gap-review/inside-hospital-plan.lock"),
+         "late_counter": ("gap-review/late-counter-plan.md", "gap-review/late-counter-plan.lock"),
+         "late_liver": ("gap-review/late-liver-plan.md", "gap-review/late-liver-plan.lock"),
+         "late_marker": ("gap-review/late-marker-plan.md", "gap-review/late-marker-plan.lock"),
+         "seven_cancers": ("gap-review/seven-cancers-plan.md", "gap-review/seven-cancers-plan.lock"),
+         "published_transfers": ("gap-review/published-transfers-plan.md", "gap-review/published-transfers-plan.lock"),
+         "seven_counter": ("gap-review/seven-counter-plan.md", "gap-review/seven-counter-plan.lock")}
 
 
 class LockError(RuntimeError):

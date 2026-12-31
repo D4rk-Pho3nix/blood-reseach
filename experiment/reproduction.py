@@ -66,11 +66,11 @@ def t_statistics(x, cancer):
     return (a.mean(0) - b.mean(0)) / np.sqrt(pooled * (1 / len(a) + 1 / len(b)))
 
 
-def reproduce_p804():
+def reproduce_p804(seed=None, data=None):
     spec = RECONSTRUCTIONS["p804"]
-    chips, cancer, hospital, values, probes = lung_set()
+    chips, cancer, hospital, values, probes = data or lung_set()
     x = published.columns(values, probes, spec["mirnas"])
-    rng = np.random.default_rng(spec["seed"])
+    rng = np.random.default_rng(spec["seed"] if seed is None else seed)
     pools = ((cancer, spec["cancers"]), (~cancer & (hospital == "cancer hospital"), spec["controls_per_hospital"]),
              (~cancer & (hospital == "Yokohama"), spec["controls_per_hospital"]))
     draw = np.concatenate([rng.choice(np.flatnonzero(mask), n, replace=False) for mask, n in pools])

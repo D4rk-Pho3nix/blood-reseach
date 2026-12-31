@@ -1,0 +1,3722 @@
+{
+ "breast": {
+  "called": {
+   "biliary tract cancer": {
+    "called_cancer": 288,
+    "total": 402,
+    "share": 0.7164179104477612,
+    "interval": [
+     0.6696280841508659,
+     0.7599882647892876
+    ],
+    "left_out_blank": 0
+   },
+   "bladder cancer": {
+    "called_cancer": 199,
+    "total": 399,
+    "share": 0.49874686716791977,
+    "interval": [
+     0.44860037190785035,
+     0.5489120816521508
+    ],
+    "left_out_blank": 0
+   },
+   "bone and soft tissue sarcomas": {
+    "called_cancer": 98,
+    "total": 299,
+    "share": 0.3277591973244147,
+    "interval": [
+     0.27482457223531376,
+     0.3841480458326944
+    ],
+    "left_out_blank": 0
+   },
+   "breast cancer": {
+    "called_cancer": 630,
+    "total": 675,
+    "share": 0.9333333333333333,
+    "interval": [
+     0.9118088589303418,
+     0.9509607880440016
+    ],
+    "left_out_blank": 0
+   },
+   "colorectal cancer": {
+    "called_cancer": 1037,
+    "total": 1596,
+    "share": 0.649749373433584,
+    "interval": [
+     0.6257731431537061,
+     0.6731733922978057
+    ],
+    "left_out_blank": 0
+   },
+   "esophageal squamous cell cancer": {
+    "called_cancer": 282,
+    "total": 566,
+    "share": 0.49823321554770317,
+    "interval": [
+     0.456260098891464,
+     0.5402248620669567
+    ],
+    "left_out_blank": 0
+   },
+   "gastric cancer": {
+    "called_cancer": 1043,
+    "total": 1418,
+    "share": 0.735543018335684,
+    "interval": [
+     0.7117619794005514,
+     0.7583440805293289
+    ],
+    "left_out_blank": 0
+   },
+   "hepatocellular cancer": {
+    "called_cancer": 209,
+    "total": 348,
+    "share": 0.6005747126436781,
+    "interval": [
+     0.5470022128209069,
+     0.6524204965519227
+    ],
+    "left_out_blank": 0
+   },
+   "intraparenchymal brain tumors": {
+    "called_cancer": 99,
+    "total": 241,
+    "share": 0.4107883817427386,
+    "interval": [
+     0.34804189802082713,
+     0.47575729105368586
+    ],
+    "left_out_blank": 0
+   },
+   "lung cancer": {
+    "called_cancer": 1153,
+    "total": 1699,
+    "share": 0.6786344908769865,
+    "interval": [
+     0.655839981829848,
+     0.7008102790692374
+    ],
+    "left_out_blank": 0
+   },
+   "ovarian cancer": {
+    "called_cancer": 239,
+    "total": 400,
+    "share": 0.5975,
+    "interval": [
+     0.5476157756295734,
+     0.6459305609376007
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer": {
+    "called_cancer": 587,
+    "total": 851,
+    "share": 0.6897767332549941,
+    "interval": [
+     0.6574914768890503,
+     0.7207413101618307
+    ],
+    "left_out_blank": 0
+   },
+   "prostate cancer": {
+    "called_cancer": 904,
+    "total": 1027,
+    "share": 0.8802336903602727,
+    "interval": [
+     0.8587923403142843,
+     0.8994662783903078
+    ],
+    "left_out_blank": 0
+   },
+   "all benign patients": {
+    "called_cancer": 477,
+    "total": 568,
+    "share": 0.8397887323943662,
+    "interval": [
+     0.8069898134524156,
+     0.8690022056573834
+    ],
+    "left_out_blank": 0
+   },
+   "benign, men": {
+    "called_cancer": 313,
+    "total": 359,
+    "share": 0.871866295264624,
+    "interval": [
+     0.8328082149649091,
+     0.9046414531919714
+    ],
+    "left_out_blank": 0
+   },
+   "benign, women": {
+    "called_cancer": 164,
+    "total": 209,
+    "share": 0.784688995215311,
+    "interval": [
+     0.7227111226460476,
+     0.8384027151942739
+    ],
+    "left_out_blank": 0
+   },
+   "benign, breast or ovary disease": {
+    "called_cancer": 53,
+    "total": 59,
+    "share": 0.8983050847457628,
+    "interval": [
+     0.7916804508244976,
+     0.9617555070893478
+    ],
+    "left_out_blank": 0
+   },
+   "outside controls": {
+    "called_cancer": 933,
+    "total": 4541,
+    "share": 0.20546135212508257,
+    "interval": [
+     0.19379200308242497,
+     0.2175106868823421
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "breast cancer against": {
+   "all benign patients": {
+    "auc": {
+     "auc": 0.5745670318205529,
+     "interval": [
+      0.5427713875847678,
+      0.6057982524778299
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.05185185185185185,
+     "interval": [
+      0.025185185185185185,
+      0.09188888888888869
+     ]
+    },
+    "cancers": {
+     "called_cancer": 630,
+     "total": 675,
+     "share": 0.9333333333333333,
+     "interval": [
+      0.9118088589303418,
+      0.9509607880440016
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 477,
+     "total": 568,
+     "share": 0.8397887323943662,
+     "interval": [
+      0.8069898134524156,
+      0.8690022056573834
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "benign, women": {
+    "auc": {
+     "auc": 0.6142973595605175,
+     "interval": [
+      0.5694219386850965,
+      0.6598213716108453
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.03259259259259259,
+     "interval": [
+      0.008888888888888889,
+      0.05925925925925926
+     ]
+    },
+    "cancers": {
+     "called_cancer": 630,
+     "total": 675,
+     "share": 0.9333333333333333,
+     "interval": [
+      0.9118088589303418,
+      0.9509607880440016
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 164,
+     "total": 209,
+     "share": 0.784688995215311,
+     "interval": [
+      0.7227111226460476,
+      0.8384027151942739
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "benign, breast or ovary disease": {
+    "auc": {
+     "auc": 0.5512366603892027,
+     "interval": [
+      0.46372755806654115,
+      0.6371757689893283
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.025185185185185185,
+     "interval": [
+      0.0,
+      0.04888888888888889
+     ]
+    },
+    "cancers": {
+     "called_cancer": 630,
+     "total": 675,
+     "share": 0.9333333333333333,
+     "interval": [
+      0.9118088589303418,
+      0.9509607880440016
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 53,
+     "total": 59,
+     "share": 0.8983050847457628,
+     "interval": [
+      0.7916804508244976,
+      0.9617555070893478
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "outside controls": {
+    "auc": {
+     "auc": 0.9483912011549096,
+     "interval": [
+      0.9373941863025765,
+      0.9588667775901866
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.8177777777777778,
+     "interval": [
+      0.7866666666666666,
+      0.8489259259259258
+     ]
+    },
+    "cancers": {
+     "called_cancer": 630,
+     "total": 675,
+     "share": 0.9333333333333333,
+     "interval": [
+      0.9118088589303418,
+      0.9509607880440016
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 933,
+     "total": 4541,
+     "share": 0.20546135212508257,
+     "interval": [
+      0.19379200308242497,
+      0.2175106868823421
+     ],
+     "left_out_blank": 0
+    }
+   }
+  }
+ },
+ "release": {
+  "chips": 1377,
+  "models": {
+   "oesophagus": {
+    "equal": {
+     "called_cancer": 1366,
+     "total": 1376,
+     "share": 0.9927325581395349,
+     "interval": [
+      0.9866756488581219,
+      0.9965096390267724
+     ]
+    },
+    "called_release_20": 63,
+    "called_release_21": 55,
+    "median_shift": 0.05531579660463137
+   },
+   "bladder": {
+    "equal": {
+     "called_cancer": 1365,
+     "total": 1371,
+     "share": 0.9956236323851203,
+     "interval": [
+      0.9904989964727635,
+      0.9983923083321469
+     ]
+    },
+    "called_release_20": 9,
+    "called_release_21": 13,
+    "median_shift": -0.2666732121205442
+   },
+   "liver": {
+    "equal": {
+     "called_cancer": 1366,
+     "total": 1375,
+     "share": 0.9934545454545455,
+     "interval": [
+      0.9876112012570549,
+      0.9970027622739799
+     ]
+    },
+    "called_release_20": 25,
+    "called_release_21": 18,
+    "median_shift": 0.16266472423648892
+   },
+   "stomach": {
+    "equal": {
+     "called_cancer": 1370,
+     "total": 1376,
+     "share": 0.9956395348837209,
+     "interval": [
+      0.9905334318065212,
+      0.9983981561902243
+     ]
+    },
+    "called_release_20": 56,
+    "called_release_21": 54,
+    "median_shift": 0.056901445734499845
+   },
+   "glioma": {
+    "equal": {
+     "called_cancer": 1367,
+     "total": 1375,
+     "share": 0.9941818181818182,
+     "interval": [
+      0.9885682075736498,
+      0.9974848752420181
+     ]
+    },
+    "called_release_20": 13,
+    "called_release_21": 5,
+    "median_shift": 0.3069091603445955
+   },
+   "ovary": {
+    "equal": {
+     "called_cancer": 1335,
+     "total": 1374,
+     "share": 0.9716157205240175,
+     "interval": [
+      0.9614005535234944,
+      0.9797398361163553
+     ]
+    },
+    "called_release_20": 139,
+    "called_release_21": 130,
+    "median_shift": 0.13619990110397495
+   },
+   "breast 2016": {
+    "equal": {
+     "called_cancer": 1283,
+     "total": 1377,
+     "share": 0.9317356572258533,
+     "interval": [
+      0.9171072847678183,
+      0.9444865065848962
+     ]
+    },
+    "called_release_20": 777,
+    "called_release_21": 683,
+    "median_shift": 0.1880003309249858
+   },
+   "lung 2020": {
+    "equal": {
+     "called_cancer": 1374,
+     "total": 1377,
+     "share": 0.9978213507625272,
+     "interval": [
+      0.9936463835071161,
+      0.999550484602551
+     ]
+    },
+    "called_release_20": 10,
+    "called_release_21": 13,
+    "median_shift": -0.15701059894561453
+   },
+   "pancreatic and biliary": {
+    "equal": {
+     "called_cancer": 1375,
+     "total": 1377,
+     "share": 0.9985475671750181,
+     "interval": [
+      0.9947632574425548,
+      0.9998240552216072
+     ]
+    },
+    "called_release_20": 8,
+    "called_release_21": 6,
+    "median_shift": 0.07659971904754759
+   },
+   "miRBiT": {
+    "equal": {
+     "called_cancer": 1375,
+     "total": 1377,
+     "share": 0.9985475671750181,
+     "interval": [
+      0.9947632574425548,
+      0.9998240552216072
+     ]
+    },
+    "called_release_20": 587,
+    "called_release_21": 589,
+    "median_shift": null
+   }
+  }
+ },
+ "scans": {
+  "miRBiT by year": {
+   "cancers": {
+    "2015": {
+     "called_cancer": 4475,
+     "total": 4484,
+     "share": 0.997992863514719,
+     "interval": [
+      0.9961932641893303,
+      0.9990818115115305
+     ]
+    },
+    "2016": {
+     "called_cancer": 5043,
+     "total": 5057,
+     "share": 0.9972315602135654,
+     "interval": [
+      0.9953593867497472,
+      0.9984856673213672
+     ]
+    },
+    "2017": {
+     "called_cancer": 306,
+     "total": 307,
+     "share": 0.996742671009772,
+     "interval": [
+      0.9819858786018678,
+      0.9999175349705113
+     ]
+    },
+    "2018": {
+     "called_cancer": 73,
+     "total": 73,
+     "share": 1.0,
+     "interval": [
+      0.9507229391041407,
+      1.0
+     ]
+    }
+   },
+   "benign patients": {
+    "2015": {
+     "called_cancer": 310,
+     "total": 310,
+     "share": 1.0,
+     "interval": [
+      0.9881709092315293,
+      1.0
+     ]
+    },
+    "2016": {
+     "called_cancer": 28,
+     "total": 28,
+     "share": 1.0,
+     "interval": [
+      0.8765638814997362,
+      1.0
+     ]
+    },
+    "2017": {
+     "called_cancer": 230,
+     "total": 230,
+     "share": 1.0,
+     "interval": [
+      0.9840893272522332,
+      1.0
+     ]
+    }
+   },
+   "outside controls": {
+    "2015": {
+     "called_cancer": 9,
+     "total": 1782,
+     "share": 0.005050505050505051,
+     "interval": [
+      0.002311934838612295,
+      0.009565690719533872
+     ]
+    },
+    "2016": {
+     "called_cancer": 7,
+     "total": 1941,
+     "share": 0.0036063884595569293,
+     "interval": [
+      0.0014511468290421727,
+      0.0074163372627825686
+     ]
+    },
+    "2017": {
+     "called_cancer": 1,
+     "total": 818,
+     "share": 0.0012224938875305623,
+     "interval": [
+      3.09503865333706e-05,
+      0.006792296925250873
+     ]
+    }
+   }
+  },
+  "indices by month": {
+   "oesophagus": {
+    "201508": {
+     "called_cancer": 82,
+     "total": 87,
+     "share": 0.9425287356321839,
+     "interval": [
+      0.8709575437120743,
+      0.9810781098310307
+     ]
+    },
+    "201509": {
+     "called_cancer": 8,
+     "total": 12,
+     "share": 0.6666666666666666,
+     "interval": [
+      0.34887550641881554,
+      0.9007539088504167
+     ]
+    },
+    "201510": {
+     "called_cancer": 143,
+     "total": 146,
+     "share": 0.9794520547945206,
+     "interval": [
+      0.9411260725456361,
+      0.9957423073774588
+     ]
+    },
+    "201511": {
+     "called_cancer": 319,
+     "total": 320,
+     "share": 0.996875,
+     "interval": [
+      0.9827124795231049,
+      0.9999208849798074
+     ]
+    }
+   },
+   "bladder": {
+    "201607": {
+     "called_cancer": 262,
+     "total": 271,
+     "share": 0.966789667896679,
+     "interval": [
+      0.9378947066750315,
+      0.984703793973781
+     ]
+    },
+    "201608": {
+     "called_cancer": 108,
+     "total": 110,
+     "share": 0.9818181818181818,
+     "interval": [
+      0.935862460622547,
+      0.9977904628251038
+     ]
+    },
+    "201609": {
+     "called_cancer": 7,
+     "total": 18,
+     "share": 0.3888888888888889,
+     "interval": [
+      0.1729858547897518,
+      0.6425487941069373
+     ]
+    }
+   },
+   "liver": {
+    "201507": {
+     "called_cancer": 144,
+     "total": 150,
+     "share": 0.96,
+     "interval": [
+      0.9149721852818012,
+      0.985181478885102
+     ]
+    },
+    "201508": {
+     "called_cancer": 45,
+     "total": 45,
+     "share": 1.0,
+     "interval": [
+      0.9212948995931569,
+      1.0
+     ]
+    },
+    "201602": {
+     "called_cancer": 146,
+     "total": 153,
+     "share": 0.954248366013072,
+     "interval": [
+      0.9080078570890482,
+      0.9814102850926056
+     ]
+    }
+   },
+   "stomach": {
+    "201601": {
+     "called_cancer": 295,
+     "total": 296,
+     "share": 0.9966216216216216,
+     "interval": [
+      0.9813215981364611,
+      0.9999144705227723
+     ]
+    },
+    "201602": {
+     "called_cancer": 134,
+     "total": 134,
+     "share": 1.0,
+     "interval": [
+      0.9728465171201998,
+      1.0
+     ]
+    },
+    "201605": {
+     "called_cancer": 574,
+     "total": 584,
+     "share": 0.9828767123287672,
+     "interval": [
+      0.9687356873729506,
+      0.9917589539768736
+     ]
+    },
+    "201606": {
+     "called_cancer": 387,
+     "total": 389,
+     "share": 0.9948586118251928,
+     "interval": [
+      0.9815518447180378,
+      0.9993767464388011
+     ]
+    },
+    "201607": {
+     "called_cancer": 13,
+     "total": 15,
+     "share": 0.8666666666666667,
+     "interval": [
+      0.5953973033966279,
+      0.9834240865599164
+     ]
+    }
+   }
+  },
+  "miRBiT, GSE73002 -20 C, not in training": {
+   "201409": {
+    "called_cancer": 10,
+    "total": 10,
+    "share": 1.0,
+    "interval": [
+     0.6915028921812392,
+     1.0
+    ]
+   },
+   "201501": {
+    "called_cancer": 37,
+    "total": 37,
+    "share": 1.0,
+    "interval": [
+     0.9051094125850101,
+     1.0
+    ]
+   },
+   "201502": {
+    "called_cancer": 228,
+    "total": 230,
+    "share": 0.991304347826087,
+    "interval": [
+     0.9689430728230846,
+     0.9989451758915484
+    ]
+   },
+   "201503": {
+    "called_cancer": 253,
+    "total": 253,
+    "share": 1.0,
+    "interval": [
+     0.9855252302930758,
+     1.0
+    ]
+   },
+   "201504": {
+    "called_cancer": 127,
+    "total": 129,
+    "share": 0.9844961240310077,
+    "interval": [
+     0.9451174296304097,
+     0.9981168628015715
+    ]
+   }
+  }
+ },
+ "reverse_ranking": {
+  "pancreatic cancer": {
+   "own data, healthy volunteers": {
+    "auc": {
+     "auc": 0.9897333333333334,
+     "interval": [
+      0.9755316666666667,
+      0.9990666666666667
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.97,
+     "interval": [
+      0.92,
+      1.0
+     ]
+    },
+    "cancers": {
+     "called_cancer": 89,
+     "total": 100,
+     "share": 0.89,
+     "interval": [
+      0.8116988678035574,
+      0.9437929797145125
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "benign patients, -20 C": {
+    "auc": {
+     "auc": 0.7349390112709158,
+     "interval": [
+      0.7086045724996276,
+      0.761744933466841
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.17743830787309048,
+     "interval": [
+      0.1128084606345476,
+      0.2244418331374853
+     ]
+    },
+    "cancers": {
+     "called_cancer": 173,
+     "total": 851,
+     "share": 0.20329024676850763,
+     "interval": [
+      0.1767289819548523,
+      0.23192371120436941
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 37,
+     "total": 568,
+     "share": 0.06514084507042253,
+     "interval": [
+      0.046276289643989284,
+      0.08867313500585831
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "outside controls, -80 C": {
+    "auc": {
+     "auc": 0.871279847199727,
+     "interval": [
+      0.8573214835144788,
+      0.883967441441614
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.5111633372502937,
+     "interval": [
+      0.4735605170387779,
+      0.5569917743830788
+     ]
+    },
+    "cancers": {
+     "called_cancer": 173,
+     "total": 851,
+     "share": 0.20329024676850763,
+     "interval": [
+      0.1767289819548523,
+      0.23192371120436941
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 32,
+     "total": 4541,
+     "share": 0.0070469059678484915,
+     "interval": [
+      0.004824926614592045,
+      0.009933687524472566
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "biliary tract cancer": {
+   "own data, healthy volunteers": {
+    "auc": {
+     "auc": 0.979047619047619,
+     "interval": [
+      0.9608163265306122,
+      0.9919744897959183
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.8979591836734694,
+     "interval": [
+      0.8163265306122449,
+      0.9489795918367347
+     ]
+    },
+    "cancers": {
+     "called_cancer": 78,
+     "total": 98,
+     "share": 0.7959183673469388,
+     "interval": [
+      0.702562135549818,
+      0.8706578390561335
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "benign patients, -20 C": {
+    "auc": {
+     "auc": 0.7625341601849905,
+     "interval": [
+      0.7336773439142316,
+      0.7912222557984724
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.14925373134328357,
+     "interval": [
+      0.07456467661691542,
+      0.19900497512437812
+     ]
+    },
+    "cancers": {
+     "called_cancer": 74,
+     "total": 402,
+     "share": 0.18407960199004975,
+     "interval": [
+      0.14739681461285817,
+      0.22548862578488899
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 37,
+     "total": 568,
+     "share": 0.06514084507042253,
+     "interval": [
+      0.046276289643989284,
+      0.08867313500585831
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "outside controls, -80 C": {
+    "auc": {
+     "auc": 0.9052600902117907,
+     "interval": [
+      0.8907602759161689,
+      0.9192426986406877
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.5373134328358209,
+     "interval": [
+      0.48258706467661694,
+      0.6019900497512438
+     ]
+    },
+    "cancers": {
+     "called_cancer": 74,
+     "total": 402,
+     "share": 0.18407960199004975,
+     "interval": [
+      0.14739681461285817,
+      0.22548862578488899
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 32,
+     "total": 4541,
+     "share": 0.0070469059678484915,
+     "interval": [
+      0.004824926614592045,
+      0.009933687524472566
+     ],
+     "left_out_blank": 0
+    }
+   }
+  }
+ },
+ "across_types": {
+  "calls": {
+   "oesophagus": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 625,
+      "total": 851,
+      "share": 0.7344300822561692,
+      "interval": [
+       0.7033916219647046,
+       0.7638352664877032
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 18,
+      "total": 100,
+      "share": 0.18,
+      "interval": [
+       0.11031122915326058,
+       0.26947708596681186
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 306,
+      "total": 402,
+      "share": 0.7611940298507462,
+      "interval": [
+       0.7164348243932751,
+       0.8020599487056386
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 24,
+      "total": 98,
+      "share": 0.24489795918367346,
+      "interval": [
+       0.16364338114312652,
+       0.3421302673996268
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 899,
+      "total": 1596,
+      "share": 0.5632832080200502,
+      "interval": [
+       0.5385392089063332,
+       0.5877939988606794
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 3,
+      "total": 50,
+      "share": 0.06,
+      "interval": [
+       0.01254858783533406,
+       0.16548194660377288
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 757,
+      "total": 1418,
+      "share": 0.5338504936530324,
+      "interval": [
+       0.5074857953647998,
+       0.5600746773489758
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 553,
+      "total": 566,
+      "share": 0.9770318021201413,
+      "interval": [
+       0.9610439177398368,
+       0.9877150420655907
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 49,
+      "share": 0.02040816326530612,
+      "interval": [
+       0.0005165564975932861,
+       0.10854176396840694
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 284,
+      "total": 348,
+      "share": 0.8160919540229885,
+      "interval": [
+       0.77131705218102,
+       0.8553909696541635
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 3,
+      "total": 52,
+      "share": 0.057692307692307696,
+      "interval": [
+       0.012059318026738423,
+       0.15947335863859097
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bladder": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 38,
+      "total": 851,
+      "share": 0.04465334900117509,
+      "interval": [
+       0.031790037028614423,
+       0.06077769941473782
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 99,
+      "share": 0.020202020202020204,
+      "interval": [
+       0.0024559907935277274,
+       0.07107612246187751
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 149,
+      "total": 402,
+      "share": 0.3706467661691542,
+      "interval": [
+       0.3232951635708358,
+       0.41991817752994065
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 3,
+      "total": 98,
+      "share": 0.030612244897959183,
+      "interval": [
+       0.006358025717460409,
+       0.08686300887783266
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 160,
+      "total": 1596,
+      "share": 0.10025062656641603,
+      "interval": [
+       0.08594842857973832,
+       0.11604174708739064
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 422,
+      "total": 1418,
+      "share": 0.29760225669957685,
+      "interval": [
+       0.2738924236749885,
+       0.3221535817424641
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 21,
+      "total": 566,
+      "share": 0.037102473498233215,
+      "interval": [
+       0.023111050255216817,
+       0.056157646492348216
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 49,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07251926366427738
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 15,
+      "total": 348,
+      "share": 0.04310344827586207,
+      "interval": [
+       0.024322243308636728,
+       0.07009686472838624
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 52,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06848220870331956
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "liver": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 638,
+      "total": 851,
+      "share": 0.7497062279670975,
+      "interval": [
+       0.7191803242076438,
+       0.7784915789014071
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 3,
+      "total": 99,
+      "share": 0.030303030303030304,
+      "interval": [
+       0.006293347274172098,
+       0.08601126433737949
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 368,
+      "total": 402,
+      "share": 0.9154228855721394,
+      "interval": [
+       0.8838168976174772,
+       0.9407176782239774
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 98,
+      "share": 0.01020408163265306,
+      "interval": [
+       0.000258311611240894,
+       0.055544971663313944
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 954,
+      "total": 1596,
+      "share": 0.5977443609022557,
+      "interval": [
+       0.5732124125300662,
+       0.6219160380384193
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 1235,
+      "total": 1418,
+      "share": 0.8709449929478138,
+      "interval": [
+       0.8523719230077919,
+       0.8879652297821867
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 50,
+      "share": 0.02,
+      "interval": [
+       0.000506227983040829,
+       0.1064695457114999
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 421,
+      "total": 566,
+      "share": 0.7438162544169611,
+      "interval": [
+       0.7057554188751245,
+       0.7793099810394268
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 335,
+      "total": 348,
+      "share": 0.9626436781609196,
+      "interval": [
+       0.9369666520588612,
+       0.9799620449974129
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 52,
+      "share": 0.019230769230769232,
+      "interval": [
+       0.000486762415492083,
+       0.10255354465211773
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "stomach": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 160,
+      "total": 851,
+      "share": 0.18801410105757932,
+      "interval": [
+       0.16229204730449662,
+       0.21591682360999356
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 36,
+      "total": 100,
+      "share": 0.36,
+      "interval": [
+       0.2664084227332345,
+       0.46212189332742326
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 208,
+      "total": 402,
+      "share": 0.5174129353233831,
+      "interval": [
+       0.46734827949713964,
+       0.5672194376147239
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 27,
+      "total": 98,
+      "share": 0.2755102040816326,
+      "interval": [
+       0.19005399113893304,
+       0.3749915253444934
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 670,
+      "total": 1596,
+      "share": 0.4197994987468672,
+      "interval": [
+       0.3954400517394114,
+       0.4444545211333367
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 1403,
+      "total": 1418,
+      "share": 0.9894217207334274,
+      "interval": [
+       0.98261267031455,
+       0.9940676689127756
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 212,
+      "total": 566,
+      "share": 0.3745583038869258,
+      "interval": [
+       0.3345456114960348,
+       0.4158877860196183
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 49,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07251926366427738
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 161,
+      "total": 348,
+      "share": 0.46264367816091956,
+      "interval": [
+       0.4093347949033684,
+       0.516593522323582
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 52,
+      "share": 0.019230769230769232,
+      "interval": [
+       0.000486762415492083,
+       0.10255354465211773
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "glioma": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 27,
+      "total": 851,
+      "share": 0.03172737955346651,
+      "interval": [
+       0.02101053754911868,
+       0.04582759729168427
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 100,
+      "share": 0.01,
+      "interval": [
+       0.00025314603297742064,
+       0.054459385392080645
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 30,
+      "total": 402,
+      "share": 0.07462686567164178,
+      "interval": [
+       0.05091419567796519,
+       0.10482219942076891
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 98,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03694198703519287
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 63,
+      "total": 1596,
+      "share": 0.039473684210526314,
+      "interval": [
+       0.03046351279915271,
+       0.050223794924943506
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 50,
+      "share": 0.02,
+      "interval": [
+       0.000506227983040829,
+       0.1064695457114999
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 131,
+      "total": 1418,
+      "share": 0.0923836389280677,
+      "interval": [
+       0.07781598700518827,
+       0.10866447709556366
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 50,
+      "share": 0.02,
+      "interval": [
+       0.000506227983040829,
+       0.1064695457114999
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 18,
+      "total": 566,
+      "share": 0.03180212014134275,
+      "interval": [
+       0.018954671207568143,
+       0.04979655150050675
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 18,
+      "total": 348,
+      "share": 0.05172413793103448,
+      "interval": [
+       0.03093950342536356,
+       0.08051655914272483
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 52,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06848220870331956
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "ovary": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 628,
+      "total": 851,
+      "share": 0.7379553466509988,
+      "interval": [
+       0.7070310584659392,
+       0.7672216203428623
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 100,
+      "share": 0.01,
+      "interval": [
+       0.00025314603297742064,
+       0.054459385392080645
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 321,
+      "total": 402,
+      "share": 0.7985074626865671,
+      "interval": [
+       0.7559151044395758,
+       0.8366401204232975
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 98,
+      "share": 0.01020408163265306,
+      "interval": [
+       0.000258311611240894,
+       0.055544971663313944
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 1115,
+      "total": 1596,
+      "share": 0.6986215538847118,
+      "interval": [
+       0.6754460020392037,
+       0.721064176117691
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 1139,
+      "total": 1418,
+      "share": 0.8032440056417489,
+      "interval": [
+       0.781580319221075,
+       0.8236433417347551
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 530,
+      "total": 566,
+      "share": 0.9363957597173145,
+      "interval": [
+       0.9130292769165604,
+       0.9550583894857722
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 304,
+      "total": 348,
+      "share": 0.8735632183908046,
+      "interval": [
+       0.8340020162385257,
+       0.90660745698454
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 52,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06848220870331956
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast 2016": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 587,
+      "total": 851,
+      "share": 0.6897767332549941,
+      "interval": [
+       0.6574914768890503,
+       0.7207413101618307
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 32,
+      "total": 99,
+      "share": 0.32323232323232326,
+      "interval": [
+       0.23267828453070197,
+       0.4246848469567661
+      ],
+      "left_out_blank": 1
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 288,
+      "total": 402,
+      "share": 0.7164179104477612,
+      "interval": [
+       0.6696280841508659,
+       0.7599882647892876
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 30,
+      "total": 98,
+      "share": 0.30612244897959184,
+      "interval": [
+       0.21697846772450236,
+       0.4073549552932063
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 1037,
+      "total": 1596,
+      "share": 0.649749373433584,
+      "interval": [
+       0.6257731431537061,
+       0.6731733922978057
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 29,
+      "total": 50,
+      "share": 0.58,
+      "interval": [
+       0.4320604350655657,
+       0.7181177588763025
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 1043,
+      "total": 1418,
+      "share": 0.735543018335684,
+      "interval": [
+       0.7117619794005514,
+       0.7583440805293289
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 24,
+      "total": 50,
+      "share": 0.48,
+      "interval": [
+       0.3366050916034599,
+       0.6258480549209058
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 282,
+      "total": 566,
+      "share": 0.49823321554770317,
+      "interval": [
+       0.456260098891464,
+       0.5402248620669567
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 35,
+      "total": 50,
+      "share": 0.7,
+      "interval": [
+       0.5539176743388218,
+       0.821382154335853
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 209,
+      "total": 348,
+      "share": 0.6005747126436781,
+      "interval": [
+       0.5470022128209069,
+       0.6524204965519227
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 20,
+      "total": 52,
+      "share": 0.38461538461538464,
+      "interval": [
+       0.25304652898696667,
+       0.5298151781577467
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung 2020": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 391,
+      "total": 851,
+      "share": 0.4594594594594595,
+      "interval": [
+       0.42557939674624506,
+       0.49362116428922287
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 64,
+      "total": 100,
+      "share": 0.64,
+      "interval": [
+       0.5378781066725769,
+       0.7335915772667655
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 304,
+      "total": 402,
+      "share": 0.7562189054726368,
+      "interval": [
+       0.7112052004448557,
+       0.7974144611095202
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 56,
+      "total": 98,
+      "share": 0.5714285714285714,
+      "interval": [
+       0.4674671387004385,
+       0.6709557335089454
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 882,
+      "total": 1596,
+      "share": 0.5526315789473685,
+      "interval": [
+       0.5278463176974579,
+       0.5772228928235847
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 3,
+      "total": 50,
+      "share": 0.06,
+      "interval": [
+       0.01254858783533406,
+       0.16548194660377288
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 1364,
+      "total": 1418,
+      "share": 0.9619181946403385,
+      "interval": [
+       0.950601416883794,
+       0.9712647186713873
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 424,
+      "total": 566,
+      "share": 0.7491166077738516,
+      "interval": [
+       0.7112738022007068,
+       0.7843359422239351
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 50,
+      "share": 0.02,
+      "interval": [
+       0.000506227983040829,
+       0.1064695457114999
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 243,
+      "total": 348,
+      "share": 0.6982758620689655,
+      "interval": [
+       0.6470701692875425,
+       0.7460696142848917
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 4,
+      "total": 52,
+      "share": 0.07692307692307693,
+      "interval": [
+       0.02135658649138369,
+       0.185396604383411
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic and biliary": {
+    "pancreatic cancer": {
+     "-20 C": {
+      "called_cancer": 173,
+      "total": 851,
+      "share": 0.20329024676850763,
+      "interval": [
+       0.1767289819548523,
+       0.23192371120436941
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 89,
+      "total": 100,
+      "share": 0.89,
+      "interval": [
+       0.8116988678035574,
+       0.9437929797145125
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "biliary tract cancer": {
+     "-20 C": {
+      "called_cancer": 74,
+      "total": 402,
+      "share": 0.18407960199004975,
+      "interval": [
+       0.14739681461285817,
+       0.22548862578488899
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 78,
+      "total": 98,
+      "share": 0.7959183673469388,
+      "interval": [
+       0.702562135549818,
+       0.8706578390561335
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "colorectal cancer": {
+     "-20 C": {
+      "called_cancer": 309,
+      "total": 1596,
+      "share": 0.19360902255639098,
+      "interval": [
+       0.17448813071089272,
+       0.2138637689017559
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 12,
+      "total": 50,
+      "share": 0.24,
+      "interval": [
+       0.13060991619745735,
+       0.3816907481040382
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "gastric cancer": {
+     "-20 C": {
+      "called_cancer": 370,
+      "total": 1418,
+      "share": 0.2609308885754584,
+      "interval": [
+       0.2382359776997056,
+       0.28462053093955036
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 4,
+      "total": 50,
+      "share": 0.08,
+      "interval": [
+       0.02222796365492976,
+       0.19234278359596277
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "esophageal squamous cell cancer": {
+     "-20 C": {
+      "called_cancer": 233,
+      "total": 566,
+      "share": 0.411660777385159,
+      "interval": [
+       0.37078671252278533,
+       0.45346173382531585
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 10,
+      "total": 50,
+      "share": 0.2,
+      "interval": [
+       0.10030223747257107,
+       0.33718310838348775
+      ],
+      "left_out_blank": 0
+     }
+    },
+    "hepatocellular cancer": {
+     "-20 C": {
+      "called_cancer": 68,
+      "total": 348,
+      "share": 0.19540229885057472,
+      "interval": [
+       0.1550529161344308,
+       0.24102328049887795
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 5,
+      "total": 52,
+      "share": 0.09615384615384616,
+      "interval": [
+       0.03196423637692165,
+       0.21029747193932533
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  },
+  "inside -20 C": {
+   "oesophagus": {
+    "auc": {
+     "auc": 0.9828049569501817,
+     "interval": [
+      0.9750932383168268,
+      0.9898758274025781
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.9381625441696113,
+     "interval": [
+      0.9098498233215548,
+      0.9752650176678446
+     ]
+    },
+    "cancers": {
+     "called_cancer": 553,
+     "total": 566,
+     "share": 0.9770318021201413,
+     "interval": [
+      0.9610439177398368,
+      0.9877150420655907
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 49,
+     "total": 568,
+     "share": 0.08626760563380281,
+     "interval": [
+      0.06450153846436697,
+      0.1124470065546442
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "liver": {
+    "auc": {
+     "auc": 0.9835124251254654,
+     "interval": [
+      0.9765603498866764,
+      0.9895637293589121
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.9051724137931034,
+     "interval": [
+      0.8160919540229885,
+      0.9741379310344828
+     ]
+    },
+    "cancers": {
+     "called_cancer": 335,
+     "total": 348,
+     "share": 0.9626436781609196,
+     "interval": [
+      0.9369666520588612,
+      0.9799620449974129
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 39,
+     "total": 568,
+     "share": 0.06866197183098592,
+     "interval": [
+      0.04927756670117901,
+      0.0926705935339741
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "stomach": {
+    "auc": {
+     "auc": 0.9948983392598184,
+     "interval": [
+      0.9906631476092096,
+      0.9979006088718488
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.9901269393511989,
+     "interval": [
+      0.9746121297602257,
+      0.995768688293371
+     ]
+    },
+    "cancers": {
+     "called_cancer": 1403,
+     "total": 1418,
+     "share": 0.9894217207334274,
+     "interval": [
+      0.98261267031455,
+      0.9940676689127756
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 26,
+     "total": 568,
+     "share": 0.045774647887323945,
+     "interval": [
+      0.030116106485822476,
+      0.0663535519457672
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "bladder": {
+    "auc": {
+     "auc": 0.9871421511525292,
+     "interval": [
+      0.9799448003812348,
+      0.9933241995834657
+     ]
+    },
+    "at 95% specificity": {
+     "sensitivity": 0.9674185463659147,
+     "interval": [
+      0.9172932330827067,
+      0.9849624060150376
+     ]
+    },
+    "cancers": {
+     "called_cancer": 377,
+     "total": 399,
+     "share": 0.9448621553884712,
+     "interval": [
+      0.9177080051699261,
+      0.9651265240867695
+     ],
+     "left_out_blank": 0
+    },
+    "free": {
+     "called_cancer": 24,
+     "total": 568,
+     "share": 0.04225352112676056,
+     "interval": [
+      0.02725716605205868,
+      0.06221973794727387
+     ],
+     "left_out_blank": 0
+    }
+   }
+  }
+ },
+ "saved_models": {
+  "outside_only, as deposited": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.47805,
+    "interval": [
+     0.4317479166666667,
+     0.5250075
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 203,
+     "total": 400,
+     "share": 0.5075,
+     "interval": [
+      0.45735749030173156,
+      0.5575307582636716
+     ]
+    },
+    "healthy": {
+     "called_cancer": 91,
+     "total": 150,
+     "share": 0.6066666666666667,
+     "interval": [
+      0.5236848599831525,
+      0.685347369989403
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 83,
+      "total": 100,
+      "share": 0.83,
+      "interval": [
+       0.7418245893678412,
+       0.8977350899644717
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 81,
+      "total": 98,
+      "share": 0.826530612244898,
+      "interval": [
+       0.736850309978649,
+       0.895575675238258
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 17,
+      "total": 50,
+      "share": 0.34,
+      "interval": [
+       0.21205471343538174,
+       0.48765248772158837
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 5,
+      "total": 50,
+      "share": 0.1,
+      "interval": [
+       0.03327509358902247,
+       0.21813536643420225
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 7,
+      "total": 50,
+      "share": 0.14,
+      "interval": [
+       0.05819170034037209,
+       0.2673960024970084
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 10,
+      "total": 52,
+      "share": 0.19230769230769232,
+      "interval": [
+       0.09626757155217387,
+       0.3253413147162303
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 114,
+     "total": 400,
+     "share": 0.285,
+     "interval": [
+      0.24124583784783515,
+      0.3319685860349872
+     ]
+    },
+    "healthy": {
+     "called_cancer": 19,
+     "total": 150,
+     "share": 0.12666666666666668,
+     "interval": [
+      0.07801452543040346,
+      0.19072061375638855
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 45,
+      "total": 100,
+      "share": 0.45,
+      "interval": [
+       0.35032022923967193,
+       0.552719811226064
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 54,
+      "total": 98,
+      "share": 0.5510204081632653,
+      "interval": [
+       0.4472069090319209,
+       0.6516675262600333
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 7,
+      "total": 50,
+      "share": 0.14,
+      "interval": [
+       0.05819170034037209,
+       0.2673960024970084
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 4,
+      "total": 52,
+      "share": 0.07692307692307693,
+      "interval": [
+       0.02135658649138369,
+       0.185396604383411
+      ]
+     }
+    }
+   }
+  },
+  "outside_only, value distribution of GSE211692": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.4708,
+    "interval": [
+     0.4241141666666666,
+     0.5174016666666666
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 92,
+     "total": 400,
+     "share": 0.23,
+     "interval": [
+      0.1896388204047032,
+      0.2744080912326639
+     ]
+    },
+    "healthy": {
+     "called_cancer": 8,
+     "total": 150,
+     "share": 0.05333333333333334,
+     "interval": [
+      0.02330381019647,
+      0.10238189602332377
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 36,
+      "total": 100,
+      "share": 0.36,
+      "interval": [
+       0.2664084227332345,
+       0.46212189332742326
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 45,
+      "total": 98,
+      "share": 0.45918367346938777,
+      "interval": [
+       0.35803814610939955,
+       0.5628620219897033
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 5,
+      "total": 50,
+      "share": 0.1,
+      "interval": [
+       0.03327509358902247,
+       0.21813536643420225
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 1,
+      "total": 50,
+      "share": 0.02,
+      "interval": [
+       0.000506227983040829,
+       0.1064695457114999
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 3,
+      "total": 52,
+      "share": 0.057692307692307696,
+      "interval": [
+       0.012059318026738423,
+       0.15947335863859097
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 35,
+     "total": 400,
+     "share": 0.0875,
+     "interval": [
+      0.06170354576324976,
+      0.11959014333036548
+     ]
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 14,
+      "total": 100,
+      "share": 0.14,
+      "interval": [
+       0.07870540492696577,
+       0.22372798137056774
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 15,
+      "total": 98,
+      "share": 0.15306122448979592,
+      "interval": [
+       0.0882742586205293,
+       0.23985646238024122
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 2,
+      "total": 52,
+      "share": 0.038461538461538464,
+      "interval": [
+       0.004692289009270858,
+       0.13212840727680256
+      ]
+     }
+    }
+   }
+  },
+  "mixed_controls, as deposited": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.4721,
+    "interval": [
+     0.42536208333333336,
+     0.5193049999999999
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 78,
+     "total": 400,
+     "share": 0.195,
+     "interval": [
+      0.1573032519235258,
+      0.23727879294318624
+     ]
+    },
+    "healthy": {
+     "called_cancer": 5,
+     "total": 150,
+     "share": 0.03333333333333333,
+     "interval": [
+      0.01091018646891129,
+      0.07607232253734687
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 32,
+      "total": 100,
+      "share": 0.32,
+      "interval": [
+       0.23021991676157702,
+       0.4207668616316226
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 37,
+      "total": 98,
+      "share": 0.37755102040816324,
+      "interval": [
+       0.2815604676600542,
+       0.481152597096818
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 5,
+      "total": 50,
+      "share": 0.1,
+      "interval": [
+       0.03327509358902247,
+       0.21813536643420225
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 2,
+      "total": 52,
+      "share": 0.038461538461538464,
+      "interval": [
+       0.004692289009270858,
+       0.13212840727680256
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 400,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.00917980458366526
+     ]
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 0,
+      "total": 100,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03621669264517641
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 0,
+      "total": 98,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03694198703519287
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 0,
+      "total": 52,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06848220870331956
+      ]
+     }
+    }
+   }
+  },
+  "mixed_controls, value distribution of GSE211692": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.44608333333333333,
+    "interval": [
+     0.39905,
+     0.49357916666666657
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 145,
+     "total": 400,
+     "share": 0.3625,
+     "interval": [
+      0.3153108495130896,
+      0.41174051885045776
+     ]
+    },
+    "healthy": {
+     "called_cancer": 49,
+     "total": 150,
+     "share": 0.32666666666666666,
+     "interval": [
+      0.2524044152009934,
+      0.4079327950118155
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 59,
+      "total": 100,
+      "share": 0.59,
+      "interval": [
+       0.48714420376677076,
+       0.6873800234324292
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 62,
+      "total": 98,
+      "share": 0.6326530612244898,
+      "interval": [
+       0.5292523453448115,
+       0.7278057126785539
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 10,
+      "total": 50,
+      "share": 0.2,
+      "interval": [
+       0.10030223747257107,
+       0.33718310838348775
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 2,
+      "total": 50,
+      "share": 0.04,
+      "interval": [
+       0.004881433426164382,
+       0.1371376256039674
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 5,
+      "total": 50,
+      "share": 0.1,
+      "interval": [
+       0.03327509358902247,
+       0.21813536643420225
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 7,
+      "total": 52,
+      "share": 0.1346153846153846,
+      "interval": [
+       0.05587886348516007,
+       0.25787858503950795
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 3,
+     "total": 400,
+     "share": 0.0075,
+     "interval": [
+      0.0015493589499056574,
+      0.0217606685144171
+     ]
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 1,
+      "total": 100,
+      "share": 0.01,
+      "interval": [
+       0.00025314603297742064,
+       0.054459385392080645
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 2,
+      "total": 98,
+      "share": 0.02040816326530612,
+      "interval": [
+       0.002481149878733157,
+       0.07178205717010253
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 0,
+      "total": 50,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.07112173646419764
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 0,
+      "total": 52,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06848220870331956
+      ]
+     }
+    }
+   }
+  },
+  "hospital_only, as deposited": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.30583333333333335,
+    "interval": [
+     0.2627308333333333,
+     0.34995249999999994
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 400,
+     "total": 400,
+     "share": 1.0,
+     "interval": [
+      0.9908201954163347,
+      1.0
+     ]
+    },
+    "healthy": {
+     "called_cancer": 150,
+     "total": 150,
+     "share": 1.0,
+     "interval": [
+      0.9757074028338915,
+      1.0
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 100,
+      "total": 100,
+      "share": 1.0,
+      "interval": [
+       0.9637833073548235,
+       1.0
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 98,
+      "total": 98,
+      "share": 1.0,
+      "interval": [
+       0.9630580129648071,
+       1.0
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 52,
+      "total": 52,
+      "share": 1.0,
+      "interval": [
+       0.9315177912966804,
+       1.0
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 166,
+     "total": 400,
+     "share": 0.415,
+     "interval": [
+      0.36625019614017085,
+      0.4650169077671521
+     ]
+    },
+    "healthy": {
+     "called_cancer": 110,
+     "total": 150,
+     "share": 0.7333333333333333,
+     "interval": [
+      0.6550507905922858,
+      0.8021579167904893
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 72,
+      "total": 100,
+      "share": 0.72,
+      "interval": [
+       0.6213329952827327,
+       0.8052063725088184
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 60,
+      "total": 98,
+      "share": 0.6122448979591837,
+      "interval": [
+       0.5084861850987851,
+       0.7090289764660445
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 10,
+      "total": 50,
+      "share": 0.2,
+      "interval": [
+       0.10030223747257107,
+       0.33718310838348775
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 6,
+      "total": 50,
+      "share": 0.12,
+      "interval": [
+       0.04533532077366385,
+       0.24310131670556254
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 6,
+      "total": 50,
+      "share": 0.12,
+      "interval": [
+       0.04533532077366385,
+       0.24310131670556254
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 12,
+      "total": 52,
+      "share": 0.23076923076923078,
+      "interval": [
+       0.12531610761523274,
+       0.36840277164213336
+      ]
+     }
+    }
+   }
+  },
+  "hospital_only, value distribution of GSE211692": {
+   "absent": 13,
+   "auc": {
+    "auc": 0.34268333333333334,
+    "interval": [
+     0.2973722916666667,
+     0.39020895833333324
+    ]
+   },
+   "fixed": {
+    "cancers": {
+     "called_cancer": 400,
+     "total": 400,
+     "share": 1.0,
+     "interval": [
+      0.9908201954163347,
+      1.0
+     ]
+    },
+    "healthy": {
+     "called_cancer": 150,
+     "total": 150,
+     "share": 1.0,
+     "interval": [
+      0.9757074028338915,
+      1.0
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 100,
+      "total": 100,
+      "share": 1.0,
+      "interval": [
+       0.9637833073548235,
+       1.0
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 98,
+      "total": 98,
+      "share": 1.0,
+      "interval": [
+       0.9630580129648071,
+       1.0
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 50,
+      "total": 50,
+      "share": 1.0,
+      "interval": [
+       0.9288782635358024,
+       1.0
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 52,
+      "total": 52,
+      "share": 1.0,
+      "interval": [
+       0.9315177912966804,
+       1.0
+      ]
+     }
+    }
+   },
+   "learned": {
+    "cancers": {
+     "called_cancer": 263,
+     "total": 400,
+     "share": 0.6575,
+     "interval": [
+      0.6087111794709458,
+      0.7039380672764639
+     ]
+    },
+    "healthy": {
+     "called_cancer": 133,
+     "total": 150,
+     "share": 0.8866666666666667,
+     "interval": [
+      0.8247513613344629,
+      0.9325758603520913
+     ]
+    },
+    "by_type": {
+     "pancreatic cancer": {
+      "called_cancer": 90,
+      "total": 100,
+      "share": 0.9,
+      "interval": [
+       0.8237774022599773,
+       0.9509953107785141
+      ]
+     },
+     "biliary tract cancer": {
+      "called_cancer": 85,
+      "total": 98,
+      "share": 0.8673469387755102,
+      "interval": [
+       0.7838459971285869,
+       0.9274356875218502
+      ]
+     },
+     "colon cancer": {
+      "called_cancer": 21,
+      "total": 50,
+      "share": 0.42,
+      "interval": [
+       0.28188224112369753,
+       0.5679395649344342
+      ]
+     },
+     "stomach cancer": {
+      "called_cancer": 20,
+      "total": 50,
+      "share": 0.4,
+      "interval": [
+       0.2640783950945368,
+       0.5482059715208196
+      ]
+     },
+     "esophagus cancer": {
+      "called_cancer": 22,
+      "total": 50,
+      "share": 0.44,
+      "interval": [
+       0.29990722092754357,
+       0.5874558770583268
+      ]
+     },
+     "liver cancer": {
+      "called_cancer": 25,
+      "total": 52,
+      "share": 0.4807692307692308,
+      "interval": [
+       0.34011915112056673,
+       0.6236865105630132
+      ]
+     }
+    }
+   }
+  }
+ },
+ "marker": {
+  "blank in GSE201359": {
+   "cancers": 128,
+   "blank": 58
+  },
+  "oesophagus": {
+   "median": [
+    1.951528549194336,
+    2.486999988555908
+   ],
+   "range": [
+    0.4278002083301544,
+    5.314699649810791
+   ],
+   "-20 C": {
+    "called_cancer": 411,
+    "total": 421,
+    "share": 0.9762470308788599,
+    "interval": [
+     0.956752232047617,
+     0.9885521001918467
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 1,
+    "total": 43,
+    "share": 0.023255813953488372,
+    "interval": [
+     0.0005886129315931823,
+     0.12289048270133966
+    ],
+    "left_out_blank": 1
+   },
+   "gap": {
+    "difference": 0.9529912169253715,
+    "interval": [
+     0.8537400044261385,
+     0.974967224148062
+    ]
+   }
+  },
+  "stomach": {
+   "median": [
+    1.8909547328948975,
+    3.064000368118286
+   ],
+   "range": [
+    0.6921003460884094,
+    3.7367424964904785
+   ],
+   "-20 C": {
+    "called_cancer": 1260,
+    "total": 1274,
+    "share": 0.989010989010989,
+    "interval": [
+     0.9816309804162593,
+     0.9939795461095807
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 34,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.10281792425901262
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.989010989010989,
+    "interval": [
+     0.8872291056092314,
+     0.9934428977558317
+    ]
+   }
+  },
+  "liver": {
+   "median": [
+    1.8050947189331055,
+    2.255000114440918
+   ],
+   "range": [
+    0.0,
+    4.93049955368042
+   ],
+   "-20 C": {
+    "called_cancer": 268,
+    "total": 281,
+    "share": 0.9537366548042705,
+    "interval": [
+     0.9221874822811575,
+     0.9751400092614156
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 1,
+    "total": 48,
+    "share": 0.020833333333333332,
+    "interval": [
+     0.0005273152534231199,
+     0.11069616059315221
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.9329033214709371,
+    "interval": [
+     0.8393633759892182,
+     0.9585186978190943
+    ]
+   }
+  },
+  "pancreatic cancer": {
+   "median": [
+    1.6487398147583008,
+    1.803999900817871
+   ],
+   "range": [
+    -0.3367500603199005,
+    4.100299835205078
+   ],
+   "-20 C": {
+    "called_cancer": 129,
+    "total": 612,
+    "share": 0.2107843137254902,
+    "interval": [
+     0.17911358987211717,
+     0.24527432752040887
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 81,
+    "total": 90,
+    "share": 0.9,
+    "interval": [
+     0.8186400271160681,
+     0.9532446847258357
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.6892156862745098,
+    "interval": [
+     0.6029611294555178,
+     0.7447980239677033
+    ]
+   }
+  },
+  "biliary tract cancer": {
+   "median": [
+    1.9164609909057617,
+    1.7220003604888916
+   ],
+   "range": [
+    -0.39017802476882935,
+    4.350899696350098
+   ],
+   "-20 C": {
+    "called_cancer": 60,
+    "total": 326,
+    "share": 0.18404907975460122,
+    "interval": [
+     0.1434875008656854,
+     0.23046001347092934
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 68,
+    "total": 84,
+    "share": 0.8095238095238095,
+    "interval": [
+     0.7091898348119026,
+     0.8870241369750447
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.6254747297692083,
+    "interval": [
+     0.5184804438900829,
+     0.7049964040381016
+    ]
+   }
+  }
+ },
+ "stage": {
+  "oesophagus": {
+   "1": {
+    "called_cancer": 241,
+    "total": 247,
+    "share": 0.9757085020242915,
+    "interval": [
+     0.9478801884061867,
+     0.9910344411847021
+    ],
+    "left_out_blank": 0
+   },
+   "2": {
+    "called_cancer": 113,
+    "total": 115,
+    "share": 0.9826086956521739,
+    "interval": [
+     0.9385876674412772,
+     0.9978868491777385
+    ],
+    "left_out_blank": 0
+   },
+   "3": {
+    "called_cancer": 122,
+    "total": 124,
+    "share": 0.9838709677419355,
+    "interval": [
+     0.9429510278613527,
+     0.9980406958430829
+    ],
+    "left_out_blank": 0
+   },
+   "4": {
+    "called_cancer": 15,
+    "total": 15,
+    "share": 1.0,
+    "interval": [
+     0.7819806390894659,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "NA": {
+    "called_cancer": 62,
+    "total": 65,
+    "share": 0.9538461538461539,
+    "interval": [
+     0.8709887201017411,
+     0.9903789211596614
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "liver": {
+   "1": {
+    "called_cancer": 151,
+    "total": 154,
+    "share": 0.9805194805194806,
+    "interval": [
+     0.9441270171696394,
+     0.9959644895123373
+    ],
+    "left_out_blank": 0
+   },
+   "2": {
+    "called_cancer": 73,
+    "total": 76,
+    "share": 0.9605263157894737,
+    "interval": [
+     0.8889466808740366,
+     0.9917844078194055
+    ],
+    "left_out_blank": 0
+   },
+   "3": {
+    "called_cancer": 78,
+    "total": 82,
+    "share": 0.9512195121951219,
+    "interval": [
+     0.8797882377855503,
+     0.9865509663471719
+    ],
+    "left_out_blank": 0
+   },
+   "4": {
+    "called_cancer": 16,
+    "total": 19,
+    "share": 0.8421052631578947,
+    "interval": [
+     0.6042154487333258,
+     0.9661737509982353
+    ],
+    "left_out_blank": 0
+   },
+   "NA": {
+    "called_cancer": 17,
+    "total": 17,
+    "share": 1.0,
+    "interval": [
+     0.8049356770309067,
+     1.0
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "stomach": {
+   "1": {
+    "called_cancer": 1323,
+    "total": 1337,
+    "share": 0.9895287958115183,
+    "interval": [
+     0.9824934526151814,
+     0.9942638031511719
+    ],
+    "left_out_blank": 0
+   },
+   "2": {
+    "called_cancer": 16,
+    "total": 16,
+    "share": 1.0,
+    "interval": [
+     0.7940927857921772,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "3": {
+    "called_cancer": 6,
+    "total": 6,
+    "share": 1.0,
+    "interval": [
+     0.5407418735600995,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "NA": {
+    "called_cancer": 58,
+    "total": 59,
+    "share": 0.9830508474576272,
+    "interval": [
+     0.9091440671133507,
+     0.9995709766672765
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "bladder": {
+   "0": {
+    "called_cancer": 73,
+    "total": 75,
+    "share": 0.9733333333333334,
+    "interval": [
+     0.9069684677792744,
+     0.9967540690710339
+    ],
+    "left_out_blank": 0
+   },
+   "1": {
+    "called_cancer": 118,
+    "total": 126,
+    "share": 0.9365079365079365,
+    "interval": [
+     0.8787269317345737,
+     0.9721925705408231
+    ],
+    "left_out_blank": 0
+   },
+   "2": {
+    "called_cancer": 19,
+    "total": 20,
+    "share": 0.95,
+    "interval": [
+     0.7512672372279722,
+     0.9987349105020502
+    ],
+    "left_out_blank": 0
+   },
+   "3": {
+    "called_cancer": 2,
+    "total": 2,
+    "share": 1.0,
+    "interval": [
+     0.15811388300841897,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "4": {
+    "called_cancer": 15,
+    "total": 15,
+    "share": 1.0,
+    "interval": [
+     0.7819806390894659,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "NA": {
+    "called_cancer": 150,
+    "total": 161,
+    "share": 0.9316770186335404,
+    "interval": [
+     0.8810410277993533,
+     0.9654023771099557
+    ],
+    "left_out_blank": 0
+   }
+  }
+ }
+}

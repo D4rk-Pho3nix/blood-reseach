@@ -10,7 +10,7 @@ Plan `multi-model-plan.md`, hashed before any of these results. Results: `result
 | Stomach | 1,403 of 1,418 (98.9%) | **0 of 50** | 91 of 150 | 0.02 (0.01 to 0.03), reversed |
 | Bladder | 377 of 399 (94.5%) | **1 of 120** | 0 of 49 | 0.41 (0.33 to 0.50) |
 
-Mark for all four: misses cancers at -80 C. Blank values left out 1 oesophagus and 8 bladder cancers and 1 control.
+Mark for all four: misses cancers at -80 C. The stomach index also has the mark for false alarms: 91 of 150 volunteers, interval 52.4 to 68.5%. Blank values left out 1 oesophagus and 8 bladder cancers and 1 control.
 
 ## Test 2: cancer-free people called cancer in GSE211692
 | Model | Cancer-hospital benign patients, -20 C (568) | Outside controls, -80 C (4,541) |

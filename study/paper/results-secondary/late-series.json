@@ -1,0 +1,94 @@
+{
+ "thirteen cancer types": {
+  "all cancers, volunteers": {
+   "own": 400,
+   "samples": 150,
+   "auc": {
+    "auc": 0.24743333333333334,
+    "interval": [
+     0.20611541666666666,
+     0.28588624999999995
+    ]
+   }
+  },
+  "all cancers, benign patients": {
+   "own": 400,
+   "samples": 21,
+   "auc": {
+    "auc": 0.7692857142857142,
+    "interval": [
+     0.6724970238095238,
+     0.850485119047619
+    ]
+   }
+  },
+  "early cancers, volunteers": {
+   "own": 200,
+   "samples": 150,
+   "auc": {
+    "auc": 0.3973333333333333,
+    "interval": [
+     0.33899583333333333,
+     0.4569008333333333
+    ]
+   }
+  },
+  "late cancers, volunteers": {
+   "own": 200,
+   "samples": 150,
+   "auc": {
+    "auc": 0.09753333333333333,
+    "interval": [
+     0.06526166666666666,
+     0.13303583333333333
+    ]
+   }
+  },
+  "late cancers, benign patients": {
+   "own": 200,
+   "samples": 21,
+   "auc": {
+    "auc": 0.6288095238095238,
+    "interval": [
+     0.5011904761904762,
+     0.7454880952380952
+    ]
+   }
+  }
+ },
+ "four pairs, oesophagus": {
+  "volunteers": {
+   "own": 50,
+   "samples": 150,
+   "auc": {
+    "auc": 0.6068,
+    "interval": [
+     0.5479900000000001,
+     0.6732049999999999
+    ]
+   }
+  },
+  "benign patients, late": {
+   "own": 50,
+   "samples": 21,
+   "auc": {
+    "auc": 0.5642857142857143,
+    "interval": [
+     0.4633333333333333,
+     0.6490595238095238
+    ]
+   }
+  },
+  "other cancers, late": {
+   "own": 50,
+   "samples": 150,
+   "auc": {
+    "auc": 0.544496644295302,
+    "interval": [
+     0.4783825503355705,
+     0.6154429530201342
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,8151 @@
+{
+ "twelve rules": {
+  "miR-1273g-3p": {
+   "cancers": {
+    "called_cancer": 99,
+    "total": 128,
+    "share": 0.7734375,
+    "interval": [
+     0.6910934522631261,
+     0.8427132647105053
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.9096093773841858,
+    "interval": [
+     0.8620292693376541,
+     0.949999988079071
+    ]
+   },
+   "entry": {
+    "compared_with": "validation",
+    "printed": [
+     0.81,
+     0.96
+    ],
+    "printed_training": [
+     0.87,
+     0.92
+    ],
+    "own": [
+     0.7734375,
+     0.94
+    ],
+    "status": "passed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 11,
+     "total": 399,
+     "share": 0.02756892230576441,
+     "interval": [
+      0.013840930812701527,
+      0.0487921932654164
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 1329,
+     "total": 9921,
+     "share": 0.13395827033565164,
+     "interval": [
+      0.12731372077478062,
+      0.14081848584634635
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 156,
+     "total": 568,
+     "share": 0.2746478873239437,
+     "interval": [
+      0.23831492040727548,
+      0.3133435085531397
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3776,
+     "total": 4541,
+     "share": 0.831534904206122,
+     "interval": [
+      0.8203265031697595,
+      0.8423151774955014
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.24782466888427734,
+     "interval": [
+      0.21799669079482556,
+      0.2791203245520591
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.028301870450377464,
+     "interval": [
+      0.022068687668070196,
+      0.035761916916817425
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 10,
+     "total": 21,
+     "share": 0.47619047619047616,
+     "interval": [
+      0.25713062640640744,
+      0.7021931612163559
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 27,
+     "total": 98,
+     "share": 0.2755102040816326,
+     "interval": [
+      0.19005399113893304,
+      0.3749915253444934
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 17,
+     "total": 50,
+     "share": 0.34,
+     "interval": [
+      0.21205471343538174,
+      0.48765248772158837
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 17,
+     "total": 50,
+     "share": 0.34,
+     "interval": [
+      0.21205471343538174,
+      0.48765248772158837
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 52,
+     "total": 150,
+     "share": 0.3466666666666667,
+     "interval": [
+      0.27091036782513533,
+      0.4286140111323532
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 36,
+     "total": 52,
+     "share": 0.6923076923076923,
+     "interval": [
+      0.5489760177833685,
+      0.8128266308002206
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 15,
+     "total": 100,
+     "share": 0.15,
+     "interval": [
+      0.08645438564164859,
+      0.23530750014895488
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 28,
+     "total": 50,
+     "share": 0.56,
+     "interval": [
+      0.4125441229416732,
+      0.7000927790724563
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 384,
+     "total": 1206,
+     "share": 0.31840796019900497,
+     "interval": [
+      0.29217059497878706,
+      0.3455339537218682
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 65,
+     "total": 74,
+     "share": 0.8783783783783784,
+     "interval": [
+      0.7816389033305587,
+      0.9428504456773248
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-1343-5p": {
+   "cancers": {
+    "called_cancer": 115,
+    "total": 128,
+    "share": 0.8984375,
+    "interval": [
+     0.8325876836313582,
+     0.944804504418533
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 19,
+    "total": 50,
+    "share": 0.38,
+    "interval": [
+     0.2465010777998622,
+     0.5282508369471448
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8844531178474426,
+    "interval": [
+     0.8275742217898369,
+     0.932582052052021
+    ]
+   },
+   "entry": {
+    "compared_with": "validation",
+    "printed": [
+     0.83,
+     0.68
+    ],
+    "printed_training": [
+     0.81,
+     0.88
+    ],
+    "own": [
+     0.8984375,
+     0.62
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 27,
+     "total": 399,
+     "share": 0.06766917293233082,
+     "interval": [
+      0.04506466555947903,
+      0.0969304066289889
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 829,
+     "total": 9921,
+     "share": 0.08356012498740047,
+     "interval": [
+      0.07818725531380591,
+      0.08917890867564172
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 38,
+     "total": 568,
+     "share": 0.06690140845070422,
+     "interval": [
+      0.047774880144788055,
+      0.09067384350490795
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 2729,
+     "total": 4541,
+     "share": 0.6009689495705791,
+     "interval": [
+      0.5865546218284958,
+      0.615253293901413
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.562281608581543,
+     "interval": [
+      0.5275359645485878,
+      0.59726372808218
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.11934593319892883,
+     "interval": [
+      0.10408802311867475,
+      0.13637134842574594
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 16,
+     "total": 21,
+     "share": 0.7619047619047619,
+     "interval": [
+      0.5283401723453787,
+      0.9178241244069774
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 41,
+     "total": 98,
+     "share": 0.41836734693877553,
+     "interval": [
+      0.3194624020342886,
+      0.5223409963834597
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 31,
+     "total": 50,
+     "share": 0.62,
+     "interval": [
+      0.4717491630528553,
+      0.7534989222001378
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 46,
+     "total": 50,
+     "share": 0.92,
+     "interval": [
+      0.8076572164040372,
+      0.9777720363450703
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 95,
+     "total": 150,
+     "share": 0.6333333333333333,
+     "interval": [
+      0.5508497552894775,
+      0.7104368345613593
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 45,
+     "total": 52,
+     "share": 0.8653846153846154,
+     "interval": [
+      0.742121414960492,
+      0.9441211365148399
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 40,
+     "total": 99,
+     "share": 0.40404040404040403,
+     "interval": [
+      0.3065725294918264,
+      0.5074073256335775
+     ],
+     "left_out_blank": 1
+    },
+    "stomach cancer": {
+     "called_cancer": 43,
+     "total": 50,
+     "share": 0.86,
+     "interval": [
+      0.7326039975029917,
+      0.9418082996596279
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 25,
+     "total": 1206,
+     "share": 0.020729684908789386,
+     "interval": [
+      0.013458992501413088,
+      0.030449819916241423
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 74,
+     "total": 74,
+     "share": 1.0,
+     "interval": [
+      0.9513723837620105,
+      1.0
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-6778-5p": {
+   "cancers": {
+    "called_cancer": 89,
+    "total": 128,
+    "share": 0.6953125,
+    "interval": [
+     0.6077931583282825,
+     0.7735494221944215
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 5,
+    "total": 50,
+    "share": 0.1,
+    "interval": [
+     0.03327509358902247,
+     0.21813536643420225
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8672656416893005,
+    "interval": [
+     0.8138202980160714,
+     0.9145312309265137
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.84,
+     0.84
+    ],
+    "printed_training": [
+     0.84,
+     0.84
+    ],
+    "own": [
+     0.6953125,
+     0.9
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 378,
+     "total": 399,
+     "share": 0.9473684210526315,
+     "interval": [
+      0.92066985375705,
+      0.9671286552457569
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 8974,
+     "total": 9921,
+     "share": 0.9045459127104123,
+     "interval": [
+      0.8985940916148105,
+      0.9102590104467714
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 498,
+     "total": 568,
+     "share": 0.8767605633802817,
+     "interval": [
+      0.8468732046438247,
+      0.9026558732140432
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 4460,
+     "total": 4541,
+     "share": 0.9821625192688835,
+     "interval": [
+      0.9778778097803749,
+      0.985809876058421
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.627629816532135,
+     "interval": [
+      0.5928621187806129,
+      0.6625565826892852
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.4031958281993866,
+     "interval": [
+      0.3710093341767788,
+      0.43536994233727455
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 10,
+     "total": 21,
+     "share": 0.47619047619047616,
+     "interval": [
+      0.25713062640640744,
+      0.7021931612163559
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 29,
+     "total": 98,
+     "share": 0.29591836734693877,
+     "interval": [
+      0.2079497138989734,
+      0.39661957368559675
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 21,
+     "total": 50,
+     "share": 0.42,
+     "interval": [
+      0.28188224112369753,
+      0.5679395649344342
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 19,
+     "total": 50,
+     "share": 0.38,
+     "interval": [
+      0.2465010777998622,
+      0.5282508369471448
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 83,
+     "total": 150,
+     "share": 0.5533333333333333,
+     "interval": [
+      0.47006534612706324,
+      0.6344526531092491
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 43,
+     "total": 52,
+     "share": 0.8269230769230769,
+     "interval": [
+      0.696719893896867,
+      0.9176743145579072
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 19,
+     "total": 100,
+     "share": 0.19,
+     "interval": [
+      0.1184431961325436,
+      0.28069795797361247
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 28,
+     "total": 50,
+     "share": 0.56,
+     "interval": [
+      0.4125441229416732,
+      0.7000927790724563
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 971,
+     "total": 1206,
+     "share": 0.8051409618573798,
+     "interval": [
+      0.7816386159880322,
+      0.8271448094105167
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 62,
+     "total": 74,
+     "share": 0.8378378378378378,
+     "interval": [
+      0.7338641910592232,
+      0.9133010360416918
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-619-5p": {
+   "cancers": {
+    "called_cancer": 97,
+    "total": 128,
+    "share": 0.7578125,
+    "interval": [
+     0.6741888755525784,
+     0.8291319048396787
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 8,
+    "total": 50,
+    "share": 0.16,
+    "interval": [
+     0.07170076718328619,
+     0.2911263065951108
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8622656464576721,
+    "interval": [
+     0.7997578337788582,
+     0.9164882630109786
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.86,
+     0.84
+    ],
+    "printed_training": [
+     0.86,
+     0.84
+    ],
+    "own": [
+     0.7578125,
+     0.84
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 68,
+     "total": 399,
+     "share": 0.17042606516290726,
+     "interval": [
+      0.1348409180552716,
+      0.21098549338714867
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 2810,
+     "total": 9921,
+     "share": 0.28323757685717166,
+     "interval": [
+      0.27438572828963825,
+      0.29221683270600385
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 284,
+     "total": 568,
+     "share": 0.5,
+     "interval": [
+      0.45809256210313454,
+      0.5419074378968655
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3583,
+     "total": 4541,
+     "share": 0.7890332525875358,
+     "interval": [
+      0.7768724879736278,
+      0.800821177957762
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.31295228004455566,
+     "interval": [
+      0.28111915960907935,
+      0.3463056892156601
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.11865492910146713,
+     "interval": [
+      0.10105827860534192,
+      0.13849255666136742
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 1,
+     "total": 21,
+     "share": 0.047619047619047616,
+     "interval": [
+      0.0012048834483635127,
+      0.23815990993682112
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 8,
+     "total": 98,
+     "share": 0.08163265306122448,
+     "interval": [
+      0.03590299952979804,
+      0.15452505051843288
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 9,
+     "total": 50,
+     "share": 0.18,
+     "interval": [
+      0.08576207810966364,
+      0.31436941128565027
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 3,
+     "total": 50,
+     "share": 0.06,
+     "interval": [
+      0.01254858783533406,
+      0.16548194660377288
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 29,
+     "total": 150,
+     "share": 0.19333333333333333,
+     "interval": [
+      0.1334667858465076,
+      0.26571148145734896
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 11,
+     "total": 52,
+     "share": 0.21153846153846154,
+     "interval": [
+      0.11061151031085727,
+      0.3470376064021534
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 3,
+     "total": 100,
+     "share": 0.03,
+     "interval": [
+      0.006229971538306395,
+      0.08517605297428002
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 8,
+     "total": 50,
+     "share": 0.16,
+     "interval": [
+      0.07170076718328619,
+      0.2911263065951108
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 555,
+     "total": 1206,
+     "share": 0.4601990049751244,
+     "interval": [
+      0.4317811416217149,
+      0.4888113802163019
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 39,
+     "total": 74,
+     "share": 0.527027027027027,
+     "interval": [
+      0.40749819079945326,
+      0.6443261343574859
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-4732-5p": {
+   "cancers": {
+    "called_cancer": 73,
+    "total": 122,
+    "share": 0.5983606557377049,
+    "interval": [
+     0.5057622093154724,
+     0.6860678876844943
+    ],
+    "left_out_blank": 6
+   },
+   "cancer_free": {
+    "called_cancer": 4,
+    "total": 50,
+    "share": 0.08,
+    "interval": [
+     0.02222796365492976,
+     0.19234278359596277
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8562294840812683,
+    "interval": [
+     0.7945635348558426,
+     0.907459020614624
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.78,
+     0.88
+    ],
+    "printed_training": [
+     0.78,
+     0.88
+    ],
+    "own": [
+     0.5983606557377049,
+     0.92
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 69,
+     "total": 399,
+     "share": 0.17293233082706766,
+     "interval": [
+      0.13711517662941866,
+      0.2136847662372488
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 2119,
+     "total": 9921,
+     "share": 0.21358733998588852,
+     "interval": [
+      0.20555730793931232,
+      0.2217858423341759
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 127,
+     "total": 568,
+     "share": 0.22359154929577466,
+     "interval": [
+      0.189958874517513,
+      0.2601283329621273
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 4392,
+     "total": 4541,
+     "share": 0.9671878440872055,
+     "interval": [
+      0.9615867567827185,
+      0.9721769965173398
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.550045907497406,
+     "interval": [
+      0.5155601158738137,
+      0.5860488682985305
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.08281218260526657,
+     "interval": [
+      0.060685488022863866,
+      0.10752557311207056
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 5,
+     "total": 21,
+     "share": 0.23809523809523808,
+     "interval": [
+      0.08217587559302258,
+      0.4716598276546214
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 4,
+     "total": 98,
+     "share": 0.04081632653061224,
+     "interval": [
+      0.011231317560185167,
+      0.10121781888876641
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 6,
+     "total": 49,
+     "share": 0.12244897959183673,
+     "interval": [
+      0.04628903108189575,
+      0.24769296835968285
+     ],
+     "left_out_blank": 1
+    },
+    "esophagus cancer": {
+     "called_cancer": 1,
+     "total": 50,
+     "share": 0.02,
+     "interval": [
+      0.000506227983040829,
+      0.1064695457114999
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 13,
+     "total": 150,
+     "share": 0.08666666666666667,
+     "interval": [
+      0.04695522023944718,
+      0.14364272328338715
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 14,
+     "total": 52,
+     "share": 0.2692307692307692,
+     "interval": [
+      0.15568265011907664,
+      0.4102429554594182
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 3,
+     "total": 100,
+     "share": 0.03,
+     "interval": [
+      0.006229971538306395,
+      0.08517605297428002
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 10,
+     "total": 50,
+     "share": 0.2,
+     "interval": [
+      0.10030223747257107,
+      0.33718310838348775
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 240,
+     "total": 1206,
+     "share": 0.19900497512437812,
+     "interval": [
+      0.17681291114582165,
+      0.22267490275587862
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 55,
+     "total": 74,
+     "share": 0.7432432432432432,
+     "interval": [
+      0.6284351451117891,
+      0.8377956272909761
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-6087": {
+   "cancers": {
+    "called_cancer": 108,
+    "total": 128,
+    "share": 0.84375,
+    "interval": [
+     0.7690502643298885,
+     0.9018683329891345
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 25,
+    "total": 50,
+    "share": 0.5,
+    "interval": [
+     0.3552729971299086,
+     0.6447270028700913
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8039844036102295,
+    "interval": [
+     0.7378632575273514,
+     0.8670683845877646
+    ]
+   },
+   "entry": {
+    "compared_with": "validation",
+    "printed": [
+     0.59,
+     0.84
+    ],
+    "printed_training": [
+     0.6,
+     1.0
+    ],
+    "own": [
+     0.84375,
+     0.5
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 71,
+     "total": 399,
+     "share": 0.17794486215538846,
+     "interval": [
+      0.14167217684378217,
+      0.21907496579078747
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 8043,
+     "total": 9921,
+     "share": 0.8107045660719685,
+     "interval": [
+      0.8028548587181316,
+      0.8183714454836579
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 542,
+     "total": 568,
+     "share": 0.954225352112676,
+     "interval": [
+      0.9336464480542328,
+      0.9698838935141775
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 2783,
+     "total": 4541,
+     "share": 0.6128606033913235,
+     "interval": [
+      0.5985142894523666,
+      0.6270616172610124
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.03258586674928665,
+     "interval": [
+      0.02220681495964527,
+      0.04353809375315904
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.29829224944114685,
+     "interval": [
+      0.28133448511362075,
+      0.3150916494429111
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 12,
+     "total": 21,
+     "share": 0.5714285714285714,
+     "interval": [
+      0.34020630928027457,
+      0.7818031431148698
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 63,
+     "total": 98,
+     "share": 0.6428571428571429,
+     "interval": [
+      0.5397017077826367,
+      0.7371267486777087
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 29,
+     "total": 50,
+     "share": 0.58,
+     "interval": [
+      0.4320604350655657,
+      0.7181177588763025
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 27,
+     "total": 50,
+     "share": 0.54,
+     "interval": [
+      0.3932419761169223,
+      0.6818508214313913
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 108,
+     "total": 150,
+     "share": 0.72,
+     "interval": [
+      0.6409251499512538,
+      0.7901647311422533
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 26,
+     "total": 52,
+     "share": 0.5,
+     "interval": [
+      0.3581204745925295,
+      0.6418795254074705
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 66,
+     "total": 100,
+     "share": 0.66,
+     "interval": [
+      0.5584667322490411,
+      0.7517764984551558
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 33,
+     "total": 50,
+     "share": 0.66,
+     "interval": [
+      0.5123475122784118,
+      0.7879452865646183
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 1190,
+     "total": 1204,
+     "share": 0.9883720930232558,
+     "interval": [
+      0.9805672393226422,
+      0.9936287373782223
+     ],
+     "left_out_blank": 2
+    },
+    "-80 C": {
+     "called_cancer": 64,
+     "total": 74,
+     "share": 0.8648648648648649,
+     "interval": [
+      0.765490199205302,
+      0.9332490187373166
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-8071": {
+   "cancers": {
+    "called_cancer": 94,
+    "total": 128,
+    "share": 0.734375,
+    "interval": [
+     0.6490720050702103,
+     0.8085125691130561
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 13,
+    "total": 50,
+    "share": 0.26,
+    "interval": [
+     0.1463005843965545,
+     0.40344767872806564
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.803515613079071,
+    "interval": [
+     0.7310136690735817,
+     0.8668788999319076
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.59,
+     0.96
+    ],
+    "printed_training": [
+     0.59,
+     0.96
+    ],
+    "own": [
+     0.734375,
+     0.74
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 128,
+     "total": 399,
+     "share": 0.3208020050125313,
+     "interval": [
+      0.27522576076954197,
+      0.3690611276870885
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 3580,
+     "total": 9921,
+     "share": 0.36085072069347846,
+     "interval": [
+      0.35139223741524045,
+      0.3703909546691716
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 341,
+     "total": 568,
+     "share": 0.6003521126760564,
+     "interval": [
+      0.5587530064851416,
+      0.6409018968570126
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3627,
+     "total": 4541,
+     "share": 0.7987227482933275,
+     "interval": [
+      0.7867603268554053,
+      0.8102997500818626
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.3043568432331085,
+     "interval": [
+      0.26966437920928,
+      0.338008426874876
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.15799850225448608,
+     "interval": [
+      0.1428996879607439,
+      0.17395206168293953
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 0,
+     "total": 21,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.16109761521907956
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 1,
+     "total": 98,
+     "share": 0.01020408163265306,
+     "interval": [
+      0.000258311611240894,
+      0.055544971663313944
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 1,
+     "total": 50,
+     "share": 0.02,
+     "interval": [
+      0.000506227983040829,
+      0.1064695457114999
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 1,
+     "total": 150,
+     "share": 0.006666666666666667,
+     "interval": [
+      0.00016877114310994754,
+      0.03658316774058025
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 0,
+     "total": 52,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.06848220870331956
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 1,
+     "total": 100,
+     "share": 0.01,
+     "interval": [
+      0.00025314603297742064,
+      0.054459385392080645
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 2,
+     "total": 50,
+     "share": 0.04,
+     "interval": [
+      0.004881433426164382,
+      0.1371376256039674
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 763,
+     "total": 1206,
+     "share": 0.632669983416252,
+     "interval": [
+      0.6047505074498125,
+      0.6599406725461604
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 4,
+     "total": 74,
+     "share": 0.05405405405405406,
+     "interval": [
+      0.014922345192151899,
+      0.1326551412218244
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-6768-5p": {
+   "cancers": {
+    "called_cancer": 98,
+    "total": 128,
+    "share": 0.765625,
+    "interval": [
+     0.6826244799369154,
+     0.8359398111039724
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 15,
+    "total": 50,
+    "share": 0.3,
+    "interval": [
+     0.17861784566414687,
+     0.4460823256611783
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.827343761920929,
+    "interval": [
+     0.7682011857628822,
+     0.8821874856948853
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.76,
+     0.92
+    ],
+    "printed_training": [
+     0.76,
+     0.92
+    ],
+    "own": [
+     0.765625,
+     0.7
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 363,
+     "total": 399,
+     "share": 0.9097744360902256,
+     "interval": [
+      0.8772788293784897,
+      0.9360064792925273
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 8905,
+     "total": 9921,
+     "share": 0.8975909686523535,
+     "interval": [
+      0.8914574353879282,
+      0.903489964563815
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 487,
+     "total": 568,
+     "share": 0.8573943661971831,
+     "interval": [
+      0.8259004111830538,
+      0.8851104822588103
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 4475,
+     "total": 4541,
+     "share": 0.9854657564413125,
+     "interval": [
+      0.981545542515423,
+      0.9887418611689321
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.5039535164833069,
+     "interval": [
+      0.46819391995668413,
+      0.5400621756911278
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.2240408957004547,
+     "interval": [
+      0.20346804969012738,
+      0.24577049054205416
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 21,
+     "total": 21,
+     "share": 1.0,
+     "interval": [
+      0.8389023847809204,
+      1.0
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 79,
+     "total": 98,
+     "share": 0.8061224489795918,
+     "interval": [
+      0.7139116906610796,
+      0.8790481546650593
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 48,
+     "total": 50,
+     "share": 0.96,
+     "interval": [
+      0.8628623743960326,
+      0.9951185665738356
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 49,
+     "total": 50,
+     "share": 0.98,
+     "interval": [
+      0.8935304542885001,
+      0.9994937720169592
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 150,
+     "total": 150,
+     "share": 1.0,
+     "interval": [
+      0.9757074028338915,
+      1.0
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 51,
+     "total": 52,
+     "share": 0.9807692307692307,
+     "interval": [
+      0.8974464553478823,
+      0.9995132375845079
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 85,
+     "total": 100,
+     "share": 0.85,
+     "interval": [
+      0.7646924998510451,
+      0.9135456143583515
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 50,
+     "total": 50,
+     "share": 1.0,
+     "interval": [
+      0.9288782635358024,
+      1.0
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 889,
+     "total": 1206,
+     "share": 0.7371475953565506,
+     "interval": [
+      0.71133090813445,
+      0.7618024306573484
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 74,
+     "total": 74,
+     "share": 1.0,
+     "interval": [
+      0.9513723837620105,
+      1.0
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-4433a-3p": {
+   "cancers": {
+    "called_cancer": 75,
+    "total": 128,
+    "share": 0.5859375,
+    "interval": [
+     0.4955430069981623,
+     0.6722629337181978
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8000781536102295,
+    "interval": [
+     0.731716825067997,
+     0.860941383242607
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.56,
+     0.96
+    ],
+    "printed_training": [
+     0.56,
+     0.96
+    ],
+    "own": [
+     0.5859375,
+     0.94
+    ],
+    "status": "passed",
+    "status_training": "passed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 81,
+     "total": 399,
+     "share": 0.20300751879699247,
+     "interval": [
+      0.16461543138807463,
+      0.24587007789202509
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 1610,
+     "total": 9921,
+     "share": 0.16228202802136882,
+     "interval": [
+      0.15507626095521515,
+      0.169686624511071
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 114,
+     "total": 568,
+     "share": 0.2007042253521127,
+     "interval": [
+      0.16851323764849718,
+      0.2360438222715669
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 2445,
+     "total": 4541,
+     "share": 0.5384276591059238,
+     "interval": [
+      0.523797146171181,
+      0.5530087106128125
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.49383583664894104,
+     "interval": [
+      0.4554127365350723,
+      0.5313685730099678
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.21762068569660187,
+     "interval": [
+      0.18881410881876945,
+      0.24827463068068026
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 1,
+     "total": 21,
+     "share": 0.047619047619047616,
+     "interval": [
+      0.0012048834483635127,
+      0.23815990993682112
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 15,
+     "total": 98,
+     "share": 0.15306122448979592,
+     "interval": [
+      0.0882742586205293,
+      0.23985646238024122
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 4,
+     "total": 50,
+     "share": 0.08,
+     "interval": [
+      0.02222796365492976,
+      0.19234278359596277
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 1,
+     "total": 50,
+     "share": 0.02,
+     "interval": [
+      0.000506227983040829,
+      0.1064695457114999
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 87,
+     "total": 150,
+     "share": 0.58,
+     "interval": [
+      0.49675905312956353,
+      0.6600167856652137
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 4,
+     "total": 52,
+     "share": 0.07692307692307693,
+     "interval": [
+      0.02135658649138369,
+      0.185396604383411
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 14,
+     "total": 100,
+     "share": 0.14,
+     "interval": [
+      0.07870540492696577,
+      0.22372798137056774
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 4,
+     "total": 50,
+     "share": 0.08,
+     "interval": [
+      0.02222796365492976,
+      0.19234278359596277
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": null
+  },
+  "miR-7641": {
+   "cancers": {
+    "called_cancer": 77,
+    "total": 127,
+    "share": 0.6062992125984252,
+    "interval": [
+     0.5157262521024313,
+     0.6917965409894142
+    ],
+    "left_out_blank": 1
+   },
+   "cancer_free": {
+    "called_cancer": 10,
+    "total": 50,
+    "share": 0.2,
+    "interval": [
+     0.10030223747257107,
+     0.33718310838348775
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.7669291496276855,
+    "interval": [
+     0.6941535323858261,
+     0.8313503950834273
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.59,
+     0.92
+    ],
+    "printed_training": [
+     0.59,
+     0.92
+    ],
+    "own": [
+     0.6062992125984252,
+     0.8
+    ],
+    "status": "failed",
+    "status_training": "failed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 237,
+     "total": 399,
+     "share": 0.5939849624060151,
+     "interval": [
+      0.543995592242291,
+      0.6425695834903142
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 5340,
+     "total": 9921,
+     "share": 0.5382521923193226,
+     "interval": [
+      0.5283818429590215,
+      0.5481000741400971
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 311,
+     "total": 568,
+     "share": 0.5475352112676056,
+     "interval": [
+      0.5055647839523221,
+      0.5890088078187281
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3907,
+     "total": 4541,
+     "share": 0.8603831755120017,
+     "interval": [
+      0.8499607153850892,
+      0.8703397682040286
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.5337286591529846,
+     "interval": [
+      0.49636756256222725,
+      0.572416190803051
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.3241814076900482,
+     "interval": [
+      0.29433073848485947,
+      0.35571437552571294
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 20,
+     "total": 21,
+     "share": 0.9523809523809523,
+     "interval": [
+      0.761840090063179,
+      0.9987951165516364
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 88,
+     "total": 98,
+     "share": 0.8979591836734694,
+     "interval": [
+      0.82034034493393,
+      0.949972373679884
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 50,
+     "total": 50,
+     "share": 1.0,
+     "interval": [
+      0.9288782635358024,
+      1.0
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 47,
+     "total": 50,
+     "share": 0.94,
+     "interval": [
+      0.8345180533962271,
+      0.9874514121646659
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 31,
+     "total": 150,
+     "share": 0.20666666666666667,
+     "interval": [
+      0.14494881633006734,
+      0.2803342891271908
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 50,
+     "total": 52,
+     "share": 0.9615384615384616,
+     "interval": [
+      0.8678715927231975,
+      0.9953077109907291
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 78,
+     "total": 100,
+     "share": 0.78,
+     "interval": [
+      0.686080346213682,
+      0.8566964232501856
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 49,
+     "total": 50,
+     "share": 0.98,
+     "interval": [
+      0.8935304542885001,
+      0.9994937720169592
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 569,
+     "total": 1206,
+     "share": 0.47180762852404645,
+     "interval": [
+      0.44331683596077565,
+      0.5004361962262447
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 67,
+     "total": 74,
+     "share": 0.9054054054054054,
+     "interval": [
+      0.8147623835265264,
+      0.9611159730010648
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-4454": {
+   "cancers": {
+    "called_cancer": 91,
+    "total": 128,
+    "share": 0.7109375,
+    "interval": [
+     0.6242216985863043,
+     0.7876195944151005
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 10,
+    "total": 50,
+    "share": 0.2,
+    "interval": [
+     0.10030223747257107,
+     0.33718310838348775
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8060156106948853,
+    "interval": [
+     0.7257754027843475,
+     0.8738398328423499
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.68,
+     0.84
+    ],
+    "printed_training": [
+     0.68,
+     0.84
+    ],
+    "own": [
+     0.7109375,
+     0.8
+    ],
+    "status": "passed",
+    "status_training": "passed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 2,
+     "total": 399,
+     "share": 0.005012531328320802,
+     "interval": [
+      0.0006076182978130082,
+      0.01798882295225225
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 387,
+     "total": 9921,
+     "share": 0.039008164499546416,
+     "interval": [
+      0.03528379376857244,
+      0.04300615722366967
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 29,
+     "total": 568,
+     "share": 0.051056338028169015,
+     "interval": [
+      0.034456291790451926,
+      0.0725050137596576
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3432,
+     "total": 4541,
+     "share": 0.7557806650517507,
+     "interval": [
+      0.7430127619079834,
+      0.7682188231711364
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.18710067868232727,
+     "interval": [
+      0.16018888019025326,
+      0.21521751321852206
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.010185671038925648,
+     "interval": [
+      0.005943895038217306,
+      0.016873415000736705
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 0,
+     "total": 21,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.16109761521907956
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 2,
+     "total": 98,
+     "share": 0.02040816326530612,
+     "interval": [
+      0.002481149878733157,
+      0.07178205717010253
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 1,
+     "total": 50,
+     "share": 0.02,
+     "interval": [
+      0.000506227983040829,
+      0.1064695457114999
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 0,
+     "total": 150,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02429259716610854
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 1,
+     "total": 52,
+     "share": 0.019230769230769232,
+     "interval": [
+      0.000486762415492083,
+      0.10255354465211773
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 0,
+     "total": 99,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.03657574498347893
+     ],
+     "left_out_blank": 1
+    },
+    "stomach cancer": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 57,
+     "total": 1205,
+     "share": 0.04730290456431535,
+     "interval": [
+      0.03602055146005962,
+      0.060854950899563234
+     ],
+     "left_out_blank": 1
+    },
+    "-80 C": {
+     "called_cancer": 33,
+     "total": 74,
+     "share": 0.44594594594594594,
+     "interval": [
+      0.3302468186312488,
+      0.566105837537163
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "miR-1260a": {
+   "cancers": {
+    "called_cancer": 90,
+    "total": 128,
+    "share": 0.703125,
+    "interval": [
+     0.6159940200893324,
+     0.7805982043627187
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 9,
+    "total": 50,
+    "share": 0.18,
+    "interval": [
+     0.08576207810966364,
+     0.31436941128565027
+    ],
+    "left_out_blank": 0
+   },
+   "auc": {
+    "auc": 0.8118749856948853,
+    "interval": [
+     0.7382734373211861,
+     0.875785145163536
+    ]
+   },
+   "entry": {
+    "compared_with": "training",
+    "printed": [
+     0.7,
+     0.84
+    ],
+    "printed_training": [
+     0.7,
+     0.84
+    ],
+    "own": [
+     0.703125,
+     0.8200000000000001
+    ],
+    "status": "passed",
+    "status_training": "passed"
+   },
+   "GSE211692": {
+    "own type": {
+     "called_cancer": 38,
+     "total": 399,
+     "share": 0.09523809523809523,
+     "interval": [
+      0.06827969612368352,
+      0.12837566362123354
+     ],
+     "left_out_blank": 0
+    },
+    "all cancers": {
+     "called_cancer": 1276,
+     "total": 9921,
+     "share": 0.12861606692873703,
+     "interval": [
+      0.12208785008669679,
+      0.13536313460790333
+     ],
+     "left_out_blank": 0
+    },
+    "benign": {
+     "called_cancer": 72,
+     "total": 568,
+     "share": 0.1267605633802817,
+     "interval": [
+      0.10051922767810027,
+      0.1569547572821882
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 3480,
+     "total": 4541,
+     "share": 0.7663510240035235,
+     "interval": [
+      0.7537644014898867,
+      0.7785942144068729
+     ],
+     "left_out_blank": 0
+    },
+    "auc, benign": {
+     "auc": 0.47403720021247864,
+     "interval": [
+      0.43898897171020507,
+      0.5108733475208282
+     ]
+    },
+    "auc, outside": {
+     "auc": 0.08356031030416489,
+     "interval": [
+      0.06698895748704672,
+      0.10251172948628663
+     ]
+    }
+   },
+   "GSE59856": {
+    "benign pancreatic or biliary tract diseases": {
+     "called_cancer": 2,
+     "total": 21,
+     "share": 0.09523809523809523,
+     "interval": [
+      0.011749317884445803,
+      0.3037744069139242
+     ],
+     "left_out_blank": 0
+    },
+    "biliary tract cancer": {
+     "called_cancer": 27,
+     "total": 98,
+     "share": 0.2755102040816326,
+     "interval": [
+      0.19005399113893304,
+      0.3749915253444934
+     ],
+     "left_out_blank": 0
+    },
+    "colon cancer": {
+     "called_cancer": 1,
+     "total": 50,
+     "share": 0.02,
+     "interval": [
+      0.000506227983040829,
+      0.1064695457114999
+     ],
+     "left_out_blank": 0
+    },
+    "esophagus cancer": {
+     "called_cancer": 8,
+     "total": 50,
+     "share": 0.16,
+     "interval": [
+      0.07170076718328619,
+      0.2911263065951108
+     ],
+     "left_out_blank": 0
+    },
+    "healthy control": {
+     "called_cancer": 6,
+     "total": 150,
+     "share": 0.04,
+     "interval": [
+      0.014818521114898016,
+      0.08502781471819877
+     ],
+     "left_out_blank": 0
+    },
+    "liver cancer": {
+     "called_cancer": 23,
+     "total": 52,
+     "share": 0.4423076923076923,
+     "interval": [
+      0.30469562471174694,
+      0.5867244393276559
+     ],
+     "left_out_blank": 0
+    },
+    "pancreatic cancer": {
+     "called_cancer": 27,
+     "total": 100,
+     "share": 0.27,
+     "interval": [
+      0.18606642229074058,
+      0.3680162729089749
+     ],
+     "left_out_blank": 0
+    },
+    "stomach cancer": {
+     "called_cancer": 5,
+     "total": 50,
+     "share": 0.1,
+     "interval": [
+      0.03327509358902247,
+      0.21813536643420225
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "GSE73002": {
+    "-20 C": {
+     "called_cancer": 229,
+     "total": 1206,
+     "share": 0.18988391376451078,
+     "interval": [
+      0.16811108307596692,
+      0.2131800287027895
+     ],
+     "left_out_blank": 0
+    },
+    "-80 C": {
+     "called_cancer": 58,
+     "total": 74,
+     "share": 0.7837837837837838,
+     "interval": [
+      0.6727630303360699,
+      0.871067027690134
+     ],
+     "left_out_blank": 0
+    }
+   }
+  }
+ },
+ "four pairs, oesophagus": {
+  "recall": {
+   "GSE122497": {
+    "reversed": {
+     "called_cancer": 552,
+     "total": 566,
+     "share": 0.9752650176678446,
+     "interval": [
+      0.9588468761180043,
+      0.9864126693794659
+     ],
+     "left_out_blank": 0
+    },
+    "as printed": {
+     "called_cancer": 0,
+     "total": 566,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.006496262322437577
+     ],
+     "left_out_blank": 0
+    },
+    "printed": null,
+    "status": "built on it"
+   },
+   "GSE106817": {
+    "reversed": {
+     "called_cancer": 85,
+     "total": 88,
+     "share": 0.9659090909090909,
+     "interval": [
+      0.9035904374079972,
+      0.992913691662376
+     ],
+     "left_out_blank": 0
+    },
+    "as printed": {
+     "called_cancer": 0,
+     "total": 88,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.04105262905807801
+     ],
+     "left_out_blank": 0
+    },
+    "printed": 0.9659,
+    "status": "passed"
+   },
+   "GSE112264": {
+    "reversed": {
+     "called_cancer": 46,
+     "total": 50,
+     "share": 0.92,
+     "interval": [
+      0.8076572164040372,
+      0.9777720363450703
+     ],
+     "left_out_blank": 0
+    },
+    "as printed": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "printed": 0.92,
+    "status": "passed"
+   }
+  },
+  "GSE211692": {
+   "own type": {
+    "called_cancer": 552,
+    "total": 566,
+    "share": 0.9752650176678446,
+    "interval": [
+     0.9588468761180043,
+     0.9864126693794659
+    ],
+    "left_out_blank": 0
+   },
+   "all cancers": {
+    "called_cancer": 7747,
+    "total": 9921,
+    "share": 0.7808688640258038,
+    "interval": [
+     0.7725968721907907,
+     0.7889756589238436
+    ],
+    "left_out_blank": 0
+   },
+   "benign": {
+    "called_cancer": 25,
+    "total": 568,
+    "share": 0.04401408450704225,
+    "interval": [
+     0.02868292565164332,
+     0.06429016649417257
+    ],
+    "left_out_blank": 0
+   },
+   "outside": {
+    "called_cancer": 8,
+    "total": 4541,
+    "share": 0.0017617264919621229,
+    "interval": [
+     0.0007608856492538814,
+     0.0034683367713276903
+    ],
+    "left_out_blank": 0
+   },
+   "auc, benign": {
+    "auc": 0.9887616334046683,
+    "interval": [
+     0.9825340681456228,
+     0.9939603111158115
+    ]
+   },
+   "auc, outside": {
+    "auc": 0.9997463238355213,
+    "interval": [
+     0.9995716150767682,
+     0.9998743583199168
+    ]
+   }
+  },
+  "GSE211692 by group": {
+   "biliary tract cancer": {
+    "called_cancer": 363,
+    "total": 402,
+    "share": 0.9029850746268657,
+    "interval": [
+     0.8697669103173994,
+     0.9301006779060057
+    ],
+    "left_out_blank": 0
+   },
+   "bladder cancer": {
+    "called_cancer": 378,
+    "total": 399,
+    "share": 0.9473684210526315,
+    "interval": [
+     0.92066985375705,
+     0.9671286552457569
+    ],
+    "left_out_blank": 0
+   },
+   "bone and soft tissue sarcomas": {
+    "called_cancer": 226,
+    "total": 299,
+    "share": 0.7558528428093646,
+    "interval": [
+     0.7030895874501487,
+     0.8034668705501029
+    ],
+    "left_out_blank": 0
+   },
+   "breast cancer": {
+    "called_cancer": 6,
+    "total": 675,
+    "share": 0.008888888888888889,
+    "interval": [
+     0.0032688517101750938,
+     0.019246345510923975
+    ],
+    "left_out_blank": 0
+   },
+   "colorectal cancer": {
+    "called_cancer": 1120,
+    "total": 1596,
+    "share": 0.7017543859649122,
+    "interval": [
+     0.6786400783514948,
+     0.7241241638410179
+    ],
+    "left_out_blank": 0
+   },
+   "esophageal squamous cell cancer": {
+    "called_cancer": 552,
+    "total": 566,
+    "share": 0.9752650176678446,
+    "interval": [
+     0.9588468761180043,
+     0.9864126693794659
+    ],
+    "left_out_blank": 0
+   },
+   "gastric cancer": {
+    "called_cancer": 1362,
+    "total": 1418,
+    "share": 0.9605077574047954,
+    "interval": [
+     0.9490201178956641,
+     0.9700326128663419
+    ],
+    "left_out_blank": 0
+   },
+   "hepatocellular cancer": {
+    "called_cancer": 329,
+    "total": 348,
+    "share": 0.9454022988505747,
+    "interval": [
+     0.9160497257305734,
+     0.9668122103949083
+    ],
+    "left_out_blank": 0
+   },
+   "intraparenchymal brain tumors": {
+    "called_cancer": 222,
+    "total": 241,
+    "share": 0.921161825726141,
+    "interval": [
+     0.8796212247500454,
+     0.951868206164961
+    ],
+    "left_out_blank": 0
+   },
+   "lung cancer": {
+    "called_cancer": 1666,
+    "total": 1699,
+    "share": 0.9805768098881695,
+    "interval": [
+     0.9728299570726824,
+     0.9865931854007632
+    ],
+    "left_out_blank": 0
+   },
+   "ovarian cancer": {
+    "called_cancer": 334,
+    "total": 400,
+    "share": 0.835,
+    "interval": [
+     0.7949230893668076,
+     0.8700308927157041
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer": {
+    "called_cancer": 602,
+    "total": 851,
+    "share": 0.7074030552291422,
+    "interval": [
+     0.6755672303721012,
+     0.7377949584579241
+    ],
+    "left_out_blank": 0
+   },
+   "prostate cancer": {
+    "called_cancer": 587,
+    "total": 1027,
+    "share": 0.5715676728334956,
+    "interval": [
+     0.5406469587897134,
+     0.6020770450252632
+    ],
+    "left_out_blank": 0
+   },
+   "benign patients": {
+    "called_cancer": 25,
+    "total": 568,
+    "share": 0.04401408450704225,
+    "interval": [
+     0.02868292565164332,
+     0.06429016649417257
+    ],
+    "left_out_blank": 0
+   },
+   "outside controls": {
+    "called_cancer": 8,
+    "total": 4541,
+    "share": 0.0017617264919621229,
+    "interval": [
+     0.0007608856492538814,
+     0.0034683367713276903
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "GSE59856": {
+   "benign pancreatic or biliary tract diseases": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer": {
+    "called_cancer": 1,
+    "total": 98,
+    "share": 0.01020408163265306,
+    "interval": [
+     0.000258311611240894,
+     0.055544971663313944
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer": {
+    "called_cancer": 1,
+    "total": 51,
+    "share": 0.0196078431372549,
+    "interval": [
+     0.000496304407737771,
+     0.10447489639551714
+    ],
+    "left_out_blank": 1
+   },
+   "pancreatic cancer": {
+    "called_cancer": 4,
+    "total": 100,
+    "share": 0.04,
+    "interval": [
+     0.011004493986188198,
+     0.09925715671265992
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "GSE59856, auc": {
+   "benign pancreatic or biliary tract diseases": {
+    "auc": 0.5642857142857143,
+    "interval": [
+     0.4633333333333333,
+     0.6490595238095238
+    ]
+   },
+   "healthy control": {
+    "auc": 0.6068,
+    "interval": [
+     0.5479900000000001,
+     0.6732049999999999
+    ]
+   }
+  },
+  "GSE59856, at 95% specificity": {
+   "sensitivity": 0.26,
+   "interval": [
+    0.0,
+    0.38
+   ]
+  },
+  "GSE73002": {
+   "-20 C": {
+    "called_cancer": 6,
+    "total": 1205,
+    "share": 0.004979253112033195,
+    "interval": [
+     0.0018294240799693838,
+     0.01080601757910798
+    ],
+    "left_out_blank": 1
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "equal calls under both releases": {
+   "called_cancer": 1374,
+   "total": 1375,
+   "share": 0.9992727272727273,
+   "interval": [
+    0.9959546255827474,
+    0.999981587218256
+   ]
+  }
+ },
+ "months": {
+  "prostate": {
+   "biliary tract cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 40,
+       "total": 65,
+       "share": 0.6153846153846154,
+       "interval": [
+        0.4864297327772667,
+        0.7334640617045606
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 175,
+       "total": 205,
+       "share": 0.8536585365853658,
+       "interval": [
+        0.7977251403891139,
+        0.899035127672788
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.23827392120075042
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 175,
+      "total": 205,
+      "share": 0.8536585365853658,
+      "interval": [
+       0.7977251403891139,
+       0.899035127672788
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 40,
+      "total": 65,
+      "share": 0.6153846153846154,
+      "interval": [
+       0.4864297327772667,
+       0.7334640617045606
+      ],
+      "left_out_blank": 0
+     },
+     "201607": {
+      "called_cancer": 42,
+      "total": 60,
+      "share": 0.7,
+      "interval": [
+       0.5679168661239382,
+       0.8115485545802773
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bladder cancer": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201607",
+      {
+       "called_cancer": 222,
+       "total": 243,
+       "share": 0.9135802469135802,
+       "interval": [
+        0.8709323372766337,
+        0.945708285416716
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 89,
+       "total": 90,
+       "share": 0.9888888888888889,
+       "interval": [
+        0.9396425194252681,
+        0.9997187305860573
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.07530864197530873
+    },
+    "by_month": {
+     "201607": {
+      "called_cancer": 222,
+      "total": 243,
+      "share": 0.9135802469135802,
+      "interval": [
+       0.8709323372766337,
+       0.945708285416716
+      ],
+      "left_out_blank": 0
+     },
+     "201608": {
+      "called_cancer": 89,
+      "total": 90,
+      "share": 0.9888888888888889,
+      "interval": [
+       0.9396425194252681,
+       0.9997187305860573
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bone and soft tissue sarcomas": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 23,
+       "total": 47,
+       "share": 0.48936170212765956,
+       "interval": [
+        0.34075696483489776,
+        0.6393552966152584
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 175,
+       "total": 198,
+       "share": 0.8838383838383839,
+       "interval": [
+        0.8308122740410578,
+        0.9249208972417402
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.3944766817107243
+    },
+    "by_month": {
+     "201505": {
+      "called_cancer": 23,
+      "total": 47,
+      "share": 0.48936170212765956,
+      "interval": [
+       0.34075696483489776,
+       0.6393552966152584
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 175,
+      "total": 198,
+      "share": 0.8838383838383839,
+      "interval": [
+       0.8308122740410578,
+       0.9249208972417402
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201801",
+      {
+       "called_cancer": 0,
+       "total": 56,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.06375009666236217
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201504",
+      {
+       "called_cancer": 240,
+       "total": 410,
+       "share": 0.5853658536585366,
+       "interval": [
+        0.5359853404856401,
+        0.6335052221266702
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.5853658536585366
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 240,
+      "total": 410,
+      "share": 0.5853658536585366,
+      "interval": [
+       0.5359853404856401,
+       0.6335052221266702
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 99,
+      "total": 192,
+      "share": 0.515625,
+      "interval": [
+       0.4425688534034583,
+       0.5881912784094214
+      ],
+      "left_out_blank": 0
+     },
+     "201801": {
+      "called_cancer": 0,
+      "total": 56,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06375009666236217
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "colorectal cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 181,
+       "total": 326,
+       "share": 0.5552147239263804,
+       "interval": [
+        0.49944265334890114,
+        0.6099745146275661
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201510",
+      {
+       "called_cancer": 45,
+       "total": 47,
+       "share": 0.9574468085106383,
+       "interval": [
+        0.854594754511786,
+        0.9948044168232562
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.40223208458425797
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 212,
+      "total": 358,
+      "share": 0.5921787709497207,
+      "interval": [
+       0.5392871869262733,
+       0.643532732985513
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 181,
+      "total": 326,
+      "share": 0.5552147239263804,
+      "interval": [
+       0.49944265334890114,
+       0.6099745146275661
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 292,
+      "total": 318,
+      "share": 0.9182389937106918,
+      "interval": [
+       0.8824957848777959,
+       0.9458969652490018
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 45,
+      "total": 47,
+      "share": 0.9574468085106383,
+      "interval": [
+       0.854594754511786,
+       0.9948044168232562
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 122,
+      "total": 129,
+      "share": 0.9457364341085271,
+      "interval": [
+       0.8913914614897019,
+       0.977907670647416
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 299,
+      "total": 349,
+      "share": 0.8567335243553008,
+      "interval": [
+       0.8155186027799411,
+       0.8917588540236486
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "esophageal squamous cell cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201510",
+      {
+       "called_cancer": 107,
+       "total": 137,
+       "share": 0.781021897810219,
+       "interval": [
+        0.7023875609090066,
+        0.8471150828572515
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 69,
+       "total": 77,
+       "share": 0.8961038961038961,
+       "interval": [
+        0.8055073250433922,
+        0.954065881836084
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.11508199829367705
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 69,
+      "total": 77,
+      "share": 0.8961038961038961,
+      "interval": [
+       0.8055073250433922,
+       0.954065881836084
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 107,
+      "total": 137,
+      "share": 0.781021897810219,
+      "interval": [
+       0.7023875609090066,
+       0.8471150828572515
+      ],
+      "left_out_blank": 0
+     },
+     "201511": {
+      "called_cancer": 246,
+      "total": 289,
+      "share": 0.8512110726643599,
+      "interval": [
+       0.8048603188203318,
+       0.8901813276494568
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "gastric cancer": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 253,
+       "total": 382,
+       "share": 0.662303664921466,
+       "interval": [
+        0.6124508698887594,
+        0.7096180363362212
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 276,
+       "total": 287,
+       "share": 0.9616724738675958,
+       "interval": [
+        0.9324575488262772,
+        0.9807144084047337
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.2993688089461298
+    },
+    "by_month": {
+     "201601": {
+      "called_cancer": 276,
+      "total": 287,
+      "share": 0.9616724738675958,
+      "interval": [
+       0.9324575488262772,
+       0.9807144084047337
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 117,
+      "total": 125,
+      "share": 0.936,
+      "interval": [
+       0.8777874700981967,
+       0.9719668303705689
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 426,
+      "total": 559,
+      "share": 0.7620751341681574,
+      "interval": [
+       0.7245490271137037,
+       0.7968047283312389
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 253,
+      "total": 382,
+      "share": 0.662303664921466,
+      "interval": [
+       0.6124508698887594,
+       0.7096180363362212
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "hepatocellular cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201508",
+      {
+       "called_cancer": 27,
+       "total": 37,
+       "share": 0.7297297297297297,
+       "interval": [
+        0.5588063664242644,
+        0.862097415586498
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 119,
+       "total": 130,
+       "share": 0.9153846153846154,
+       "interval": [
+        0.8536434475610114,
+        0.9570020059402644
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.18565488565488564
+    },
+    "by_month": {
+     "201507": {
+      "called_cancer": 97,
+      "total": 131,
+      "share": 0.7404580152671756,
+      "interval": [
+       0.6566376759365703,
+       0.8130852705372266
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 27,
+      "total": 37,
+      "share": 0.7297297297297297,
+      "interval": [
+       0.5588063664242644,
+       0.862097415586498
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 119,
+      "total": 130,
+      "share": 0.9153846153846154,
+      "interval": [
+       0.8536434475610114,
+       0.9570020059402644
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "intraparenchymal brain tumors": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201704",
+      {
+       "called_cancer": 21,
+       "total": 33,
+       "share": 0.6363636363636364,
+       "interval": [
+        0.4512453552173483,
+        0.79599692554488
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201705",
+      {
+       "called_cancer": 115,
+       "total": 162,
+       "share": 0.7098765432098766,
+       "interval": [
+        0.6334942571230557,
+        0.7784032021957948
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.07351290684624023
+    },
+    "by_month": {
+     "201704": {
+      "called_cancer": 21,
+      "total": 33,
+      "share": 0.6363636363636364,
+      "interval": [
+       0.4512453552173483,
+       0.79599692554488
+      ],
+      "left_out_blank": 0
+     },
+     "201705": {
+      "called_cancer": 115,
+      "total": 162,
+      "share": 0.7098765432098766,
+      "interval": [
+       0.6334942571230557,
+       0.7784032021957948
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201605",
+      {
+       "called_cancer": 43,
+       "total": 66,
+       "share": 0.6515151515151515,
+       "interval": [
+        0.5242397683271001,
+        0.7647080305896783
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201511",
+      {
+       "called_cancer": 98,
+       "total": 106,
+       "share": 0.9245283018867925,
+       "interval": [
+        0.8566988670458953,
+        0.9668541894615922
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.273013150371641
+    },
+    "by_month": {
+     "201511": {
+      "called_cancer": 98,
+      "total": 106,
+      "share": 0.9245283018867925,
+      "interval": [
+       0.8566988670458953,
+       0.9668541894615922
+      ],
+      "left_out_blank": 0
+     },
+     "201512": {
+      "called_cancer": 455,
+      "total": 497,
+      "share": 0.9154929577464789,
+      "interval": [
+       0.8874869694362311,
+       0.938417280491617
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 329,
+      "total": 464,
+      "share": 0.709051724137931,
+      "interval": [
+       0.6654048471560591,
+       0.7500101292312463
+      ],
+      "left_out_blank": 0
+     },
+     "201604": {
+      "called_cancer": 290,
+      "total": 419,
+      "share": 0.6921241050119332,
+      "interval": [
+       0.6454856159039213,
+       0.7360242422579725
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 43,
+      "total": 66,
+      "share": 0.6515151515151515,
+      "interval": [
+       0.5242397683271001,
+       0.7647080305896783
+      ],
+      "left_out_blank": 0
+     },
+     "201704": {
+      "called_cancer": 58,
+      "total": 63,
+      "share": 0.9206349206349206,
+      "interval": [
+       0.8244240502751521,
+       0.9737276593559724
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "ovarian cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201510",
+      {
+       "called_cancer": 132,
+       "total": 202,
+       "share": 0.6534653465346535,
+       "interval": [
+        0.5834823104796579,
+        0.7188686598896856
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201509",
+      {
+       "called_cancer": 41,
+       "total": 45,
+       "share": 0.9111111111111111,
+       "interval": [
+        0.7877882630456604,
+        0.9752470422165309
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.2576457645764576
+    },
+    "by_month": {
+     "201509": {
+      "called_cancer": 41,
+      "total": 45,
+      "share": 0.9111111111111111,
+      "interval": [
+       0.7877882630456604,
+       0.9752470422165309
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 132,
+      "total": 202,
+      "share": 0.6534653465346535,
+      "interval": [
+       0.5834823104796579,
+       0.7188686598896856
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 120,
+      "total": 153,
+      "share": 0.7843137254901961,
+      "interval": [
+       0.7106481380066563,
+       0.8466388638741338
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201506",
+      {
+       "called_cancer": 246,
+       "total": 340,
+       "share": 0.7235294117647059,
+       "interval": [
+        0.6727063509028446,
+        0.7704103450456281
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 189,
+       "total": 217,
+       "share": 0.8709677419354839,
+       "interval": [
+        0.8189372509562608,
+        0.9125179647095606
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.147438330170778
+    },
+    "by_month": {
+     "201506": {
+      "called_cancer": 246,
+      "total": 340,
+      "share": 0.7235294117647059,
+      "interval": [
+       0.6727063509028446,
+       0.7704103450456281
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 187,
+      "total": 243,
+      "share": 0.7695473251028807,
+      "interval": [
+       0.7114192054226388,
+       0.8209715652317324
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 189,
+      "total": 217,
+      "share": 0.8709677419354839,
+      "interval": [
+       0.8189372509562608,
+       0.9125179647095606
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "prostate cancer": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201610",
+      {
+       "called_cancer": 99,
+       "total": 109,
+       "share": 0.908256880733945,
+       "interval": [
+        0.8377481466493093,
+        0.9551242865419634
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201609",
+      {
+       "called_cancer": 89,
+       "total": 95,
+       "share": 0.9368421052631579,
+       "interval": [
+        0.8675872565115876,
+        0.9764716142156938
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.02858522452921297
+    },
+    "by_month": {
+     "201609": {
+      "called_cancer": 89,
+      "total": 95,
+      "share": 0.9368421052631579,
+      "interval": [
+       0.8675872565115876,
+       0.9764716142156938
+      ],
+      "left_out_blank": 0
+     },
+     "201610": {
+      "called_cancer": 99,
+      "total": 109,
+      "share": 0.908256880733945,
+      "interval": [
+       0.8377481466493093,
+       0.9551242865419634
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "benign patients": {
+    "range": {
+     "months": 5,
+     "lowest": [
+      "201504",
+      {
+       "called_cancer": 8,
+       "total": 20,
+       "share": 0.4,
+       "interval": [
+        0.1911900607253072,
+        0.6394574126925103
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201612",
+      {
+       "called_cancer": 26,
+       "total": 28,
+       "share": 0.9285714285714286,
+       "interval": [
+        0.7649652268254092,
+        0.9912295032964729
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.5285714285714286
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 54,
+      "total": 123,
+      "share": 0.43902439024390244,
+      "interval": [
+       0.34970456964472796,
+       0.5313493357023573
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 8,
+      "total": 20,
+      "share": 0.4,
+      "interval": [
+       0.1911900607253072,
+       0.6394574126925103
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 65,
+      "total": 129,
+      "share": 0.5038759689922481,
+      "interval": [
+       0.41451954349847847,
+       0.5930504596446947
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 21,
+      "total": 38,
+      "share": 0.5526315789473685,
+      "interval": [
+       0.38299075116428966,
+       0.7137585009994039
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 26,
+      "total": 28,
+      "share": 0.9285714285714286,
+      "interval": [
+       0.7649652268254092,
+       0.9912295032964729
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "outside controls": {
+    "range": {
+     "months": 14,
+     "lowest": [
+      "201502",
+      {
+       "called_cancer": 0,
+       "total": 310,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.011829090768470742
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 32,
+       "total": 190,
+       "share": 0.16842105263157894,
+       "interval": [
+        0.11814343232567458,
+        0.22936004465336648
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.16842105263157894
+    },
+    "by_month": {
+     "201502": {
+      "called_cancer": 0,
+      "total": 310,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.011829090768470742
+      ],
+      "left_out_blank": 0
+     },
+     "201503": {
+      "called_cancer": 4,
+      "total": 596,
+      "share": 0.006711409395973154,
+      "interval": [
+       0.0018315716243597806,
+       0.017094073730087103
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 1,
+      "total": 62,
+      "share": 0.016129032258064516,
+      "interval": [
+       0.00040826837745732233,
+       0.0866210122069196
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 1,
+      "total": 158,
+      "share": 0.006329113924050633,
+      "interval": [
+       0.00016022645341031956,
+       0.03475760525687843
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 0,
+      "total": 83,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.0434711521664418
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 3,
+      "total": 447,
+      "share": 0.006711409395973154,
+      "interval": [
+       0.0013861982486933176,
+       0.01948741284123013
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 1,
+      "total": 108,
+      "share": 0.009259259259259259,
+      "interval": [
+       0.0002343966728090922,
+       0.05051053365674625
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 32,
+      "total": 190,
+      "share": 0.16842105263157894,
+      "interval": [
+       0.11814343232567458,
+       0.22936004465336648
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 15,
+      "total": 383,
+      "share": 0.0391644908616188,
+      "interval": [
+       0.022082924630352132,
+       0.06377389153477764
+      ],
+      "left_out_blank": 0
+     },
+     "201611": {
+      "called_cancer": 46,
+      "total": 780,
+      "share": 0.05897435897435897,
+      "interval": [
+       0.04349651227606952,
+       0.07788306606477319
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 12,
+      "total": 574,
+      "share": 0.020905923344947737,
+      "interval": [
+       0.010847933484167318,
+       0.03623346642782173
+      ],
+      "left_out_blank": 0
+     },
+     "201701": {
+      "called_cancer": 4,
+      "total": 723,
+      "share": 0.005532503457814661,
+      "interval": [
+       0.0015094168101614804,
+       0.01410436213689031
+      ],
+      "left_out_blank": 0
+     },
+     "201702": {
+      "called_cancer": 0,
+      "total": 25,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1371851715307125
+      ],
+      "left_out_blank": 0
+     },
+     "201703": {
+      "called_cancer": 1,
+      "total": 62,
+      "share": 0.016129032258064516,
+      "interval": [
+       0.00040826837745732233,
+       0.0866210122069196
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  },
+  "five pairs, glioma": {
+   "biliary tract cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 61,
+       "total": 69,
+       "share": 0.8840579710144928,
+       "interval": [
+        0.784267477451807,
+        0.9485934402224253
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 202,
+       "total": 212,
+       "share": 0.9528301886792453,
+       "interval": [
+        0.9149658224652599,
+        0.977151583364535
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.0687722176647525
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 202,
+      "total": 212,
+      "share": 0.9528301886792453,
+      "interval": [
+       0.9149658224652599,
+       0.977151583364535
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 61,
+      "total": 69,
+      "share": 0.8840579710144928,
+      "interval": [
+       0.784267477451807,
+       0.9485934402224253
+      ],
+      "left_out_blank": 0
+     },
+     "201607": {
+      "called_cancer": 58,
+      "total": 61,
+      "share": 0.9508196721311475,
+      "interval": [
+       0.8629307780841057,
+       0.9897406848316792
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bone and soft tissue sarcomas": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 42,
+       "total": 51,
+       "share": 0.8235294117647058,
+       "interval": [
+        0.691274013881011,
+        0.9159913001968387
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 216,
+       "total": 219,
+       "share": 0.9863013698630136,
+       "interval": [
+        0.9604909030086239,
+        0.9971660547234915
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.1627719580983078
+    },
+    "by_month": {
+     "201505": {
+      "called_cancer": 42,
+      "total": 51,
+      "share": 0.8235294117647058,
+      "interval": [
+       0.691274013881011,
+       0.9159913001968387
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 216,
+      "total": 219,
+      "share": 0.9863013698630136,
+      "interval": [
+       0.9604909030086239,
+       0.9971660547234915
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201504",
+      {
+       "called_cancer": 344,
+       "total": 406,
+       "share": 0.8472906403940886,
+       "interval": [
+        0.8085513337545585,
+        0.8808706362250507
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201801",
+      {
+       "called_cancer": 55,
+       "total": 55,
+       "share": 1.0,
+       "interval": [
+        0.9351292391745754,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.15270935960591137
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 344,
+      "total": 406,
+      "share": 0.8472906403940886,
+      "interval": [
+       0.8085513337545585,
+       0.8808706362250507
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 141,
+      "total": 159,
+      "share": 0.8867924528301887,
+      "interval": [
+       0.826993168348483,
+       0.9315092028571631
+      ],
+      "left_out_blank": 0
+     },
+     "201801": {
+      "called_cancer": 55,
+      "total": 55,
+      "share": 1.0,
+      "interval": [
+       0.9351292391745754,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "colorectal cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201603",
+      {
+       "called_cancer": 321,
+       "total": 351,
+       "share": 0.9145299145299145,
+       "interval": [
+        0.8802347377048679,
+        0.9415911605809616
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201510",
+      {
+       "called_cancer": 44,
+       "total": 46,
+       "share": 0.9565217391304348,
+       "interval": [
+        0.8516132240798842,
+        0.99469051715057
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.04199182460052031
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 345,
+      "total": 362,
+      "share": 0.9530386740331491,
+      "interval": [
+       0.9258734029554313,
+       0.9724087022336406
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 309,
+      "total": 326,
+      "share": 0.9478527607361963,
+      "interval": [
+       0.9178182634782907,
+       0.9693324523939885
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 306,
+      "total": 325,
+      "share": 0.9415384615384615,
+      "interval": [
+       0.9102082721816321,
+       0.9644390112173632
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 44,
+      "total": 46,
+      "share": 0.9565217391304348,
+      "interval": [
+       0.8516132240798842,
+       0.99469051715057
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 118,
+      "total": 127,
+      "share": 0.9291338582677166,
+      "interval": [
+       0.8697358125224153,
+       0.967085151772064
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 321,
+      "total": 351,
+      "share": 0.9145299145299145,
+      "interval": [
+       0.8802347377048679,
+       0.9415911605809616
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "esophageal squamous cell cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201511",
+      {
+       "called_cancer": 296,
+       "total": 301,
+       "share": 0.9833887043189369,
+       "interval": [
+        0.96166262059867,
+        0.9945849171674964
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 78,
+       "total": 79,
+       "share": 0.9873417721518988,
+       "interval": [
+        0.9314800905132279,
+        0.9996795727656957
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.0039530678329618985
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 78,
+      "total": 79,
+      "share": 0.9873417721518988,
+      "interval": [
+       0.9314800905132279,
+       0.9996795727656957
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 133,
+      "total": 135,
+      "share": 0.9851851851851852,
+      "interval": [
+       0.9475094310699127,
+       0.9982007945862061
+      ],
+      "left_out_blank": 0
+     },
+     "201511": {
+      "called_cancer": 296,
+      "total": 301,
+      "share": 0.9833887043189369,
+      "interval": [
+       0.96166262059867,
+       0.9945849171674964
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "gastric cancer": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201602",
+      {
+       "called_cancer": 120,
+       "total": 126,
+       "share": 0.9523809523809523,
+       "interval": [
+        0.8992343910861718,
+        0.9823266929237294
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 290,
+       "total": 296,
+       "share": 0.9797297297297297,
+       "interval": [
+        0.9564045199533524,
+        0.9925257104337372
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.027348777348777387
+    },
+    "by_month": {
+     "201601": {
+      "called_cancer": 290,
+      "total": 296,
+      "share": 0.9797297297297297,
+      "interval": [
+       0.9564045199533524,
+       0.9925257104337372
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 120,
+      "total": 126,
+      "share": 0.9523809523809523,
+      "interval": [
+       0.8992343910861718,
+       0.9823266929237294
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 544,
+      "total": 563,
+      "share": 0.9662522202486679,
+      "interval": [
+       0.9477989296286135,
+       0.9795617155884201
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 363,
+      "total": 378,
+      "share": 0.9603174603174603,
+      "interval": [
+       0.9353935641698714,
+       0.9776227562084665
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "hepatocellular cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201508",
+      {
+       "called_cancer": 35,
+       "total": 40,
+       "share": 0.875,
+       "interval": [
+        0.7319670826382796,
+        0.9581403738613833
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201507",
+      {
+       "called_cancer": 127,
+       "total": 131,
+       "share": 0.9694656488549618,
+       "interval": [
+        0.9236656921713524,
+        0.991618987279526
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.09446564885496178
+    },
+    "by_month": {
+     "201507": {
+      "called_cancer": 127,
+      "total": 131,
+      "share": 0.9694656488549618,
+      "interval": [
+       0.9236656921713524,
+       0.991618987279526
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 35,
+      "total": 40,
+      "share": 0.875,
+      "interval": [
+       0.7319670826382796,
+       0.9581403738613833
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 131,
+      "total": 137,
+      "share": 0.9562043795620438,
+      "interval": [
+       0.9071138162016468,
+       0.9837606078643063
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "intraparenchymal brain tumors": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201704",
+      {
+       "called_cancer": 33,
+       "total": 33,
+       "share": 1.0,
+       "interval": [
+        0.8942371899254207,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201704",
+      {
+       "called_cancer": 33,
+       "total": 33,
+       "share": 1.0,
+       "interval": [
+        0.8942371899254207,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.0
+    },
+    "by_month": {
+     "201704": {
+      "called_cancer": 33,
+      "total": 33,
+      "share": 1.0,
+      "interval": [
+       0.8942371899254207,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201705": {
+      "called_cancer": 168,
+      "total": 168,
+      "share": 1.0,
+      "interval": [
+       0.978281697861324,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung cancer": {
+    "range": {
+     "months": 7,
+     "lowest": [
+      "201603",
+      {
+       "called_cancer": 432,
+       "total": 470,
+       "share": 0.9191489361702128,
+       "interval": [
+        0.8907133089080033,
+        0.9421515931908934
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201511",
+      {
+       "called_cancer": 106,
+       "total": 106,
+       "share": 1.0,
+       "interval": [
+        0.9657978327236497,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.08085106382978724
+    },
+    "by_month": {
+     "201511": {
+      "called_cancer": 106,
+      "total": 106,
+      "share": 1.0,
+      "interval": [
+       0.9657978327236497,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201512": {
+      "called_cancer": 486,
+      "total": 495,
+      "share": 0.9818181818181818,
+      "interval": [
+       0.965766754958918,
+       0.9916532503132065
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 20,
+      "total": 20,
+      "share": 1.0,
+      "interval": [
+       0.8315665290169146,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 432,
+      "total": 470,
+      "share": 0.9191489361702128,
+      "interval": [
+       0.8907133089080033,
+       0.9421515931908934
+      ],
+      "left_out_blank": 0
+     },
+     "201604": {
+      "called_cancer": 410,
+      "total": 425,
+      "share": 0.9647058823529412,
+      "interval": [
+       0.9424552127909259,
+       0.9801140937512874
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 66,
+      "total": 69,
+      "share": 0.9565217391304348,
+      "interval": [
+       0.8781528506343763,
+       0.990942392641185
+      ],
+      "left_out_blank": 0
+     },
+     "201704": {
+      "called_cancer": 58,
+      "total": 60,
+      "share": 0.9666666666666667,
+      "interval": [
+       0.8847189555807483,
+       0.9959373753579065
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "ovarian cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201509",
+      {
+       "called_cancer": 43,
+       "total": 45,
+       "share": 0.9555555555555556,
+       "interval": [
+        0.8485070997566608,
+        0.9945715112997491
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201612",
+      {
+       "called_cancer": 135,
+       "total": 137,
+       "share": 0.9854014598540146,
+       "interval": [
+        0.9482611024178921,
+        0.9982271335730063
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.029845904298459014
+    },
+    "by_month": {
+     "201509": {
+      "called_cancer": 43,
+      "total": 45,
+      "share": 0.9555555555555556,
+      "interval": [
+       0.8485070997566608,
+       0.9945715112997491
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 174,
+      "total": 178,
+      "share": 0.9775280898876404,
+      "interval": [
+       0.9434650756606769,
+       0.9938440007535214
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 135,
+      "total": 137,
+      "share": 0.9854014598540146,
+      "interval": [
+       0.9482611024178921,
+       0.9982271335730063
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201507",
+      {
+       "called_cancer": 231,
+       "total": 245,
+       "share": 0.9428571428571428,
+       "interval": [
+        0.9059818091981298,
+        0.9684108240504071
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 211,
+       "total": 215,
+       "share": 0.9813953488372092,
+       "interval": [
+        0.9530523500114544,
+        0.9949081664564432
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.03853820598006641
+    },
+    "by_month": {
+     "201506": {
+      "called_cancer": 339,
+      "total": 352,
+      "share": 0.9630681818181818,
+      "interval": [
+       0.9376734236035066,
+       0.9801914282368402
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 231,
+      "total": 245,
+      "share": 0.9428571428571428,
+      "interval": [
+       0.9059818091981298,
+       0.9684108240504071
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 211,
+      "total": 215,
+      "share": 0.9813953488372092,
+      "interval": [
+       0.9530523500114544,
+       0.9949081664564432
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "prostate cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201610",
+      {
+       "called_cancer": 306,
+       "total": 383,
+       "share": 0.7989556135770235,
+       "interval": [
+        0.7552650725918317,
+        0.8379544278900734
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 115,
+       "total": 131,
+       "share": 0.8778625954198473,
+       "interval": [
+        0.80924413219316,
+        0.9285498786165707
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.07890698184282385
+    },
+    "by_month": {
+     "201608": {
+      "called_cancer": 115,
+      "total": 131,
+      "share": 0.8778625954198473,
+      "interval": [
+       0.80924413219316,
+       0.9285498786165707
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 404,
+      "total": 462,
+      "share": 0.8744588744588745,
+      "interval": [
+       0.840748614620708,
+       0.9032747151895362
+      ],
+      "left_out_blank": 0
+     },
+     "201610": {
+      "called_cancer": 306,
+      "total": 383,
+      "share": 0.7989556135770235,
+      "interval": [
+       0.7552650725918317,
+       0.8379544278900734
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "benign patients": {
+    "range": {
+     "months": 7,
+     "lowest": [
+      "201504",
+      {
+       "called_cancer": 14,
+       "total": 20,
+       "share": 0.7,
+       "interval": [
+        0.45721081772371086,
+        0.8810684095942722
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201710",
+      {
+       "called_cancer": 136,
+       "total": 136,
+       "share": 1.0,
+       "interval": [
+        0.9732404416208568,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.30000000000000004
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 122,
+      "total": 123,
+      "share": 0.991869918699187,
+      "interval": [
+       0.9555350002165031,
+       0.9997941853454719
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 14,
+      "total": 20,
+      "share": 0.7,
+      "interval": [
+       0.45721081772371086,
+       0.8810684095942722
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 113,
+      "total": 128,
+      "share": 0.8828125,
+      "interval": [
+       0.8140910983080725,
+       0.9329059181181221
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 36,
+      "total": 38,
+      "share": 0.9473684210526315,
+      "interval": [
+       0.8225094096523592,
+       0.9935612832849081
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 27,
+      "total": 28,
+      "share": 0.9642857142857143,
+      "interval": [
+       0.8165224024553763,
+       0.999096201244342
+      ],
+      "left_out_blank": 0
+     },
+     "201710": {
+      "called_cancer": 136,
+      "total": 136,
+      "share": 1.0,
+      "interval": [
+       0.9732404416208568,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201711": {
+      "called_cancer": 88,
+      "total": 94,
+      "share": 0.9361702127659575,
+      "interval": [
+       0.8662324095257107,
+       0.9762174397249507
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "outside controls": {
+    "range": {
+     "months": 14,
+     "lowest": [
+      "201502",
+      {
+       "called_cancer": 0,
+       "total": 301,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.01218062173549235
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201609",
+      {
+       "called_cancer": 5,
+       "total": 382,
+       "share": 0.013089005235602094,
+       "interval": [
+        0.004263256608581356,
+        0.03027952918631561
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.013089005235602094
+    },
+    "by_month": {
+     "201502": {
+      "called_cancer": 0,
+      "total": 301,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.01218062173549235
+      ],
+      "left_out_blank": 0
+     },
+     "201503": {
+      "called_cancer": 2,
+      "total": 580,
+      "share": 0.0034482758620689655,
+      "interval": [
+       0.0004178753508015053,
+       0.012400380151230742
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 1,
+      "total": 153,
+      "share": 0.006535947712418301,
+      "interval": [
+       0.00016546217880187777,
+       0.035876545354653205
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 0,
+      "total": 83,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.0434711521664418
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 1,
+      "total": 447,
+      "share": 0.0022371364653243847,
+      "interval": [
+       5.663778748368601e-05,
+       0.012400973261471921
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 1,
+      "total": 108,
+      "share": 0.009259259259259259,
+      "interval": [
+       0.0002343966728090922,
+       0.05051053365674625
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 2,
+      "total": 188,
+      "share": 0.010638297872340425,
+      "interval": [
+       0.0012909537840747243,
+       0.037898887113227996
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 5,
+      "total": 382,
+      "share": 0.013089005235602094,
+      "interval": [
+       0.004263256608581356,
+       0.03027952918631561
+      ],
+      "left_out_blank": 0
+     },
+     "201611": {
+      "called_cancer": 4,
+      "total": 773,
+      "share": 0.00517464424320828,
+      "interval": [
+       0.0014116621186724772,
+       0.013195736384071101
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 1,
+      "total": 571,
+      "share": 0.0017513134851138354,
+      "interval": [
+       4.433843555891979e-05,
+       0.009718721787230601
+      ],
+      "left_out_blank": 0
+     },
+     "201701": {
+      "called_cancer": 0,
+      "total": 724,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.0050821791724328744
+      ],
+      "left_out_blank": 0
+     },
+     "201702": {
+      "called_cancer": 0,
+      "total": 25,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1371851715307125
+      ],
+      "left_out_blank": 0
+     },
+     "201703": {
+      "called_cancer": 0,
+      "total": 59,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.060608900950339835
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  },
+  "thirteen pairs, ovary": {
+   "biliary tract cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 71,
+       "total": 78,
+       "share": 0.9102564102564102,
+       "interval": [
+        0.8237965278331272,
+        0.9631531037254115
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201607",
+      {
+       "called_cancer": 67,
+       "total": 69,
+       "share": 0.9710144927536232,
+       "interval": [
+        0.8991846195179275,
+        0.9964702406177984
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.06075808249721293
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 213,
+      "total": 230,
+      "share": 0.9260869565217391,
+      "interval": [
+       0.8842942843587721,
+       0.9563555437786686
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 71,
+      "total": 78,
+      "share": 0.9102564102564102,
+      "interval": [
+       0.8237965278331272,
+       0.9631531037254115
+      ],
+      "left_out_blank": 0
+     },
+     "201607": {
+      "called_cancer": 67,
+      "total": 69,
+      "share": 0.9710144927536232,
+      "interval": [
+       0.8991846195179275,
+       0.9964702406177984
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bladder cancer": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201607",
+      {
+       "called_cancer": 262,
+       "total": 271,
+       "share": 0.966789667896679,
+       "interval": [
+        0.9378947066750315,
+        0.984703793973781
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 110,
+       "total": 110,
+       "share": 1.0,
+       "interval": [
+        0.9670208059677803,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.03321033210332103
+    },
+    "by_month": {
+     "201607": {
+      "called_cancer": 262,
+      "total": 271,
+      "share": 0.966789667896679,
+      "interval": [
+       0.9378947066750315,
+       0.984703793973781
+      ],
+      "left_out_blank": 0
+     },
+     "201608": {
+      "called_cancer": 110,
+      "total": 110,
+      "share": 1.0,
+      "interval": [
+       0.9670208059677803,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bone and soft tissue sarcomas": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 3,
+       "total": 33,
+       "share": 0.09090909090909091,
+       "interval": [
+        0.01915494298740492,
+        0.24331635075915503
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 146,
+       "total": 149,
+       "share": 0.9798657718120806,
+       "interval": [
+        0.9422884495339634,
+        0.9958284347497739
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.8889566809029896
+    },
+    "by_month": {
+     "201505": {
+      "called_cancer": 3,
+      "total": 33,
+      "share": 0.09090909090909091,
+      "interval": [
+       0.01915494298740492,
+       0.24331635075915503
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 146,
+      "total": 149,
+      "share": 0.9798657718120806,
+      "interval": [
+       0.9422884495339634,
+       0.9958284347497739
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201504",
+      {
+       "called_cancer": 13,
+       "total": 405,
+       "share": 0.03209876543209877,
+       "interval": [
+        0.017199757844802165,
+        0.05426442681469675
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201505",
+      {
+       "called_cancer": 8,
+       "total": 73,
+       "share": 0.1095890410958904,
+       "interval": [
+        0.04851642372111005,
+        0.2045643208486062
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.07749027566379163
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 13,
+      "total": 405,
+      "share": 0.03209876543209877,
+      "interval": [
+       0.017199757844802165,
+       0.05426442681469675
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 8,
+      "total": 73,
+      "share": 0.1095890410958904,
+      "interval": [
+       0.04851642372111005,
+       0.2045643208486062
+      ],
+      "left_out_blank": 0
+     },
+     "201801": {
+      "called_cancer": 6,
+      "total": 56,
+      "share": 0.10714285714285714,
+      "interval": [
+       0.04034794619082218,
+       0.2187564718452794
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "colorectal cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 120,
+       "total": 337,
+       "share": 0.3560830860534125,
+       "interval": [
+        0.304939879953891,
+        0.40978089063757156
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 118,
+       "total": 122,
+       "share": 0.9672131147540983,
+       "interval": [
+        0.9181792735662071,
+        0.9909957828248469
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.6111300287006858
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 241,
+      "total": 368,
+      "share": 0.654891304347826,
+      "interval": [
+       0.6038638228475753,
+       0.7034033339009897
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 120,
+      "total": 337,
+      "share": 0.3560830860534125,
+      "interval": [
+       0.304939879953891,
+       0.40978089063757156
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 313,
+      "total": 333,
+      "share": 0.93993993993994,
+      "interval": [
+       0.9087637855313455,
+       0.9629314263735376
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 45,
+      "total": 47,
+      "share": 0.9574468085106383,
+      "interval": [
+       0.854594754511786,
+       0.9948044168232562
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 118,
+      "total": 122,
+      "share": 0.9672131147540983,
+      "interval": [
+       0.9181792735662071,
+       0.9909957828248469
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 244,
+      "total": 255,
+      "share": 0.9568627450980393,
+      "interval": [
+       0.9241277902865744,
+       0.9782723186336242
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "esophageal squamous cell cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201508",
+      {
+       "called_cancer": 79,
+       "total": 84,
+       "share": 0.9404761904761905,
+       "interval": [
+        0.8665342670860329,
+        0.980392421767844
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201510",
+      {
+       "called_cancer": 124,
+       "total": 124,
+       "share": 1.0,
+       "interval": [
+        0.970689118910225,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.059523809523809534
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 79,
+      "total": 84,
+      "share": 0.9404761904761905,
+      "interval": [
+       0.8665342670860329,
+       0.980392421767844
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 124,
+      "total": 124,
+      "share": 1.0,
+      "interval": [
+       0.970689118910225,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201511": {
+      "called_cancer": 263,
+      "total": 263,
+      "share": 1.0,
+      "interval": [
+       0.9860717506351654,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "gastric cancer": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201602",
+      {
+       "called_cancer": 120,
+       "total": 134,
+       "share": 0.8955223880597015,
+       "interval": [
+        0.8309194372498119,
+        0.9416927688549379
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201606",
+      {
+       "called_cancer": 266,
+       "total": 279,
+       "share": 0.953405017921147,
+       "interval": [
+        0.9216390667092863,
+        0.9749601338596154
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.057882629861445434
+    },
+    "by_month": {
+     "201601": {
+      "called_cancer": 274,
+      "total": 296,
+      "share": 0.9256756756756757,
+      "interval": [
+       0.8896325443179534,
+       0.9528376050144283
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 120,
+      "total": 134,
+      "share": 0.8955223880597015,
+      "interval": [
+       0.8309194372498119,
+       0.9416927688549379
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 549,
+      "total": 584,
+      "share": 0.940068493150685,
+      "interval": [
+       0.9176323103787523,
+       0.9579041728869345
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 266,
+      "total": 279,
+      "share": 0.953405017921147,
+      "interval": [
+       0.9216390667092863,
+       0.9749601338596154
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "hepatocellular cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201508",
+      {
+       "called_cancer": 29,
+       "total": 32,
+       "share": 0.90625,
+       "interval": [
+        0.7497730493162054,
+        0.9802328198267152
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 125,
+       "total": 127,
+       "share": 0.984251968503937,
+       "interval": [
+        0.9442709133059082,
+        0.998087117877206
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.07800196850393704
+    },
+    "by_month": {
+     "201507": {
+      "called_cancer": 101,
+      "total": 110,
+      "share": 0.9181818181818182,
+      "interval": [
+       0.8503606421291153,
+       0.9619040767256035
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 29,
+      "total": 32,
+      "share": 0.90625,
+      "interval": [
+       0.7497730493162054,
+       0.9802328198267152
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 125,
+      "total": 127,
+      "share": 0.984251968503937,
+      "interval": [
+       0.9442709133059082,
+       0.998087117877206
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "intraparenchymal brain tumors": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201704",
+      {
+       "called_cancer": 32,
+       "total": 40,
+       "share": 0.8,
+       "interval": [
+        0.6435219813207653,
+        0.9094775906000093
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201705",
+      {
+       "called_cancer": 178,
+       "total": 201,
+       "share": 0.8855721393034826,
+       "interval": [
+        0.8332615850332797,
+        0.9260636603533494
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.08557213930348251
+    },
+    "by_month": {
+     "201704": {
+      "called_cancer": 32,
+      "total": 40,
+      "share": 0.8,
+      "interval": [
+       0.6435219813207653,
+       0.9094775906000093
+      ],
+      "left_out_blank": 0
+     },
+     "201705": {
+      "called_cancer": 178,
+      "total": 201,
+      "share": 0.8855721393034826,
+      "interval": [
+       0.8332615850332797,
+       0.9260636603533494
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung cancer": {
+    "range": {
+     "months": 7,
+     "lowest": [
+      "201704",
+      {
+       "called_cancer": 54,
+       "total": 64,
+       "share": 0.84375,
+       "interval": [
+        0.731365755733743,
+        0.9224426681998767
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 20,
+       "total": 20,
+       "share": 1.0,
+       "interval": [
+        0.8315665290169146,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.15625
+    },
+    "by_month": {
+     "201511": {
+      "called_cancer": 101,
+      "total": 109,
+      "share": 0.926605504587156,
+      "interval": [
+       0.8604991114326577,
+       0.9677819875203987
+      ],
+      "left_out_blank": 0
+     },
+     "201512": {
+      "called_cancer": 480,
+      "total": 511,
+      "share": 0.9393346379647749,
+      "interval": [
+       0.9149926193497894,
+       0.9584123431800704
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 20,
+      "total": 20,
+      "share": 1.0,
+      "interval": [
+       0.8315665290169146,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 471,
+      "total": 477,
+      "share": 0.9874213836477987,
+      "interval": [
+       0.9728238233522637,
+       0.9953702593955709
+      ],
+      "left_out_blank": 0
+     },
+     "201604": {
+      "called_cancer": 321,
+      "total": 328,
+      "share": 0.9786585365853658,
+      "interval": [
+       0.9565246449253176,
+       0.9913775877853663
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 60,
+      "total": 60,
+      "share": 1.0,
+      "interval": [
+       0.9403705077138331,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201704": {
+      "called_cancer": 54,
+      "total": 64,
+      "share": 0.84375,
+      "interval": [
+       0.731365755733743,
+       0.9224426681998767
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201506",
+      {
+       "called_cancer": 181,
+       "total": 362,
+       "share": 0.5,
+       "interval": [
+        0.44729491439705743,
+        0.5527050856029425
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 126,
+       "total": 128,
+       "share": 0.984375,
+       "interval": [
+        0.9446974099775511,
+        0.9981021068782607
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.484375
+    },
+    "by_month": {
+     "201506": {
+      "called_cancer": 181,
+      "total": 362,
+      "share": 0.5,
+      "interval": [
+       0.44729491439705743,
+       0.5527050856029425
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 233,
+      "total": 247,
+      "share": 0.9433198380566802,
+      "interval": [
+       0.9067281579779698,
+       0.9686694710785737
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 126,
+      "total": 128,
+      "share": 0.984375,
+      "interval": [
+       0.9446974099775511,
+       0.9981021068782607
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "prostate cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201609",
+      {
+       "called_cancer": 379,
+       "total": 484,
+       "share": 0.7830578512396694,
+       "interval": [
+        0.7436306731663824,
+        0.8189858941830689
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 126,
+       "total": 131,
+       "share": 0.9618320610687023,
+       "interval": [
+        0.9131770134414829,
+        0.9874927471742669
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.17877420982903292
+    },
+    "by_month": {
+     "201608": {
+      "called_cancer": 126,
+      "total": 131,
+      "share": 0.9618320610687023,
+      "interval": [
+       0.9131770134414829,
+       0.9874927471742669
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 379,
+      "total": 484,
+      "share": 0.7830578512396694,
+      "interval": [
+       0.7436306731663824,
+       0.8189858941830689
+      ],
+      "left_out_blank": 0
+     },
+     "201610": {
+      "called_cancer": 343,
+      "total": 400,
+      "share": 0.8575,
+      "interval": [
+       0.819348902681344,
+       0.890252338455291
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "benign patients": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 1,
+       "total": 56,
+       "share": 0.017857142857142856,
+       "interval": [
+        0.00045200153052082546,
+        0.0955259026323396
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201710",
+      {
+       "called_cancer": 29,
+       "total": 136,
+       "share": 0.21323529411764705,
+       "interval": [
+        0.14769936656165303,
+        0.2916721297194764
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.1953781512605042
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 5,
+      "total": 65,
+      "share": 0.07692307692307693,
+      "interval": [
+       0.025448467019043026,
+       0.170456290488925
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 1,
+      "total": 56,
+      "share": 0.017857142857142856,
+      "interval": [
+       0.00045200153052082546,
+       0.0955259026323396
+      ],
+      "left_out_blank": 0
+     },
+     "201710": {
+      "called_cancer": 29,
+      "total": 136,
+      "share": 0.21323529411764705,
+      "interval": [
+       0.14769936656165303,
+       0.2916721297194764
+      ],
+      "left_out_blank": 0
+     },
+     "201711": {
+      "called_cancer": 12,
+      "total": 94,
+      "share": 0.1276595744680851,
+      "interval": [
+       0.06773846743298373,
+       0.21238000189862447
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "outside controls": {
+    "range": {
+     "months": 12,
+     "lowest": [
+      "201503",
+      {
+       "called_cancer": 0,
+       "total": 121,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.030026577222757825
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201609",
+      {
+       "called_cancer": 4,
+       "total": 128,
+       "share": 0.03125,
+       "interval": [
+        0.008578935537261197,
+        0.07807952543847038
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.03125
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 0,
+      "total": 121,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.030026577222757825
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 0,
+      "total": 461,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.007969977669916532
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 0,
+      "total": 109,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03327666479850845
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 4,
+      "total": 128,
+      "share": 0.03125,
+      "interval": [
+       0.008578935537261197,
+       0.07807952543847038
+      ],
+      "left_out_blank": 0
+     },
+     "201611": {
+      "called_cancer": 0,
+      "total": 325,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.011286225574223324
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 1,
+      "total": 239,
+      "share": 0.0041841004184100415,
+      "interval": [
+       0.00010592664035751054,
+       0.023090571481729025
+      ],
+      "left_out_blank": 0
+     },
+     "201701": {
+      "called_cancer": 0,
+      "total": 318,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.011533226370739828
+      ],
+      "left_out_blank": 0
+     },
+     "201702": {
+      "called_cancer": 0,
+      "total": 25,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1371851715307125
+      ],
+      "left_out_blank": 0
+     },
+     "201703": {
+      "called_cancer": 0,
+      "total": 60,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.05962949228616691
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  },
+  "one microRNA, stomach": {
+   "biliary tract cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201508",
+      {
+       "called_cancer": 76,
+       "total": 230,
+       "share": 0.33043478260869563,
+       "interval": [
+        0.2700148000676649,
+        0.39529234645435773
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201606",
+      {
+       "called_cancer": 77,
+       "total": 78,
+       "share": 0.9871794871794872,
+       "interval": [
+        0.930627259214395,
+        0.9996754653909028
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.6567447045707916
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 76,
+      "total": 230,
+      "share": 0.33043478260869563,
+      "interval": [
+       0.2700148000676649,
+       0.39529234645435773
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 77,
+      "total": 78,
+      "share": 0.9871794871794872,
+      "interval": [
+       0.930627259214395,
+       0.9996754653909028
+      ],
+      "left_out_blank": 0
+     },
+     "201607": {
+      "called_cancer": 48,
+      "total": 69,
+      "share": 0.6956521739130435,
+      "interval": [
+       0.5731252964405924,
+       0.8007522526923594
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bladder cancer": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201608",
+      {
+       "called_cancer": 77,
+       "total": 110,
+       "share": 0.7,
+       "interval": [
+        0.605230888651531,
+        0.7836770416176793
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201607",
+      {
+       "called_cancer": 195,
+       "total": 271,
+       "share": 0.7195571955719557,
+       "interval": [
+        0.6620194434255078,
+        0.7722211729517934
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.019557195571955788
+    },
+    "by_month": {
+     "201607": {
+      "called_cancer": 195,
+      "total": 271,
+      "share": 0.7195571955719557,
+      "interval": [
+       0.6620194434255078,
+       0.7722211729517934
+      ],
+      "left_out_blank": 0
+     },
+     "201608": {
+      "called_cancer": 77,
+      "total": 110,
+      "share": 0.7,
+      "interval": [
+       0.605230888651531,
+       0.7836770416176793
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bone and soft tissue sarcomas": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 0,
+       "total": 33,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.10576281007457927
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 28,
+       "total": 149,
+       "share": 0.18791946308724833,
+       "interval": [
+        0.12865293023726138,
+        0.26001413873112167
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.18791946308724833
+    },
+    "by_month": {
+     "201505": {
+      "called_cancer": 0,
+      "total": 33,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.10576281007457927
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 28,
+      "total": 149,
+      "share": 0.18791946308724833,
+      "interval": [
+       0.12865293023726138,
+       0.26001413873112167
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 0,
+       "total": 73,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.04927706089585927
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201801",
+      {
+       "called_cancer": 22,
+       "total": 56,
+       "share": 0.39285714285714285,
+       "interval": [
+        0.2649912625037287,
+        0.532463072554213
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.39285714285714285
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 4,
+      "total": 405,
+      "share": 0.009876543209876543,
+      "interval": [
+       0.0026973975234266595,
+       0.025093582836762048
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 0,
+      "total": 73,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04927706089585927
+      ],
+      "left_out_blank": 0
+     },
+     "201801": {
+      "called_cancer": 22,
+      "total": 56,
+      "share": 0.39285714285714285,
+      "interval": [
+       0.2649912625037287,
+       0.532463072554213
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "colorectal cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 9,
+       "total": 337,
+       "share": 0.026706231454005934,
+       "interval": [
+        0.012282943386928659,
+        0.05008974104796392
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 122,
+       "total": 122,
+       "share": 1.0,
+       "interval": [
+        0.9702158399385713,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.973293768545994
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 12,
+      "total": 368,
+      "share": 0.03260869565217391,
+      "interval": [
+       0.016960700465434794,
+       0.056267627824471124
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 9,
+      "total": 337,
+      "share": 0.026706231454005934,
+      "interval": [
+       0.012282943386928659,
+       0.05008974104796392
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 133,
+      "total": 333,
+      "share": 0.3993993993993994,
+      "interval": [
+       0.3463958927652914,
+       0.45420891314192274
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 18,
+      "total": 47,
+      "share": 0.3829787234042553,
+      "interval": [
+       0.24506816901291967,
+       0.5362006171083616
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 122,
+      "total": 122,
+      "share": 1.0,
+      "interval": [
+       0.9702158399385713,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 252,
+      "total": 255,
+      "share": 0.9882352941176471,
+      "interval": [
+       0.9660054240486426,
+       0.9975672324366832
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "esophageal squamous cell cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201510",
+      {
+       "called_cancer": 8,
+       "total": 124,
+       "share": 0.06451612903225806,
+       "interval": [
+        0.028262605586467142,
+        0.12316664737164235
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 34,
+       "total": 84,
+       "share": 0.40476190476190477,
+       "interval": [
+        0.29897086048067034,
+        0.517469993151918
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.3402457757296467
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 34,
+      "total": 84,
+      "share": 0.40476190476190477,
+      "interval": [
+       0.29897086048067034,
+       0.517469993151918
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 8,
+      "total": 124,
+      "share": 0.06451612903225806,
+      "interval": [
+       0.028262605586467142,
+       0.12316664737164235
+      ],
+      "left_out_blank": 0
+     },
+     "201511": {
+      "called_cancer": 30,
+      "total": 263,
+      "share": 0.11406844106463879,
+      "interval": [
+       0.07829865821249415,
+       0.1588222458505317
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "gastric cancer": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 276,
+       "total": 279,
+       "share": 0.989247311827957,
+       "interval": [
+        0.9688994077062418,
+        0.9977770241045189
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 296,
+       "total": 296,
+       "share": 1.0,
+       "interval": [
+        0.9876149039079026,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.010752688172043001
+    },
+    "by_month": {
+     "201601": {
+      "called_cancer": 296,
+      "total": 296,
+      "share": 1.0,
+      "interval": [
+       0.9876149039079026,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 134,
+      "total": 134,
+      "share": 1.0,
+      "interval": [
+       0.9728465171201998,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 581,
+      "total": 584,
+      "share": 0.9948630136986302,
+      "interval": [
+       0.9850615140936251,
+       0.998939374484801
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 276,
+      "total": 279,
+      "share": 0.989247311827957,
+      "interval": [
+       0.9688994077062418,
+       0.9977770241045189
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "hepatocellular cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201507",
+      {
+       "called_cancer": 15,
+       "total": 110,
+       "share": 0.13636363636363635,
+       "interval": [
+        0.07837625018537334,
+        0.21492012917524295
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 125,
+       "total": 127,
+       "share": 0.984251968503937,
+       "interval": [
+        0.9442709133059082,
+        0.998087117877206
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.8478883321403007
+    },
+    "by_month": {
+     "201507": {
+      "called_cancer": 15,
+      "total": 110,
+      "share": 0.13636363636363635,
+      "interval": [
+       0.07837625018537334,
+       0.21492012917524295
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 7,
+      "total": 32,
+      "share": 0.21875,
+      "interval": [
+       0.09277153228471931,
+       0.39972826371210757
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 125,
+      "total": 127,
+      "share": 0.984251968503937,
+      "interval": [
+       0.9442709133059082,
+       0.998087117877206
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "intraparenchymal brain tumors": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201705",
+      {
+       "called_cancer": 18,
+       "total": 201,
+       "share": 0.08955223880597014,
+       "interval": [
+        0.05394004637645927,
+        0.13783766611521672
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201704",
+      {
+       "called_cancer": 34,
+       "total": 40,
+       "share": 0.85,
+       "interval": [
+        0.7016473331604235,
+        0.9428977418454741
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.7604477611940298
+    },
+    "by_month": {
+     "201704": {
+      "called_cancer": 34,
+      "total": 40,
+      "share": 0.85,
+      "interval": [
+       0.7016473331604235,
+       0.9428977418454741
+      ],
+      "left_out_blank": 0
+     },
+     "201705": {
+      "called_cancer": 18,
+      "total": 201,
+      "share": 0.08955223880597014,
+      "interval": [
+       0.05394004637645927,
+       0.13783766611521672
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung cancer": {
+    "range": {
+     "months": 7,
+     "lowest": [
+      "201511",
+      {
+       "called_cancer": 98,
+       "total": 109,
+       "share": 0.8990825688073395,
+       "interval": [
+        0.8266026678721946,
+        0.9485362779479094
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 20,
+       "total": 20,
+       "share": 1.0,
+       "interval": [
+        0.8315665290169146,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.1009174311926605
+    },
+    "by_month": {
+     "201511": {
+      "called_cancer": 98,
+      "total": 109,
+      "share": 0.8990825688073395,
+      "interval": [
+       0.8266026678721946,
+       0.9485362779479094
+      ],
+      "left_out_blank": 0
+     },
+     "201512": {
+      "called_cancer": 498,
+      "total": 511,
+      "share": 0.974559686888454,
+      "interval": [
+       0.9568891684087665,
+       0.9863861196990648
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 20,
+      "total": 20,
+      "share": 1.0,
+      "interval": [
+       0.8315665290169146,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 469,
+      "total": 477,
+      "share": 0.9832285115303984,
+      "interval": [
+       0.9672219740304879,
+       0.9927321610876381
+      ],
+      "left_out_blank": 0
+     },
+     "201604": {
+      "called_cancer": 328,
+      "total": 328,
+      "share": 1.0,
+      "interval": [
+       0.9888164226974583,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 59,
+      "total": 60,
+      "share": 0.9833333333333333,
+      "interval": [
+       0.910600949942513,
+       0.999578125547658
+      ],
+      "left_out_blank": 0
+     },
+     "201704": {
+      "called_cancer": 64,
+      "total": 64,
+      "share": 1.0,
+      "interval": [
+       0.9439909106133634,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201507",
+      {
+       "called_cancer": 49,
+       "total": 247,
+       "share": 0.19838056680161945,
+       "interval": [
+        0.15051561680036077,
+        0.2536425067678542
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 45,
+       "total": 128,
+       "share": 0.3515625,
+       "interval": [
+        0.2692873191767814,
+        0.4408779187481749
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.15318193319838055
+    },
+    "by_month": {
+     "201506": {
+      "called_cancer": 97,
+      "total": 362,
+      "share": 0.26795580110497236,
+      "interval": [
+       0.22301217138499246,
+       0.3167409104612896
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 49,
+      "total": 247,
+      "share": 0.19838056680161945,
+      "interval": [
+       0.15051561680036077,
+       0.2536425067678542
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 45,
+      "total": 128,
+      "share": 0.3515625,
+      "interval": [
+       0.2692873191767814,
+       0.4408779187481749
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "prostate cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201610",
+      {
+       "called_cancer": 223,
+       "total": 400,
+       "share": 0.5575,
+       "interval": [
+        0.5073024693135777,
+        0.6068405915861217
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 113,
+       "total": 131,
+       "share": 0.8625954198473282,
+       "interval": [
+        0.7915597072883535,
+        0.9164868935682422
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.30509541984732824
+    },
+    "by_month": {
+     "201608": {
+      "called_cancer": 113,
+      "total": 131,
+      "share": 0.8625954198473282,
+      "interval": [
+       0.7915597072883535,
+       0.9164868935682422
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 324,
+      "total": 484,
+      "share": 0.6694214876033058,
+      "interval": [
+       0.6255397879565694,
+       0.7112178316313085
+      ],
+      "left_out_blank": 0
+     },
+     "201610": {
+      "called_cancer": 223,
+      "total": 400,
+      "share": 0.5575,
+      "interval": [
+       0.5073024693135777,
+       0.6068405915861217
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "benign patients": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 1,
+       "total": 56,
+       "share": 0.017857142857142856,
+       "interval": [
+        0.00045200153052082546,
+        0.0955259026323396
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201710",
+      {
+       "called_cancer": 107,
+       "total": 136,
+       "share": 0.7867647058823529,
+       "interval": [
+        0.7083278702805236,
+        0.8523006334383469
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.76890756302521
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 4,
+      "total": 65,
+      "share": 0.06153846153846154,
+      "interval": [
+       0.017019971183020344,
+       0.15013340067050893
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 1,
+      "total": 56,
+      "share": 0.017857142857142856,
+      "interval": [
+       0.00045200153052082546,
+       0.0955259026323396
+      ],
+      "left_out_blank": 0
+     },
+     "201710": {
+      "called_cancer": 107,
+      "total": 136,
+      "share": 0.7867647058823529,
+      "interval": [
+       0.7083278702805236,
+       0.8523006334383469
+      ],
+      "left_out_blank": 0
+     },
+     "201711": {
+      "called_cancer": 70,
+      "total": 94,
+      "share": 0.7446808510638298,
+      "interval": [
+       0.6443267160296746,
+       0.8290604769354627
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "outside controls": {
+    "range": {
+     "months": 12,
+     "lowest": [
+      "201503",
+      {
+       "called_cancer": 0,
+       "total": 121,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.030026577222757825
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201609",
+      {
+       "called_cancer": 4,
+       "total": 128,
+       "share": 0.03125,
+       "interval": [
+        0.008578935537261197,
+        0.07807952543847038
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.03125
+    },
+    "by_month": {
+     "201503": {
+      "called_cancer": 0,
+      "total": 121,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.030026577222757825
+      ],
+      "left_out_blank": 0
+     },
+     "201504": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "201506": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 0,
+      "total": 461,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.007969977669916532
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 0,
+      "total": 109,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03327666479850845
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 4,
+      "total": 128,
+      "share": 0.03125,
+      "interval": [
+       0.008578935537261197,
+       0.07807952543847038
+      ],
+      "left_out_blank": 0
+     },
+     "201611": {
+      "called_cancer": 1,
+      "total": 325,
+      "share": 0.003076923076923077,
+      "interval": [
+       7.789791344393647e-05,
+       0.017023427372440596
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 0,
+      "total": 239,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.015316138449904697
+      ],
+      "left_out_blank": 0
+     },
+     "201701": {
+      "called_cancer": 0,
+      "total": 318,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.011533226370739828
+      ],
+      "left_out_blank": 0
+     },
+     "201702": {
+      "called_cancer": 0,
+      "total": 25,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1371851715307125
+      ],
+      "left_out_blank": 0
+     },
+     "201703": {
+      "called_cancer": 0,
+      "total": 60,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.05962949228616691
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  },
+  "four pairs, oesophagus": {
+   "biliary tract cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201606",
+      {
+       "called_cancer": 65,
+       "total": 78,
+       "share": 0.8333333333333334,
+       "interval": [
+        0.7318723276232693,
+        0.9081615586639038
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201607",
+      {
+       "called_cancer": 66,
+       "total": 69,
+       "share": 0.9565217391304348,
+       "interval": [
+        0.8781528506343763,
+        0.990942392641185
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.12318840579710144
+    },
+    "by_month": {
+     "201508": {
+      "called_cancer": 209,
+      "total": 230,
+      "share": 0.908695652173913,
+      "interval": [
+       0.8638195550303499,
+       0.9425903373309132
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 65,
+      "total": 78,
+      "share": 0.8333333333333334,
+      "interval": [
+       0.7318723276232693,
+       0.9081615586639038
+      ],
+      "left_out_blank": 0
+     },
+     "201607": {
+      "called_cancer": 66,
+      "total": 69,
+      "share": 0.9565217391304348,
+      "interval": [
+       0.8781528506343763,
+       0.990942392641185
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bladder cancer": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201608",
+      {
+       "called_cancer": 106,
+       "total": 110,
+       "share": 0.9636363636363636,
+       "interval": [
+        0.9095079500347985,
+        0.9900047956558959
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201607",
+      {
+       "called_cancer": 262,
+       "total": 271,
+       "share": 0.966789667896679,
+       "interval": [
+        0.9378947066750315,
+        0.984703793973781
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.0031533042603153483
+    },
+    "by_month": {
+     "201607": {
+      "called_cancer": 262,
+      "total": 271,
+      "share": 0.966789667896679,
+      "interval": [
+       0.9378947066750315,
+       0.984703793973781
+      ],
+      "left_out_blank": 0
+     },
+     "201608": {
+      "called_cancer": 106,
+      "total": 110,
+      "share": 0.9636363636363636,
+      "interval": [
+       0.9095079500347985,
+       0.9900047956558959
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "bone and soft tissue sarcomas": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 0,
+       "total": 54,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.06603151424442182
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201601",
+      {
+       "called_cancer": 226,
+       "total": 236,
+       "share": 0.9576271186440678,
+       "interval": [
+        0.9234571958984881,
+        0.9794964048844028
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.9576271186440678
+    },
+    "by_month": {
+     "201505": {
+      "called_cancer": 0,
+      "total": 54,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06603151424442182
+      ],
+      "left_out_blank": 0
+     },
+     "201601": {
+      "called_cancer": 226,
+      "total": 236,
+      "share": 0.9576271186440678,
+      "interval": [
+       0.9234571958984881,
+       0.9794964048844028
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "breast cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 1,
+       "total": 192,
+       "share": 0.005208333333333333,
+       "interval": [
+        0.00013185488963134398,
+        0.02867584185449001
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201801",
+      {
+       "called_cancer": 2,
+       "total": 56,
+       "share": 0.03571428571428571,
+       "interval": [
+        0.004354812741052646,
+        0.12313180745799579
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.03050595238095238
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 3,
+      "total": 408,
+      "share": 0.007352941176470588,
+      "interval": [
+       0.0015189277178225412,
+       0.021337007370413472
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 1,
+      "total": 192,
+      "share": 0.005208333333333333,
+      "interval": [
+       0.00013185488963134398,
+       0.02867584185449001
+      ],
+      "left_out_blank": 0
+     },
+     "201801": {
+      "called_cancer": 2,
+      "total": 56,
+      "share": 0.03571428571428571,
+      "interval": [
+       0.004354812741052646,
+       0.12313180745799579
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "colorectal cancer": {
+    "range": {
+     "months": 6,
+     "lowest": [
+      "201505",
+      {
+       "called_cancer": 77,
+       "total": 337,
+       "share": 0.228486646884273,
+       "interval": [
+        0.1847356902961151,
+        0.2770811702662632
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201510",
+      {
+       "called_cancer": 47,
+       "total": 47,
+       "share": 1.0,
+       "interval": [
+        0.9245142663089414,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.771513353115727
+    },
+    "by_month": {
+     "201504": {
+      "called_cancer": 169,
+      "total": 368,
+      "share": 0.4592391304347826,
+      "interval": [
+       0.4074729808668695,
+       0.5116661897148311
+      ],
+      "left_out_blank": 0
+     },
+     "201505": {
+      "called_cancer": 77,
+      "total": 337,
+      "share": 0.228486646884273,
+      "interval": [
+       0.1847356902961151,
+       0.2770811702662632
+      ],
+      "left_out_blank": 0
+     },
+     "201509": {
+      "called_cancer": 328,
+      "total": 333,
+      "share": 0.984984984984985,
+      "interval": [
+       0.9653096515932491,
+       0.9951071595307888
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 47,
+      "total": 47,
+      "share": 1.0,
+      "interval": [
+       0.9245142663089414,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 132,
+      "total": 132,
+      "share": 1.0,
+      "interval": [
+       0.9724408222765425,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 352,
+      "total": 360,
+      "share": 0.9777777777777777,
+      "interval": [
+       0.9566844960486018,
+       0.9903583360797635
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "gastric cancer": {
+    "range": {
+     "months": 4,
+     "lowest": [
+      "201605",
+      {
+       "called_cancer": 550,
+       "total": 584,
+       "share": 0.9417808219178082,
+       "interval": [
+        0.9195916638812467,
+        0.9593482759633521
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 133,
+       "total": 134,
+       "share": 0.9925373134328358,
+       "interval": [
+        0.959122962463657,
+        0.999811078982269
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.05075649151502759
+    },
+    "by_month": {
+     "201601": {
+      "called_cancer": 284,
+      "total": 296,
+      "share": 0.9594594594594594,
+      "interval": [
+       0.9302551672211681,
+       0.9788795097045188
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 133,
+      "total": 134,
+      "share": 0.9925373134328358,
+      "interval": [
+       0.959122962463657,
+       0.999811078982269
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 550,
+      "total": 584,
+      "share": 0.9417808219178082,
+      "interval": [
+       0.9195916638812467,
+       0.9593482759633521
+      ],
+      "left_out_blank": 0
+     },
+     "201606": {
+      "called_cancer": 380,
+      "total": 389,
+      "share": 0.9768637532133676,
+      "interval": [
+       0.9565358744471141,
+       0.9893673108470927
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "hepatocellular cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201507",
+      {
+       "called_cancer": 132,
+       "total": 150,
+       "share": 0.88,
+       "interval": [
+        0.8169911229752387,
+        0.9273065333032355
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 153,
+       "total": 153,
+       "share": 1.0,
+       "interval": [
+        0.9761780087065645,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.12
+    },
+    "by_month": {
+     "201507": {
+      "called_cancer": 132,
+      "total": 150,
+      "share": 0.88,
+      "interval": [
+       0.8169911229752387,
+       0.9273065333032355
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 44,
+      "total": 45,
+      "share": 0.9777777777777777,
+      "interval": [
+       0.8822956685817058,
+       0.9994375402845977
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 153,
+      "total": 153,
+      "share": 1.0,
+      "interval": [
+       0.9761780087065645,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "intraparenchymal brain tumors": {
+    "range": {
+     "months": 2,
+     "lowest": [
+      "201705",
+      {
+       "called_cancer": 185,
+       "total": 201,
+       "share": 0.9203980099502488,
+       "interval": [
+        0.8739491834754142,
+        0.9538168543082901
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201704",
+      {
+       "called_cancer": 37,
+       "total": 40,
+       "share": 0.925,
+       "interval": [
+        0.796135251267101,
+        0.9842578201489585
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.004601990049751259
+    },
+    "by_month": {
+     "201704": {
+      "called_cancer": 37,
+      "total": 40,
+      "share": 0.925,
+      "interval": [
+       0.796135251267101,
+       0.9842578201489585
+      ],
+      "left_out_blank": 0
+     },
+     "201705": {
+      "called_cancer": 185,
+      "total": 201,
+      "share": 0.9203980099502488,
+      "interval": [
+       0.8739491834754142,
+       0.9538168543082901
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "lung cancer": {
+    "range": {
+     "months": 7,
+     "lowest": [
+      "201512",
+      {
+       "called_cancer": 490,
+       "total": 511,
+       "share": 0.958904109589041,
+       "interval": [
+        0.9378646164634734,
+        0.9743840179599825
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201602",
+      {
+       "called_cancer": 20,
+       "total": 20,
+       "share": 1.0,
+       "interval": [
+        0.8315665290169146,
+        1.0
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.04109589041095896
+    },
+    "by_month": {
+     "201511": {
+      "called_cancer": 107,
+      "total": 109,
+      "share": 0.981651376146789,
+      "interval": [
+       0.9352881443899183,
+       0.9977701206843327
+      ],
+      "left_out_blank": 0
+     },
+     "201512": {
+      "called_cancer": 490,
+      "total": 511,
+      "share": 0.958904109589041,
+      "interval": [
+       0.9378646164634734,
+       0.9743840179599825
+      ],
+      "left_out_blank": 0
+     },
+     "201602": {
+      "called_cancer": 20,
+      "total": 20,
+      "share": 1.0,
+      "interval": [
+       0.8315665290169146,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "201603": {
+      "called_cancer": 472,
+      "total": 477,
+      "share": 0.989517819706499,
+      "interval": [
+       0.9757086812210172,
+       0.9965879489891747
+      ],
+      "left_out_blank": 0
+     },
+     "201604": {
+      "called_cancer": 431,
+      "total": 434,
+      "share": 0.9930875576036866,
+      "interval": [
+       0.9799327441387358,
+       0.998572213346496
+      ],
+      "left_out_blank": 0
+     },
+     "201605": {
+      "called_cancer": 68,
+      "total": 69,
+      "share": 0.9855072463768116,
+      "interval": [
+       0.9218764642598366,
+       0.9996331425552591
+      ],
+      "left_out_blank": 0
+     },
+     "201704": {
+      "called_cancer": 64,
+      "total": 64,
+      "share": 1.0,
+      "interval": [
+       0.9439909106133634,
+       1.0
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "ovarian cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201612",
+      {
+       "called_cancer": 110,
+       "total": 153,
+       "share": 0.7189542483660131,
+       "interval": [
+        0.6406658512654981,
+        0.7885522768419369
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201509",
+      {
+       "called_cancer": 42,
+       "total": 45,
+       "share": 0.9333333333333333,
+       "interval": [
+        0.8173155434217731,
+        0.9860349029556295
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.21437908496732028
+    },
+    "by_month": {
+     "201509": {
+      "called_cancer": 42,
+      "total": 45,
+      "share": 0.9333333333333333,
+      "interval": [
+       0.8173155434217731,
+       0.9860349029556295
+      ],
+      "left_out_blank": 0
+     },
+     "201510": {
+      "called_cancer": 182,
+      "total": 202,
+      "share": 0.900990099009901,
+      "interval": [
+       0.8512327392405251,
+       0.938467047459306
+      ],
+      "left_out_blank": 0
+     },
+     "201612": {
+      "called_cancer": 110,
+      "total": 153,
+      "share": 0.7189542483660131,
+      "interval": [
+       0.6406658512654981,
+       0.7885522768419369
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "pancreatic cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201506",
+      {
+       "called_cancer": 145,
+       "total": 362,
+       "share": 0.4005524861878453,
+       "interval": [
+        0.349689560622578,
+        0.453055877792246
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201508",
+      {
+       "called_cancer": 217,
+       "total": 226,
+       "share": 0.9601769911504425,
+       "interval": [
+        0.9257520371655942,
+        0.9816313123735911
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.5596245049625972
+    },
+    "by_month": {
+     "201506": {
+      "called_cancer": 145,
+      "total": 362,
+      "share": 0.4005524861878453,
+      "interval": [
+       0.349689560622578,
+       0.453055877792246
+      ],
+      "left_out_blank": 0
+     },
+     "201507": {
+      "called_cancer": 239,
+      "total": 262,
+      "share": 0.9122137404580153,
+      "interval": [
+       0.8711901265916457,
+       0.9435363398693445
+      ],
+      "left_out_blank": 0
+     },
+     "201508": {
+      "called_cancer": 217,
+      "total": 226,
+      "share": 0.9601769911504425,
+      "interval": [
+       0.9257520371655942,
+       0.9816313123735911
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "prostate cancer": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201610",
+      {
+       "called_cancer": 178,
+       "total": 400,
+       "share": 0.445,
+       "interval": [
+        0.395613207505316,
+        0.4952064584996347
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201608",
+      {
+       "called_cancer": 125,
+       "total": 131,
+       "share": 0.9541984732824428,
+       "interval": [
+        0.9029754230827246,
+        0.9830086554862131
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.5091984732824428
+    },
+    "by_month": {
+     "201608": {
+      "called_cancer": 125,
+      "total": 131,
+      "share": 0.9541984732824428,
+      "interval": [
+       0.9029754230827246,
+       0.9830086554862131
+      ],
+      "left_out_blank": 0
+     },
+     "201609": {
+      "called_cancer": 275,
+      "total": 484,
+      "share": 0.5681818181818182,
+      "interval": [
+       0.5227164750123849,
+       0.6128092284909442
+      ],
+      "left_out_blank": 0
+     },
+     "201610": {
+      "called_cancer": 178,
+      "total": 400,
+      "share": 0.445,
+      "interval": [
+       0.395613207505316,
+       0.4952064584996347
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "benign patients": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201711",
+      {
+       "called_cancer": 0,
+       "total": 94,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.03848335099752879
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201612",
+      {
+       "called_cancer": 22,
+       "total": 28,
+       "share": 0.7857142857142857,
+       "interval": [
+        0.5904689734941717,
+        0.9170393876123615
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.7857142857142857
+    },
+    "by_month": {
+     "201612": {
+      "called_cancer": 22,
+      "total": 28,
+      "share": 0.7857142857142857,
+      "interval": [
+       0.5904689734941717,
+       0.9170393876123615
+      ],
+      "left_out_blank": 0
+     },
+     "201710": {
+      "called_cancer": 3,
+      "total": 136,
+      "share": 0.022058823529411766,
+      "interval": [
+       0.0045723680034423595,
+       0.06311092615953275
+      ],
+      "left_out_blank": 0
+     },
+     "201711": {
+      "called_cancer": 0,
+      "total": 94,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.03848335099752879
+      ],
+      "left_out_blank": 0
+     }
+    }
+   },
+   "outside controls": {
+    "range": {
+     "months": 3,
+     "lowest": [
+      "201612",
+      {
+       "called_cancer": 0,
+       "total": 20,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.1684334709830853
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "highest": [
+      "201612",
+      {
+       "called_cancer": 0,
+       "total": 20,
+       "share": 0.0,
+       "interval": [
+        0.0,
+        0.1684334709830853
+       ],
+       "left_out_blank": 0
+      }
+     ],
+     "difference": 0.0
+    },
+    "by_month": {
+     "201612": {
+      "called_cancer": 0,
+      "total": 20,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1684334709830853
+      ],
+      "left_out_blank": 0
+     },
+     "201702": {
+      "called_cancer": 0,
+      "total": 25,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1371851715307125
+      ],
+      "left_out_blank": 0
+     },
+     "201703": {
+      "called_cancer": 0,
+      "total": 60,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.05962949228616691
+      ],
+      "left_out_blank": 0
+     }
+    }
+   }
+  }
+ }
+}

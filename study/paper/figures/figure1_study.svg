@@ -277,14 +277,14 @@ z
    <g id="text_3">
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(42.1286 45.073671)">biobank serum, Tokyo hospital campus</text>
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(22.8271 54.353671)">cancers and benign patients of the cancer hospital</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(30.1406 63.633671)">one week at 4 °C before freezing (two papers)</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(27.5046 63.633671)">one week at 4 °C before freezing (three papers)</text>
    </g>
    <g id="text_4">
     <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="306.3159" y="33.229271" transform="rotate(-0 306.3159 33.229271)">−80 °C route</text>
    </g>
    <g id="text_5">
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(218.5524 45.073671)">geriatrics centre and Yokohama clinic: cancer-free only</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(221.5209 54.353671)">74 breast cancers of the cancer hospital (GSE73002)</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(217.2539 54.353671)">GSE73002: 74 breast cancers and 51 prostate cancers*</text>
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(227.4314 64.253671)">GSE59856 and GSE201359: cancers and controls</text>
    </g>
    <g id="text_6">
@@ -299,7 +299,7 @@ z
    </g>
    <g id="text_9">
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(74.8575 178.901697)">entry condition: reproduce the published accuracy</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(44.5755 188.181697)">9 cancer-specific indices, miRBiT and 1 rebuilt model passed; 1 failed</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(52.9705 188.181697)">18 cancer-specific and 4 multi-cancer models* passed; 10 failed</text>
    </g>
    <g id="text_10">
     <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="353.8575" y="167.057891" transform="rotate(-0 353.8575 167.057891)">Training experiment</text>
@@ -320,9 +320,9 @@ z
     <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="155.7675" y="228.546444" transform="rotate(-0 155.7675 228.546444)">Other storage route</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(114.479 240.68375)">−80 °C: 4 indices, miRBiT</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(122.0205 250.29025)">400 and 128 cancers</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(128.659 259.57025)">−20 °C: 1 index*</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(123.747 241.01025)">−80 °C: 13 models*</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(114.3145 249.96375)">400, 128 and 51* cancers</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(125.783 259.57025)">−20 °C: 5 models*</text>
    </g>
    <g id="text_16">
     <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="254.8125" y="228.546444" transform="rotate(-0 254.8125 228.546444)">One hospital</text>
@@ -338,14 +338,14 @@ z
    <g id="text_19">
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(327.0015 240.39025)">attempt 1: failed</text>
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(317.4835 249.67025)">attempt 2: exploratory</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(312.6835 259.57025)">external test: GSE201359</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(314.7615 259.18725)">GSE201359, GSE59856*</text>
    </g>
    <g id="text_20">
     <text style="font-weight: 700; font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="155.7675" y="295.460457" transform="rotate(-0 155.7675 295.460457)">Checks of the pattern</text>
    </g>
    <g id="text_21">
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(21.6535 307.229263)">value distribution   |   chip slides   |   blank values   |   overlap with training samples</text>
-    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(35.119 316.509263)">haemolysis marker*   |   age and sex*   |   all printed versions of one index*</text>
+    <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(27.2435 316.509263)">array release*   |   scan period*   |   haemolysis marker*   |   age, sex and stage*</text>
     <text style="font-size: 6.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(19.4475 325.864263)">counter-evidence: breast index; liver disease patients stored at −80 °C (GSE113740)</text>
    </g>
   </g>

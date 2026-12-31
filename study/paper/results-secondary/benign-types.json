@@ -1,0 +1,473 @@
+{
+ "cancer hospital, nine series": {
+  "mirbit": {
+   "not stated": {
+    "called_cancer": 6,
+    "total": 6,
+    "share": 1.0,
+    "interval": [
+     0.5407418735600995,
+     1.0
+    ]
+   },
+   "prostate": {
+    "called_cancer": 241,
+    "total": 241,
+    "share": 1.0,
+    "interval": [
+     0.9848099961256375,
+     1.0
+    ]
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 288,
+    "total": 288,
+    "share": 1.0,
+    "interval": [
+     0.9872730719068982,
+     1.0
+    ]
+   },
+   "breast_ovary": {
+    "called_cancer": 59,
+    "total": 59,
+    "share": 1.0,
+    "interval": [
+     0.9393910990496601,
+     1.0
+    ]
+   }
+  },
+  "lung": {
+   "not stated": {
+    "called_cancer": 3,
+    "total": 6,
+    "share": 0.5,
+    "interval": [
+     0.11811724875702521,
+     0.8818827512429748
+    ]
+   },
+   "prostate": {
+    "called_cancer": 9,
+    "total": 241,
+    "share": 0.03734439834024896,
+    "interval": [
+     0.01721598012304293,
+     0.06970523403062023
+    ]
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 63,
+    "total": 288,
+    "share": 0.21875,
+    "interval": [
+     0.17238267654311193,
+     0.2710071315546483
+    ]
+   },
+   "breast_ovary": {
+    "called_cancer": 8,
+    "total": 59,
+    "share": 0.13559322033898305,
+    "interval": [
+     0.06040351396081093,
+     0.2498040323358994
+    ]
+   }
+  },
+  "p804": {
+   "not stated": {
+    "called_cancer": 0,
+    "total": 6,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.45925812643990044
+    ]
+   },
+   "prostate": {
+    "called_cancer": 0,
+    "total": 241,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.01519000387436258
+    ]
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 0,
+    "total": 288,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.012726928093101806
+    ]
+   },
+   "breast_ovary": {
+    "called_cancer": 27,
+    "total": 59,
+    "share": 0.4576271186440678,
+    "interval": [
+     0.32719601161757905,
+     0.5924559792122288
+    ]
+   }
+  }
+ },
+ "benign": {
+  "oesophagus": {
+   "prostate": {
+    "called_cancer": 19,
+    "total": 230,
+    "share": 0.08260869565217391,
+    "interval": [
+     0.05046822521554944,
+     0.12599822294937194
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 11,
+    "total": 279,
+    "share": 0.03942652329749104,
+    "interval": [
+     0.01984315782006083,
+     0.06944862605984356
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 19,
+    "total": 59,
+    "share": 0.3220338983050847,
+    "interval": [
+     0.2062465131416956,
+     0.45637998901275956
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "bladder": {
+   "prostate": {
+    "called_cancer": 0,
+    "total": 230,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.015910672747766797
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 17,
+    "total": 279,
+    "share": 0.06093189964157706,
+    "interval": [
+     0.035892197828709574,
+     0.09576728049577055
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 7,
+    "total": 59,
+    "share": 0.11864406779661017,
+    "interval": [
+     0.04905579064176383,
+     0.22929254895749243
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "liver": {
+   "prostate": {
+    "called_cancer": 0,
+    "total": 230,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.015910672747766797
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 22,
+    "total": 279,
+    "share": 0.07885304659498207,
+    "interval": [
+     0.050074986938395606,
+     0.1169518804007539
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 17,
+    "total": 59,
+    "share": 0.288135593220339,
+    "interval": [
+     0.17764821604981917,
+     0.4207698113043529
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "stomach": {
+   "prostate": {
+    "called_cancer": 5,
+    "total": 230,
+    "share": 0.021739130434782608,
+    "interval": [
+     0.007095436072406743,
+     0.04999993538563085
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 18,
+    "total": 279,
+    "share": 0.06451612903225806,
+    "interval": [
+     0.038681204212922544,
+     0.1000487063049971
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 3,
+    "total": 59,
+    "share": 0.05084745762711865,
+    "interval": [
+     0.010611280323879802,
+     0.1414872394752549
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "glioma": {
+   "prostate": {
+    "called_cancer": 20,
+    "total": 230,
+    "share": 0.08695652173913043,
+    "interval": [
+     0.053925266041603484,
+     0.13110219966291264
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 6,
+    "total": 279,
+    "share": 0.021505376344086023,
+    "interval": [
+     0.007932025024049572,
+     0.04621805754020668
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 9,
+    "total": 59,
+    "share": 0.15254237288135594,
+    "interval": [
+     0.07220242793998195,
+     0.26991959181236463
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "ovary": {
+   "prostate": {
+    "called_cancer": 112,
+    "total": 230,
+    "share": 0.48695652173913045,
+    "interval": [
+     0.4207225714157959,
+     0.553530956184252
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 42,
+    "total": 279,
+    "share": 0.15053763440860216,
+    "interval": [
+     0.11069800389519897,
+     0.19798774650477807
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 36,
+    "total": 59,
+    "share": 0.6101694915254238,
+    "interval": [
+     0.47437850877645094,
+     0.734508533405251
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "breast 2016": {
+   "prostate": {
+    "called_cancer": 212,
+    "total": 230,
+    "share": 0.9217391304347826,
+    "interval": [
+     0.8791332656535789,
+     0.9529594681367763
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 212,
+    "total": 279,
+    "share": 0.7598566308243727,
+    "interval": [
+     0.705326776918613,
+     0.8087741726495782
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 53,
+    "total": 59,
+    "share": 0.8983050847457628,
+    "interval": [
+     0.7916804508244976,
+     0.9617555070893478
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "lung 2020": {
+   "prostate": {
+    "called_cancer": 8,
+    "total": 230,
+    "share": 0.034782608695652174,
+    "interval": [
+     0.015134097813660256,
+     0.06738271009467399
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 63,
+    "total": 279,
+    "share": 0.22580645161290322,
+    "interval": [
+     0.17809889650292687,
+     0.2794414877666643
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 8,
+    "total": 59,
+    "share": 0.13559322033898305,
+    "interval": [
+     0.06040351396081093,
+     0.2498040323358994
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "pancreatic and biliary": {
+   "prostate": {
+    "called_cancer": 6,
+    "total": 230,
+    "share": 0.02608695652173913,
+    "interval": [
+     0.009632323685087424,
+     0.05591266534121482
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 31,
+    "total": 279,
+    "share": 0.1111111111111111,
+    "interval": [
+     0.07675453883936678,
+     0.15399534002906817
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 0,
+    "total": 59,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.060608900950339835
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "miRBiT": {
+   "prostate": {
+    "called_cancer": 230,
+    "total": 230,
+    "share": 1.0,
+    "interval": [
+     0.9840893272522332,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "bone_soft_tissue": {
+    "called_cancer": 279,
+    "total": 279,
+    "share": 1.0,
+    "interval": [
+     0.9868652337498802,
+     1.0
+    ],
+    "left_out_blank": 0
+   },
+   "breast_ovary": {
+    "called_cancer": 59,
+    "total": 59,
+    "share": 1.0,
+    "interval": [
+     0.9393910990496601,
+     1.0
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "sarcomas in GSE106817": {
+  "shared": {
+   "called_cancer": 110,
+   "total": 112,
+   "share": 0.9821428571428571,
+   "interval": [
+    0.9369810528120327,
+    0.9978300536150644
+   ],
+   "left_out_blank": 0
+  },
+  "other": {
+   "called_cancer": 187,
+   "total": 187,
+   "share": 1.0,
+   "interval": [
+    0.9804666687130648,
+    1.0
+   ],
+   "left_out_blank": 0
+  }
+ },
+ "rebuilt model": {
+  "weights": {
+   "hsa-miR-5100": 48.74542646652034,
+   "hsa-miR-1343-3p": 29.94633372428206,
+   "hsa-miR-1290": 24.586104603629636,
+   "hsa-miR-4787-3p": 21.634571298566133
+  },
+  "low": 553.5003850448404,
+  "high": 1610.0831882238574,
+  "cut": 6.0
+ }
+}

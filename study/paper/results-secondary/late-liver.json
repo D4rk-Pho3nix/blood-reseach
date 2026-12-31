@@ -1,0 +1,34 @@
+{
+ "pancreatic and biliary": {
+  "all": {
+   "called_cancer": 18,
+   "total": 139,
+   "share": 0.12949640287769784,
+   "interval": [
+    0.07858779807768139,
+    0.19692014972172384
+   ],
+   "left_out_blank": 0
+  },
+  "hepatitis": {
+   "called_cancer": 14,
+   "total": 46,
+   "share": 0.30434782608695654,
+   "interval": [
+    0.1774268152959448,
+    0.45754865143013185
+   ],
+   "left_out_blank": 0
+  },
+  "cirrhosis": {
+   "called_cancer": 4,
+   "total": 93,
+   "share": 0.043010752688172046,
+   "interval": [
+    0.011841511036669614,
+    0.10647569031154024
+   ],
+   "left_out_blank": 0
+  }
+ }
+}

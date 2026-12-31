@@ -1,0 +1,1458 @@
+{
+ "marker": {
+  "miRBiT": {
+   "median": [
+    1.8244495391845703,
+    2.180000066757202
+   ],
+   "range": [
+    -0.21195022761821747,
+    4.635050296783447
+   ],
+   "-20 C": {
+    "called_cancer": 8265,
+    "total": 8286,
+    "share": 0.997465604634323,
+    "interval": [
+     0.9961285029092407,
+     0.9984305059620019
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 11,
+    "total": 358,
+    "share": 0.030726256983240222,
+    "interval": [
+     0.015436226055624072,
+     0.0543117433288304
+    ],
+    "left_out_blank": 2
+   },
+   "gap": {
+    "difference": 0.9667393476510827,
+    "interval": [
+     0.9432530623871525,
+     0.9802519603867432
+    ]
+   }
+  },
+  "thirteen cancer types": {
+   "median": [
+    1.7207701206207275,
+    2.180000066757202
+   ],
+   "range": [
+    -0.21195022761821747,
+    4.635050296783447
+   ],
+   "-20 C": {
+    "called_cancer": 5441,
+    "total": 5519,
+    "share": 0.9858670048921906,
+    "interval": [
+     0.9823923695396921,
+     0.9888128525373008
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 3,
+    "total": 360,
+    "share": 0.008333333333333333,
+    "interval": [
+     0.001721841749821396,
+     0.024159142212783882
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.9775336715588573,
+    "interval": [
+     0.9612816811146668,
+     0.9836982010189455
+    ]
+   }
+  },
+  "rebuilt four-microRNA model": {
+   "median": [
+    1.9420785903930664,
+    2.180000066757202
+   ],
+   "range": [
+    -0.21195022761821747,
+    4.635050296783447
+   ],
+   "-20 C": {
+    "called_cancer": 5386,
+    "total": 6344,
+    "share": 0.8489911727616646,
+    "interval": [
+     0.8399412758574469,
+     0.8577189423802334
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 358,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.010251226851269139
+    ],
+    "left_out_blank": 2
+   },
+   "gap": {
+    "difference": 0.8489911727616646,
+    "interval": [
+     0.8350590640251327,
+     0.8575907219158232
+    ]
+   }
+  },
+  "oesophagus, four pairs": {
+   "median": [
+    1.951528549194336,
+    2.486999988555908
+   ],
+   "range": [
+    0.4278002083301544,
+    5.314699649810791
+   ],
+   "-20 C": {
+    "called_cancer": 412,
+    "total": 421,
+    "share": 0.9786223277909739,
+    "interval": [
+     0.9598076042023197,
+     0.9901792741127249
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 44,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.08041993976357587
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.9786223277909739,
+    "interval": [
+     0.8961674318782182,
+     0.988713182560064
+    ]
+   }
+  },
+  "one microRNA, stomach": {
+   "median": [
+    1.8909547328948975,
+    3.064000368118286
+   ],
+   "range": [
+    0.6921003460884094,
+    3.7367424964904785
+   ],
+   "-20 C": {
+    "called_cancer": 1269,
+    "total": 1274,
+    "share": 0.9960753532182104,
+    "interval": [
+     0.9908651323835959,
+     0.9987244873779332
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 34,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.10281792425901262
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.9960753532182104,
+    "interval": [
+     0.8944261769102427,
+     0.9983224957517679
+    ]
+   }
+  },
+  "prostate": {
+   "median": [
+    2.215334415435791,
+    3.3994083404541016
+   ],
+   "range": [
+    2.4388599395751953,
+    6.513209819793701
+   ],
+   "-20 C": {
+    "called_cancer": 344,
+    "total": 365,
+    "share": 0.9424657534246575,
+    "interval": [
+     0.9133949613714328,
+     0.9640363168555255
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 83,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0434711521664418
+    ],
+    "left_out_blank": 0
+   },
+   "gap": {
+    "difference": 0.9424657534246575,
+    "interval": [
+     0.8896729722694262,
+     0.9620644407983184
+    ]
+   }
+  }
+ },
+ "age and sex": {
+  "miRBiT": {
+   "-20 C": {
+    "all": {
+     "called_cancer": 9897,
+     "total": 9921,
+     "share": 0.9975808890232839,
+     "interval": [
+      0.9964026792733198,
+      0.9984494339670915
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 5996,
+     "total": 6005,
+     "share": 0.9985012489592007,
+     "interval": [
+      0.9971568187118571,
+      0.9993144537852976
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 3901,
+     "total": 3916,
+     "share": 0.9961695607763024,
+     "interval": [
+      0.9936901305190086,
+      0.9978545958119241
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 2942,
+     "total": 2953,
+     "share": 0.9962749746020996,
+     "interval": [
+      0.9933446973762275,
+      0.9981390590166375
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 3621,
+     "total": 3628,
+     "share": 0.9980705622932745,
+     "interval": [
+      0.9960286866127731,
+      0.9992239251280558
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 3331,
+     "total": 3337,
+     "share": 0.9982019778243931,
+     "interval": [
+      0.9960906010247481,
+      0.9993398807027809
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 1492,
+     "total": 1494,
+     "share": 0.998661311914324,
+     "interval": [
+      0.9951726466389258,
+      0.9998378375265795
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 2357,
+     "total": 2361,
+     "share": 0.9983058026260059,
+     "interval": [
+      0.9956679127313618,
+      0.999538201375683
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 2147,
+     "total": 2150,
+     "share": 0.9986046511627907,
+     "interval": [
+      0.9959276646253507,
+      0.99971215303456
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 1450,
+     "total": 1459,
+     "share": 0.9938313913639479,
+     "interval": [
+      0.9883224896980982,
+      0.997175554867016
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 1264,
+     "total": 1267,
+     "share": 0.9976322020520916,
+     "interval": [
+      0.9930960229260539,
+      0.99951143670705
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 1184,
+     "total": 1187,
+     "share": 0.9974726200505476,
+     "interval": [
+      0.9926318476149938,
+      0.9994784899188534
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "-80 C": {
+    "all": {
+     "called_cancer": 16,
+     "total": 398,
+     "share": 0.04020100502512563,
+     "interval": [
+      0.023150013286299145,
+      0.06446424947876941
+     ],
+     "left_out_blank": 2
+    },
+    "men": {
+     "called_cancer": 9,
+     "total": 274,
+     "share": 0.032846715328467155,
+     "interval": [
+      0.015127518371560648,
+      0.06143544653804987
+     ],
+     "left_out_blank": 2
+    },
+    "women": {
+     "called_cancer": 7,
+     "total": 124,
+     "share": 0.056451612903225805,
+     "interval": [
+      0.02299498642298563,
+      0.11285479537754751
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 1,
+     "total": 69,
+     "share": 0.014492753623188406,
+     "interval": [
+      0.00036685744474083384,
+      0.0781235357401634
+     ],
+     "left_out_blank": 1
+    },
+    "60 to 69": {
+     "called_cancer": 6,
+     "total": 132,
+     "share": 0.045454545454545456,
+     "interval": [
+      0.016861219803227114,
+      0.09630943960836023
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 8,
+     "total": 144,
+     "share": 0.05555555555555555,
+     "interval": [
+      0.024287163169879906,
+      0.10653094333485039
+     ],
+     "left_out_blank": 1
+    },
+    "men, below 60": {
+     "called_cancer": 0,
+     "total": 46,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.0770618270519007
+     ],
+     "left_out_blank": 1
+    },
+    "men, 60 to 69": {
+     "called_cancer": 3,
+     "total": 91,
+     "share": 0.03296703296703297,
+     "interval": [
+      0.006850886310878659,
+      0.09333242800564356
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 6,
+     "total": 95,
+     "share": 0.06315789473684211,
+     "interval": [
+      0.02352838578430612,
+      0.1324127434884124
+     ],
+     "left_out_blank": 1
+    },
+    "women, below 60": {
+     "called_cancer": 1,
+     "total": 23,
+     "share": 0.043478260869565216,
+     "interval": [
+      0.0011001686304414997,
+      0.2194866074534804
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 3,
+     "total": 41,
+     "share": 0.07317073170731707,
+     "interval": [
+      0.015351471533416648,
+      0.19924597837666294
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 2,
+     "total": 49,
+     "share": 0.04081632653061224,
+     "interval": [
+      0.0049818418349713,
+      0.1397871870224638
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "thirteen cancer types": {
+   "-20 C": {
+    "all": {
+     "called_cancer": 6433,
+     "total": 6538,
+     "share": 0.9839400428265525,
+     "interval": [
+      0.9805914061799197,
+      0.9868462507249542
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 4008,
+     "total": 4064,
+     "share": 0.9862204724409449,
+     "interval": [
+      0.9821430198126836,
+      0.98957475597481
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 2425,
+     "total": 2474,
+     "share": 0.9801940177849636,
+     "interval": [
+      0.9738991723216798,
+      0.9853123954633703
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 1949,
+     "total": 1976,
+     "share": 0.986336032388664,
+     "interval": [
+      0.9801815088617829,
+      0.9909765669087891
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 2336,
+     "total": 2378,
+     "share": 0.9823380992430614,
+     "interval": [
+      0.9762005521045234,
+      0.9872419607298295
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 2145,
+     "total": 2181,
+     "share": 0.9834938101788171,
+     "interval": [
+      0.9772211088385331,
+      0.9884131801233962
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 1103,
+     "total": 1117,
+     "share": 0.9874664279319606,
+     "interval": [
+      0.9790601319901799,
+      0.9931313014772207
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 1524,
+     "total": 1545,
+     "share": 0.9864077669902913,
+     "interval": [
+      0.9792975298415532,
+      0.9915670342682849
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 1381,
+     "total": 1402,
+     "share": 0.985021398002853,
+     "interval": [
+      0.9771943410874631,
+      0.9907047301953873
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 846,
+     "total": 859,
+     "share": 0.9848661233993015,
+     "interval": [
+      0.9742596454963453,
+      0.9919178877153287
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 812,
+     "total": 833,
+     "share": 0.9747899159663865,
+     "interval": [
+      0.9617208704765625,
+      0.9843283622994521
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 764,
+     "total": 779,
+     "share": 0.9807445442875481,
+     "interval": [
+      0.9684396698211756,
+      0.9891838080705132
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "-80 C": {
+    "all": {
+     "called_cancer": 3,
+     "total": 400,
+     "share": 0.0075,
+     "interval": [
+      0.0015493589499056574,
+      0.0217606685144171
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 1,
+     "total": 276,
+     "share": 0.0036231884057971015,
+     "interval": [
+      9.172698117206251e-05,
+      0.02002071581660861
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 2,
+     "total": 124,
+     "share": 0.016129032258064516,
+     "interval": [
+      0.001959304156917139,
+      0.057048972138647326
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 0,
+     "total": 70,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.05133379715102374
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 0,
+     "total": 132,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.027559177723457548
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 2,
+     "total": 145,
+     "share": 0.013793103448275862,
+     "interval": [
+      0.0016747955856440341,
+      0.04893579490394076
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 0,
+     "total": 47,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07548573369105858
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 0,
+     "total": 91,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.039726497691849584
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 1,
+     "total": 96,
+     "share": 0.010416666666666666,
+     "interval": [
+      0.00026369239355076825,
+      0.056674706988314734
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 0,
+     "total": 23,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.14818512891522437
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 0,
+     "total": 41,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.08604383629402843
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 1,
+     "total": 49,
+     "share": 0.02040816326530612,
+     "interval": [
+      0.0005165564975932861,
+      0.10854176396840694
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "rebuilt four-microRNA model": {
+   "-20 C": {
+    "all": {
+     "called_cancer": 6244,
+     "total": 7695,
+     "share": 0.8114359974009097,
+     "interval": [
+      0.8025139070082907,
+      0.8201215500409744
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 4280,
+     "total": 5126,
+     "share": 0.8349590323839251,
+     "interval": [
+      0.8245092374638598,
+      0.8450258843707283
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 1964,
+     "total": 2569,
+     "share": 0.76449980537174,
+     "interval": [
+      0.747601231457397,
+      0.7807934125831831
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 1699,
+     "total": 2155,
+     "share": 0.7883990719257541,
+     "interval": [
+      0.7705357955807728,
+      0.8054744694715352
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 2360,
+     "total": 2876,
+     "share": 0.8205841446453408,
+     "interval": [
+      0.8060632767253507,
+      0.8344495487243414
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 2185,
+     "total": 2664,
+     "share": 0.8201951951951952,
+     "interval": [
+      0.8050755061166854,
+      0.8346077155601224
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 1035,
+     "total": 1288,
+     "share": 0.8035714285714286,
+     "interval": [
+      0.7808034419892577,
+      0.8249445861724256
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 1717,
+     "total": 2019,
+     "share": 0.8504210004952947,
+     "interval": [
+      0.8341084910857304,
+      0.865708529195155
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 1528,
+     "total": 1819,
+     "share": 0.840021990104453,
+     "interval": [
+      0.8223549932803276,
+      0.8565845967974608
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 664,
+     "total": 867,
+     "share": 0.7658592848904268,
+     "interval": [
+      0.7362185428912127,
+      0.7936803994525868
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 643,
+     "total": 857,
+     "share": 0.750291715285881,
+     "interval": [
+      0.7198982772848652,
+      0.7789528335970233
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 657,
+     "total": 845,
+     "share": 0.7775147928994083,
+     "interval": [
+      0.7479374911607167,
+      0.8051417543327857
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "-80 C": {
+    "all": {
+     "called_cancer": 0,
+     "total": 398,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.00922572080943445
+     ],
+     "left_out_blank": 2
+    },
+    "men": {
+     "called_cancer": 0,
+     "total": 274,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.013372841999716329
+     ],
+     "left_out_blank": 2
+    },
+    "women": {
+     "called_cancer": 0,
+     "total": 124,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02931088108977493
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 0,
+     "total": 70,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.05133379715102374
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 0,
+     "total": 132,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.027559177723457548
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 0,
+     "total": 144,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.02529188148751663
+     ],
+     "left_out_blank": 1
+    },
+    "men, below 60": {
+     "called_cancer": 0,
+     "total": 47,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07548573369105858
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 0,
+     "total": 91,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.039726497691849584
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 0,
+     "total": 95,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.03808607757001057
+     ],
+     "left_out_blank": 1
+    },
+    "women, below 60": {
+     "called_cancer": 0,
+     "total": 23,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.14818512891522437
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 0,
+     "total": 41,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.08604383629402843
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 0,
+     "total": 49,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07251926366427738
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "oesophagus, four pairs": {
+   "-20 C": {
+    "all": {
+     "called_cancer": 552,
+     "total": 566,
+     "share": 0.9752650176678446,
+     "interval": [
+      0.9588468761180043,
+      0.9864126693794659
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 460,
+     "total": 471,
+     "share": 0.9766454352441614,
+     "interval": [
+      0.9585970940486067,
+      0.9882851579859082
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 92,
+     "total": 95,
+     "share": 0.968421052631579,
+     "interval": [
+      0.91047750201309,
+      0.9934397082498416
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 109,
+     "total": 111,
+     "share": 0.9819819819819819,
+     "interval": [
+      0.9364266753948407,
+      0.9978104371735338
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 244,
+     "total": 250,
+     "share": 0.976,
+     "interval": [
+      0.9484967388946921,
+      0.9911426387228863
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 199,
+     "total": 205,
+     "share": 0.9707317073170731,
+     "interval": [
+      0.9373868657355178,
+      0.989184848614205
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 84,
+     "total": 86,
+     "share": 0.9767441860465116,
+     "interval": [
+      0.9185055504773876,
+      0.9971710994902767
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 207,
+     "total": 212,
+     "share": 0.9764150943396226,
+     "interval": [
+      0.9458218641931081,
+      0.9922986978451751
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 169,
+     "total": 173,
+     "share": 0.976878612716763,
+     "interval": [
+      0.9418607146767426,
+      0.9936650860937843
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 25,
+     "total": 25,
+     "share": 1.0,
+     "interval": [
+      0.8628148284692875,
+      1.0
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 37,
+     "total": 38,
+     "share": 0.9736842105263158,
+     "interval": [
+      0.8619009702075799,
+      0.9993339637957976
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 30,
+     "total": 32,
+     "share": 0.9375,
+     "interval": [
+      0.7919305701049926,
+      0.9923392636535436
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "-80 C": {
+    "all": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 0,
+     "total": 44,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.08041993976357587
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 0,
+     "total": 6,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.45925812643990044
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 0,
+     "total": 9,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.3362671168799428
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 0,
+     "total": 17,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.19506432296909318
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 0,
+     "total": 24,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.14247359772252563
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 0,
+     "total": 7,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.40961639722500337
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 0,
+     "total": 16,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.2059072142078227
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 0,
+     "total": 21,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.16109761521907956
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 0,
+     "total": 2,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.841886116991581
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 0,
+     "total": 1,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.975
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 0,
+     "total": 3,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.7075982261787133
+     ],
+     "left_out_blank": 0
+    }
+   }
+  },
+  "one microRNA, stomach": {
+   "-20 C": {
+    "all": {
+     "called_cancer": 1412,
+     "total": 1418,
+     "share": 0.995768688293371,
+     "interval": [
+      0.9908131250510653,
+      0.9984456484238483
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 998,
+     "total": 1002,
+     "share": 0.9960079840319361,
+     "interval": [
+      0.9898106503701888,
+      0.9989112715536644
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 414,
+     "total": 416,
+     "share": 0.9951923076923077,
+     "interval": [
+      0.9827416802524308,
+      0.9994172349323488
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 366,
+     "total": 369,
+     "share": 0.991869918699187,
+     "interval": [
+      0.9764254952248456,
+      0.9983202333647534
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 523,
+     "total": 525,
+     "share": 0.9961904761904762,
+     "interval": [
+      0.9863069950293889,
+      0.9995383155747798
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 523,
+     "total": 524,
+     "share": 0.9980916030534351,
+     "interval": [
+      0.989413360442509,
+      0.9999516847397688
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 243,
+     "total": 245,
+     "share": 0.9918367346938776,
+     "interval": [
+      0.9708242355772289,
+      0.9990098572803802
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 391,
+     "total": 392,
+     "share": 0.9974489795918368,
+     "interval": [
+      0.9858692283545174,
+      0.9999354158407887
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 364,
+     "total": 365,
+     "share": 0.9972602739726028,
+     "interval": [
+      0.9848304773440123,
+      0.9999306385481256
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 123,
+     "total": 124,
+     "share": 0.9919354838709677,
+     "interval": [
+      0.9558869961147992,
+      0.9997958449716335
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 132,
+     "total": 133,
+     "share": 0.9924812030075187,
+     "interval": [
+      0.9588208849740983,
+      0.9998096586586837
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 159,
+     "total": 159,
+     "share": 1.0,
+     "interval": [
+      0.977066562569039,
+      1.0
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "-80 C": {
+    "all": {
+     "called_cancer": 0,
+     "total": 50,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.07112173646419764
+     ],
+     "left_out_blank": 0
+    },
+    "men": {
+     "called_cancer": 0,
+     "total": 31,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.11218874692236996
+     ],
+     "left_out_blank": 0
+    },
+    "women": {
+     "called_cancer": 0,
+     "total": 19,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.17646691180696536
+     ],
+     "left_out_blank": 0
+    },
+    "below 60": {
+     "called_cancer": 0,
+     "total": 10,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.3084971078187607
+     ],
+     "left_out_blank": 0
+    },
+    "60 to 69": {
+     "called_cancer": 0,
+     "total": 16,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.2059072142078227
+     ],
+     "left_out_blank": 0
+    },
+    "70 and older": {
+     "called_cancer": 0,
+     "total": 24,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.14247359772252563
+     ],
+     "left_out_blank": 0
+    },
+    "men, below 60": {
+     "called_cancer": 0,
+     "total": 4,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.6023646356164746
+     ],
+     "left_out_blank": 0
+    },
+    "men, 60 to 69": {
+     "called_cancer": 0,
+     "total": 12,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.2646484693970512
+     ],
+     "left_out_blank": 0
+    },
+    "men, 70 and older": {
+     "called_cancer": 0,
+     "total": 15,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.218019360910534
+     ],
+     "left_out_blank": 0
+    },
+    "women, below 60": {
+     "called_cancer": 0,
+     "total": 6,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.45925812643990044
+     ],
+     "left_out_blank": 0
+    },
+    "women, 60 to 69": {
+     "called_cancer": 0,
+     "total": 4,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.6023646356164746
+     ],
+     "left_out_blank": 0
+    },
+    "women, 70 and older": {
+     "called_cancer": 0,
+     "total": 9,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.3362671168799428
+     ],
+     "left_out_blank": 0
+    }
+   }
+  }
+ }
+}

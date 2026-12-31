@@ -1,0 +1,363 @@
+{
+ "training": {
+  "cancers": 1566,
+  "cancer_free": 2178
+ },
+ "weights": {
+  "miR-1228-5p": -2.4414798672536326,
+  "miR-1268a": -3.040973409440782,
+  "miR-1233-5p": 0.07623751575041243,
+  "miR-1343-3p": 1.9718449458321317,
+  "miR-663a": 2.3736974061842187,
+  "miR-3648": 1.285837725543953,
+  "miR-4258": -0.9177217812488427,
+  "miR-4286": -2.770119313940136,
+  "miR-6787-5p": -1.4136407176289174,
+  "miR-6802-5p": 0.21365590518303215,
+  "miR-5001-5p": 1.2370686801649595,
+  "miR-5100": 7.150044994717158
+ },
+ "entry": {
+  "GSE122497": {
+   "cancers": {
+    "called_cancer": 556,
+    "total": 566,
+    "share": 0.9823321554770318,
+    "interval": [
+     0.9677488262896229,
+     0.9914958875837784
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 15,
+    "total": 4965,
+    "share": 0.0030211480362537764,
+    "interval": [
+     0.0016918691079749288,
+     0.004978036307704515
+    ],
+    "left_out_blank": 0
+   },
+   "printed": [
+    1.0,
+    0.914
+   ],
+   "own": [
+    0.9823321554770318,
+    0.9969788519637462
+   ],
+   "passed": false
+  },
+  "GSE73002": {
+   "cancers": {
+    "called_cancer": 2,
+    "total": 1280,
+    "share": 0.0015625,
+    "interval": [
+     0.0001892820436669699,
+     0.005632779589073636
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_free": {
+    "called_cancer": 2,
+    "total": 2686,
+    "share": 0.0007446016381236039,
+    "interval": [
+     9.018743652937177e-05,
+     0.002687142409088304
+    ],
+    "left_out_blank": 0
+   },
+   "printed": [
+    0.895,
+    0.983
+   ],
+   "own": [
+    0.0015625,
+    0.9992553983618764
+   ],
+   "passed": false
+  }
+ },
+ "status": "failed",
+ "GSE73002 by route": {
+  "all": {
+   "-20 C": {
+    "called_cancer": 2,
+    "total": 1206,
+    "share": 0.001658374792703151,
+    "interval": [
+     0.0002009000168549501,
+     0.0059776575734125925
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "September 2014": {
+   "-20 C": {
+    "called_cancer": 1,
+    "total": 10,
+    "share": 0.1,
+    "interval": [
+     0.0025285785444617848,
+     0.4450161170281954
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 19,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.17646691180696536
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "May 2015": {
+   "-20 C": {
+    "called_cancer": 0,
+    "total": 175,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020858695349057415
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 55,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0648707608254246
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "8 May 2015": {
+   "-20 C": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "-80 C": {
+    "called_cancer": 0,
+    "total": 7,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.40961639722500337
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "GSE211692": {
+  "all cancers": {
+   "called_cancer": 8363,
+   "total": 9921,
+   "share": 0.8429593790948493,
+   "interval": [
+    0.835649032596202,
+    0.8500677858293739
+   ],
+   "left_out_blank": 0
+  },
+  "benign patients": {
+   "called_cancer": 29,
+   "total": 568,
+   "share": 0.051056338028169015,
+   "interval": [
+    0.034456291790451926,
+    0.0725050137596576
+   ],
+   "left_out_blank": 0
+  },
+  "outside controls": {
+   "called_cancer": 15,
+   "total": 4541,
+   "share": 0.0033032371724289805,
+   "interval": [
+    0.0018499391411336294,
+    0.005442344009268775
+   ],
+   "left_out_blank": 0
+  }
+ },
+ "GSE211692, without GSE137140": {
+  "all cancers": {
+   "called_cancer": 6813,
+   "total": 8369,
+   "share": 0.8140757557653244,
+   "interval": [
+    0.8055720694836844,
+    0.8223601834891174
+   ],
+   "left_out_blank": 0
+  },
+  "benign patients": {
+   "called_cancer": 29,
+   "total": 381,
+   "share": 0.07611548556430446,
+   "interval": [
+    0.051565915574684026,
+    0.1074865925378302
+   ],
+   "left_out_blank": 0
+  },
+  "outside controls": {
+   "called_cancer": 15,
+   "total": 2570,
+   "share": 0.005836575875486381,
+   "interval": [
+    0.0032702572219941873,
+    0.009608300374143794
+   ],
+   "left_out_blank": 0
+  }
+ },
+ "GSE59856": {
+  "benign pancreatic or biliary tract diseases": {
+   "called_cancer": 0,
+   "total": 21,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.16109761521907956
+   ],
+   "left_out_blank": 0
+  },
+  "biliary tract cancer": {
+   "called_cancer": 0,
+   "total": 98,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.03694198703519287
+   ],
+   "left_out_blank": 0
+  },
+  "colon cancer": {
+   "called_cancer": 0,
+   "total": 50,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.07112173646419764
+   ],
+   "left_out_blank": 0
+  },
+  "esophagus cancer": {
+   "called_cancer": 0,
+   "total": 50,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.07112173646419764
+   ],
+   "left_out_blank": 0
+  },
+  "healthy control": {
+   "called_cancer": 0,
+   "total": 150,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.02429259716610854
+   ],
+   "left_out_blank": 0
+  },
+  "liver cancer": {
+   "called_cancer": 0,
+   "total": 51,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.06977703074953864
+   ],
+   "left_out_blank": 1
+  },
+  "pancreatic cancer": {
+   "called_cancer": 0,
+   "total": 98,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.03694198703519287
+   ],
+   "left_out_blank": 2
+  },
+  "stomach cancer": {
+   "called_cancer": 0,
+   "total": 50,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.07112173646419764
+   ],
+   "left_out_blank": 0
+  },
+  "all cancers": {
+   "called_cancer": 0,
+   "total": 397,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.009248851603319806
+   ],
+   "left_out_blank": 3
+  }
+ },
+ "GSE201359": {
+  "DM": {
+   "called_cancer": 0,
+   "total": 20,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.1684334709830853
+   ],
+   "left_out_blank": 0
+  },
+  "HV": {
+   "called_cancer": 0,
+   "total": 30,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.11570330822202778
+   ],
+   "left_out_blank": 0
+  },
+  "UC": {
+   "called_cancer": 0,
+   "total": 128,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.028408053443543902
+   ],
+   "left_out_blank": 0
+  }
+ }
+}

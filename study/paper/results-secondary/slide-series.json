@@ -1,0 +1,1155 @@
+{
+ "groups": {
+  "benign pancreatic or biliary tract diseases, late": 21,
+  "biliary tract cancer, early": 98,
+  "colon cancer, late": 50,
+  "esophagus cancer, late": 50,
+  "healthy control, early": 150,
+  "liver cancer, early": 2,
+  "liver cancer, late": 50,
+  "pancreatic cancer, early": 100,
+  "stomach cancer, late": 50
+ },
+ "calls": {
+  "oesophagus": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 1,
+    "total": 21,
+    "share": 0.047619047619047616,
+    "interval": [
+     0.0012048834483635127,
+     0.23815990993682112
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 24,
+    "total": 98,
+    "share": 0.24489795918367346,
+    "interval": [
+     0.16364338114312652,
+     0.3421302673996268
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 1,
+    "total": 49,
+    "share": 0.02040816326530612,
+    "interval": [
+     0.0005165564975932861,
+     0.10854176396840694
+    ],
+    "left_out_blank": 1
+   },
+   "healthy control, early": {
+    "called_cancer": 1,
+    "total": 150,
+    "share": 0.006666666666666667,
+    "interval": [
+     0.00016877114310994754,
+     0.03658316774058025
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 1,
+    "total": 2,
+    "share": 0.5,
+    "interval": [
+     0.01257911709342505,
+     0.9874208829065749
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 2,
+    "total": 50,
+    "share": 0.04,
+    "interval": [
+     0.004881433426164382,
+     0.1371376256039674
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 18,
+    "total": 100,
+    "share": 0.18,
+    "interval": [
+     0.11031122915326058,
+     0.26947708596681186
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 2,
+    "total": 50,
+    "share": 0.04,
+    "interval": [
+     0.004881433426164382,
+     0.1371376256039674
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "bladder": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 3,
+    "total": 98,
+    "share": 0.030612244897959183,
+    "interval": [
+     0.006358025717460409,
+     0.08686300887783266
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 49,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07251926366427738
+    ],
+    "left_out_blank": 1
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 0,
+    "total": 2,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.841886116991581
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 2,
+    "total": 99,
+    "share": 0.020202020202020204,
+    "interval": [
+     0.0024559907935277274,
+     0.07107612246187751
+    ],
+    "left_out_blank": 1
+   },
+   "stomach cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "liver": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 1,
+    "total": 98,
+    "share": 0.01020408163265306,
+    "interval": [
+     0.000258311611240894,
+     0.055544971663313944
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 0,
+    "total": 2,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.841886116991581
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 3,
+    "total": 99,
+    "share": 0.030303030303030304,
+    "interval": [
+     0.006293347274172098,
+     0.08601126433737949
+    ],
+    "left_out_blank": 1
+   },
+   "stomach cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "stomach": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 27,
+    "total": 98,
+    "share": 0.2755102040816326,
+    "interval": [
+     0.19005399113893304,
+     0.3749915253444934
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 49,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07251926366427738
+    ],
+    "left_out_blank": 1
+   },
+   "healthy control, early": {
+    "called_cancer": 91,
+    "total": 150,
+    "share": 0.6066666666666667,
+    "interval": [
+     0.5236848599831525,
+     0.685347369989403
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 1,
+    "total": 2,
+    "share": 0.5,
+    "interval": [
+     0.01257911709342505,
+     0.9874208829065749
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 36,
+    "total": 100,
+    "share": 0.36,
+    "interval": [
+     0.2664084227332345,
+     0.46212189332742326
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "glioma": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 0,
+    "total": 98,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.03694198703519287
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 0,
+    "total": 2,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.841886116991581
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 1,
+    "total": 100,
+    "share": 0.01,
+    "interval": [
+     0.00025314603297742064,
+     0.054459385392080645
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "ovary": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 1,
+    "total": 98,
+    "share": 0.01020408163265306,
+    "interval": [
+     0.000258311611240894,
+     0.055544971663313944
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 0,
+    "total": 2,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.841886116991581
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 1,
+    "total": 100,
+    "share": 0.01,
+    "interval": [
+     0.00025314603297742064,
+     0.054459385392080645
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "breast 2016": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 11,
+    "total": 21,
+    "share": 0.5238095238095238,
+    "interval": [
+     0.29780683878364417,
+     0.7428693735935925
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 30,
+    "total": 98,
+    "share": 0.30612244897959184,
+    "interval": [
+     0.21697846772450236,
+     0.4073549552932063
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 29,
+    "total": 50,
+    "share": 0.58,
+    "interval": [
+     0.4320604350655657,
+     0.7181177588763025
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 35,
+    "total": 50,
+    "share": 0.7,
+    "interval": [
+     0.5539176743388218,
+     0.821382154335853
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 2,
+    "total": 150,
+    "share": 0.013333333333333334,
+    "interval": [
+     0.0016188270298397504,
+     0.04733301949633556
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 1,
+    "total": 2,
+    "share": 0.5,
+    "interval": [
+     0.01257911709342505,
+     0.9874208829065749
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 19,
+    "total": 50,
+    "share": 0.38,
+    "interval": [
+     0.2465010777998622,
+     0.5282508369471448
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 32,
+    "total": 99,
+    "share": 0.32323232323232326,
+    "interval": [
+     0.23267828453070197,
+     0.4246848469567661
+    ],
+    "left_out_blank": 1
+   },
+   "stomach cancer, late": {
+    "called_cancer": 24,
+    "total": 50,
+    "share": 0.48,
+    "interval": [
+     0.3366050916034599,
+     0.6258480549209058
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "lung 2020": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 2,
+    "total": 21,
+    "share": 0.09523809523809523,
+    "interval": [
+     0.011749317884445803,
+     0.3037744069139242
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 56,
+    "total": 98,
+    "share": 0.5714285714285714,
+    "interval": [
+     0.4674671387004385,
+     0.6709557335089454
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 25,
+    "total": 150,
+    "share": 0.16666666666666666,
+    "interval": [
+     0.1108573320175747,
+     0.23612432654043203
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 1,
+    "total": 2,
+    "share": 0.5,
+    "interval": [
+     0.01257911709342505,
+     0.9874208829065749
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 3,
+    "total": 50,
+    "share": 0.06,
+    "interval": [
+     0.01254858783533406,
+     0.16548194660377288
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 64,
+    "total": 100,
+    "share": 0.64,
+    "interval": [
+     0.5378781066725769,
+     0.7335915772667655
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 2,
+    "total": 50,
+    "share": 0.04,
+    "interval": [
+     0.004881433426164382,
+     0.1371376256039674
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "pancreatic and biliary": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 6,
+    "total": 21,
+    "share": 0.2857142857142857,
+    "interval": [
+     0.11280940392194078,
+     0.5217511182471137
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 78,
+    "total": 98,
+    "share": 0.7959183673469388,
+    "interval": [
+     0.702562135549818,
+     0.8706578390561335
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 12,
+    "total": 50,
+    "share": 0.24,
+    "interval": [
+     0.13060991619745735,
+     0.3816907481040382
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 10,
+    "total": 50,
+    "share": 0.2,
+    "interval": [
+     0.10030223747257107,
+     0.33718310838348775
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 1,
+    "total": 2,
+    "share": 0.5,
+    "interval": [
+     0.01257911709342505,
+     0.9874208829065749
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 4,
+    "total": 50,
+    "share": 0.08,
+    "interval": [
+     0.02222796365492976,
+     0.19234278359596277
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 89,
+    "total": 100,
+    "share": 0.89,
+    "interval": [
+     0.8116988678035574,
+     0.9437929797145125
+    ],
+    "left_out_blank": 0
+   },
+   "stomach cancer, late": {
+    "called_cancer": 4,
+    "total": 50,
+    "share": 0.08,
+    "interval": [
+     0.02222796365492976,
+     0.19234278359596277
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "miRBiT": {
+   "benign pancreatic or biliary tract diseases, late": {
+    "called_cancer": 0,
+    "total": 21,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.16109761521907956
+    ],
+    "left_out_blank": 0
+   },
+   "biliary tract cancer, early": {
+    "called_cancer": 9,
+    "total": 98,
+    "share": 0.09183673469387756,
+    "interval": [
+     0.04285836740240636,
+     0.1671866495877089
+    ],
+    "left_out_blank": 0
+   },
+   "colon cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "esophagus cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   },
+   "healthy control, early": {
+    "called_cancer": 0,
+    "total": 150,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.02429259716610854
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, early": {
+    "called_cancer": 0,
+    "total": 2,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.841886116991581
+    ],
+    "left_out_blank": 0
+   },
+   "liver cancer, late": {
+    "called_cancer": 1,
+    "total": 50,
+    "share": 0.02,
+    "interval": [
+     0.000506227983040829,
+     0.1064695457114999
+    ],
+    "left_out_blank": 0
+   },
+   "pancreatic cancer, early": {
+    "called_cancer": 6,
+    "total": 98,
+    "share": 0.061224489795918366,
+    "interval": [
+     0.022797452604237718,
+     0.1285078442594755
+    ],
+    "left_out_blank": 2
+   },
+   "stomach cancer, late": {
+    "called_cancer": 0,
+    "total": 50,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.07112173646419764
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "ranking": {
+  "own cancers": {
+   "oesophagus": {
+    "own": 50,
+    "against": {
+     "volunteers, early": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.9365986394557824,
+       "interval": [
+        0.8957789115646259,
+        0.9715714285714285
+       ]
+      }
+     },
+     "benign patients, late": {
+      "samples": 21,
+      "auc": {
+       "auc": 0.6326530612244898,
+       "interval": [
+        0.47619047619047616,
+        0.7803692905733722
+       ]
+      }
+     },
+     "other cancers, late": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.5684353741496598,
+       "interval": [
+        0.4885306122448979,
+        0.652534013605442
+       ]
+      }
+     }
+    }
+   },
+   "liver": {
+    "own": 50,
+    "against": {
+     "volunteers, early": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.9038666666666667,
+       "interval": [
+        0.85573,
+        0.9450733333333333
+       ]
+      }
+     },
+     "benign patients, late": {
+      "samples": 21,
+      "auc": {
+       "auc": 0.49714285714285716,
+       "interval": [
+        0.3419047619047619,
+        0.648595238095238
+       ]
+      }
+     },
+     "other cancers, late": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.5090666666666667,
+       "interval": [
+        0.4213266666666667,
+        0.5932033333333333
+       ]
+      }
+     }
+    }
+   },
+   "stomach": {
+    "own": 50,
+    "against": {
+     "volunteers, early": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.018,
+       "interval": [
+        0.005463333333333333,
+        0.03466999999999998
+       ]
+      }
+     },
+     "benign patients, late": {
+      "samples": 21,
+      "auc": {
+       "auc": 0.4961904761904762,
+       "interval": [
+        0.34473809523809523,
+        0.6552619047619047
+       ]
+      }
+     },
+     "other cancers, late": {
+      "samples": 150,
+      "auc": {
+       "auc": 0.49033557046979864,
+       "interval": [
+        0.39422818791946307,
+        0.5825637583892617
+       ]
+      }
+     }
+    }
+   }
+  },
+  "pancreatic and biliary inside one series": {
+   "SH3XA": {
+    "own": 97,
+    "volunteers": 23,
+    "auc": {
+     "auc": 0.9986553115194979,
+     "interval": [
+      0.994621246077992,
+      1.0
+     ]
+    }
+   },
+   "SH3XF": {
+    "own": 40,
+    "volunteers": 34,
+    "auc": {
+     "auc": 0.9845588235294118,
+     "interval": [
+      0.9551286764705883,
+      1.0
+     ]
+    }
+   },
+   "SH3XG": {
+    "own": 19,
+    "volunteers": 53,
+    "auc": {
+     "auc": 0.9622641509433962,
+     "interval": [
+      0.9145978152929494,
+      0.9960278053624627
+     ]
+    }
+   },
+   "SH3XM": {
+    "own": 39,
+    "volunteers": 15,
+    "auc": {
+     "auc": 0.9692307692307692,
+     "interval": [
+      0.9230769230769231,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "miR-4257 median": {
+  "benign pancreatic or biliary tract diseases, late": 5.646999835968018,
+  "biliary tract cancer, early": 6.706999778747559,
+  "colon cancer, late": 5.360000133514404,
+  "esophagus cancer, late": 5.98900032043457,
+  "healthy control, early": 6.955999851226807,
+  "liver cancer, early": 6.928500175476074,
+  "liver cancer, late": 5.756999969482422,
+  "pancreatic cancer, early": 6.736499786376953,
+  "stomach cancer, late": 5.557000160217285
+ },
+ "slides": {
+  "all": 148,
+  "cancer and volunteer": [
+   "SH3XY14"
+  ],
+  "cancer and benign": [
+   "SH3Z517"
+  ]
+ },
+ "shared_slides": {
+  "shared": {
+   "SH3XQ19": [
+    "20131210"
+   ],
+   "SH3XY01": [
+    "20131211"
+   ]
+  },
+  "days of the early series": {
+   "SH3XQ": [
+    "20131210",
+    "20131211"
+   ],
+   "SH3XY": [
+    "20131211",
+    "20131212",
+    "20131213"
+   ]
+  },
+  "first -20 C sample": "20140903"
+ },
+ "sarcomas": {
+  "sarcomas": {
+   "called_cancer": 297,
+   "total": 299,
+   "share": 0.9933110367892977,
+   "interval": [
+    0.9760473555479251,
+    0.9991889065154013
+   ],
+   "left_out_blank": 0
+  },
+  "other cancers": {
+   "called_cancer": 9600,
+   "total": 9622,
+   "share": 0.9977135730617335,
+   "interval": [
+    0.9965403566061258,
+    0.9985665709031766
+   ],
+   "left_out_blank": 0
+  },
+  "sarcomas in GSE124158": 299
+ }
+}

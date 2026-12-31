@@ -1,0 +1,121 @@
+{
+ "surgery": {
+  "rebuilt model for seven cancer types": {
+   "before": {
+    "called_cancer": 1547,
+    "total": 1566,
+    "share": 0.98786717752235,
+    "interval": [
+     0.9811176851796631,
+     0.9926798764131285
+    ],
+    "left_out_blank": 0,
+    "median": 1.8186546594575566
+   },
+   "after": {
+    "called_cancer": 0,
+    "total": 180,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020285204570112986
+    ],
+    "left_out_blank": 0,
+    "median": -2.0444244018747812
+   }
+  }
+ },
+ "liver disease": {
+  "rebuilt model for seven cancer types": {
+   "all": {
+    "called_cancer": 77,
+    "total": 139,
+    "share": 0.5539568345323741,
+    "interval": [
+     0.4673349705350553,
+     0.6382301607142696
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 33,
+    "total": 46,
+    "share": 0.717391304347826,
+    "interval": [
+     0.5653959222157491,
+     0.8401332980750974
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 44,
+    "total": 93,
+    "share": 0.4731182795698925,
+    "interval": [
+     0.36862104083111435,
+     0.5793744800280509
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "value distribution": {
+  "rebuilt model for seven cancer types": {
+   "forward": {
+    "cancers": {
+     "called_cancer": 7882,
+     "total": 9921,
+     "share": 0.7944763632698316,
+     "interval": [
+      0.7863886908334019,
+      0.8023908021196916
+     ],
+     "left_out_blank": 0
+    },
+    "cancer_hospital": {
+     "called_cancer": 28,
+     "total": 568,
+     "share": 0.04929577464788732,
+     "interval": [
+      0.0330031426910346,
+      0.070460650582952
+     ],
+     "left_out_blank": 0
+    },
+    "outside": {
+     "called_cancer": 14,
+     "total": 4541,
+     "share": 0.0030830213609337152,
+     "interval": [
+      0.001686509826919384,
+      0.00516738091355372
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reverse": {
+    "cancers": {
+     "called_cancer": 0,
+     "total": 263,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.013928249364834654
+     ],
+     "left_out_blank": 0
+    },
+    "healthy": {
+     "called_cancer": 0,
+     "total": 122,
+     "share": 0.0,
+     "interval": [
+      0.0,
+      0.029784160061428706
+     ],
+     "left_out_blank": 0
+    }
+   },
+   "reading": "the shape of the value distribution does not explain the missed cancers"
+  }
+ }
+}

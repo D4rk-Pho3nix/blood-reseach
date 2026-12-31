@@ -1,0 +1,1979 @@
+{
+ "surgery": {
+  "thirteen cancer types": {
+   "before": {
+    "called_cancer": 1559,
+    "total": 1566,
+    "share": 0.9955300127713921,
+    "interval": [
+     0.9908119325796779,
+     0.9982010019917771
+    ],
+    "left_out_blank": 0,
+    "median": 3.8834662431789693
+   },
+   "after": {
+    "called_cancer": 180,
+    "total": 180,
+    "share": 1.0,
+    "interval": [
+     0.979714795429887,
+     1.0
+    ],
+    "left_out_blank": 0,
+    "median": 1.941265551336529
+   }
+  },
+  "rebuilt four-microRNA model": {
+   "before": {
+    "called_cancer": 1552,
+    "total": 1566,
+    "share": 0.9910600255427842,
+    "interval": [
+     0.9850456924175099,
+     0.9951040609902457
+    ],
+    "left_out_blank": 0,
+    "median": 1.9850877942363017
+   },
+   "after": {
+    "called_cancer": 0,
+    "total": 180,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020285204570112986
+    ],
+    "left_out_blank": 0,
+    "median": -4.11732467238105
+   }
+  },
+  "oesophagus, four pairs": {
+   "before": {
+    "called_cancer": 1534,
+    "total": 1566,
+    "share": 0.979565772669221,
+    "interval": [
+     0.9712745620444997,
+     0.9859820419353633
+    ],
+    "left_out_blank": 0,
+    "median": 4.946646000000001
+   },
+   "after": {
+    "called_cancer": 0,
+    "total": 180,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020285204570112986
+    ],
+    "left_out_blank": 0,
+    "median": -8.3121
+   }
+  },
+  "prostate": {
+   "before": {
+    "called_cancer": 1233,
+    "total": 1566,
+    "share": 0.7873563218390804,
+    "interval": [
+     0.7662417274643862,
+     0.8073877106042268
+    ],
+    "left_out_blank": 0,
+    "median": 0.6814775927186014
+   },
+   "after": {
+    "called_cancer": 0,
+    "total": 180,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020285204570112986
+    ],
+    "left_out_blank": 0,
+    "median": -7.010949982540906
+   }
+  },
+  "five pairs, glioma": {
+   "before": {
+    "called_cancer": 1502,
+    "total": 1566,
+    "share": 0.9591315453384419,
+    "interval": [
+     0.9481091032800966,
+     0.9683866198681881
+    ],
+    "left_out_blank": 0,
+    "median": 1.0
+   },
+   "after": {
+    "called_cancer": 169,
+    "total": 180,
+    "share": 0.9388888888888889,
+    "interval": [
+     0.8932876965338513,
+     0.9691018833131885
+    ],
+    "left_out_blank": 0,
+    "median": 1.0
+   }
+  },
+  "thirteen pairs, ovary": {
+   "before": {
+    "called_cancer": 1509,
+    "total": 1566,
+    "share": 0.9636015325670498,
+    "interval": [
+     0.9530966104823411,
+     0.972317841132762
+    ],
+    "left_out_blank": 0,
+    "median": 1.0
+   },
+   "after": {
+    "called_cancer": 0,
+    "total": 180,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.020285204570112986
+    ],
+    "left_out_blank": 0,
+    "median": -1.0
+   }
+  },
+  "one microRNA, stomach": {
+   "before": {
+    "called_cancer": 1527,
+    "total": 1566,
+    "share": 0.975095785440613,
+    "interval": [
+     0.9661111720690367,
+     0.9822321064724127
+    ],
+    "left_out_blank": 0,
+    "median": 1.0
+   },
+   "after": {
+    "called_cancer": 180,
+    "total": 180,
+    "share": 1.0,
+    "interval": [
+     0.979714795429887,
+     1.0
+    ],
+    "left_out_blank": 0,
+    "median": 1.0
+   }
+  }
+ },
+ "liver disease": {
+  "thirteen cancer types": {
+   "all": {
+    "called_cancer": 23,
+    "total": 139,
+    "share": 0.16546762589928057,
+    "interval": [
+     0.10787885311765862,
+     0.23786542065019142
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 7,
+    "total": 46,
+    "share": 0.15217391304347827,
+    "interval": [
+     0.06344429812504677,
+     0.28869100406004927
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 16,
+    "total": 93,
+    "share": 0.17204301075268819,
+    "interval": [
+     0.10165730762881546,
+     0.26429894504712304
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "rebuilt four-microRNA model": {
+   "all": {
+    "called_cancer": 87,
+    "total": 139,
+    "share": 0.6258992805755396,
+    "interval": [
+     0.5398611803224335,
+     0.7064498230294877
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 40,
+    "total": 46,
+    "share": 0.8695652173913043,
+    "interval": [
+     0.737434983812373,
+     0.95059265342629
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 47,
+    "total": 93,
+    "share": 0.5053763440860215,
+    "interval": [
+     0.39968638840852827,
+     0.6107145369226495
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "oesophagus, four pairs": {
+   "all": {
+    "called_cancer": 52,
+    "total": 139,
+    "share": 0.37410071942446044,
+    "interval": [
+     0.2935501769705123,
+     0.46013881967756654
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 22,
+    "total": 46,
+    "share": 0.4782608695652174,
+    "interval": [
+     0.3288786869273401,
+     0.6305435264300165
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 30,
+    "total": 93,
+    "share": 0.3225806451612903,
+    "interval": [
+     0.22932340821178926,
+     0.4274945671253294
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "prostate": {
+   "all": {
+    "called_cancer": 3,
+    "total": 139,
+    "share": 0.02158273381294964,
+    "interval": [
+     0.004473187297198384,
+     0.061777161528535095
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 1,
+    "total": 46,
+    "share": 0.021739130434782608,
+    "interval": [
+     0.0005502356948807102,
+     0.11527182559799
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 2,
+    "total": 93,
+    "share": 0.021505376344086023,
+    "interval": [
+     0.002615094697133009,
+     0.07553297205250831
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "five pairs, glioma": {
+   "all": {
+    "called_cancer": 72,
+    "total": 139,
+    "share": 0.5179856115107914,
+    "interval": [
+     0.43172279926932833,
+     0.6034657860237522
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 29,
+    "total": 46,
+    "share": 0.6304347826086957,
+    "interval": [
+     0.47548451740916303,
+     0.7679342812000558
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 43,
+    "total": 93,
+    "share": 0.46236559139784944,
+    "interval": [
+     0.35835779195797124,
+     0.5688361445989112
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "thirteen pairs, ovary": {
+   "all": {
+    "called_cancer": 78,
+    "total": 139,
+    "share": 0.5611510791366906,
+    "interval": [
+     0.4745086430123173,
+     0.6451316102474358
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 34,
+    "total": 46,
+    "share": 0.7391304347826086,
+    "interval": [
+     0.5886811523956377,
+     0.8573314631117693
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 44,
+    "total": 93,
+    "share": 0.4731182795698925,
+    "interval": [
+     0.36862104083111435,
+     0.5793744800280509
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "one microRNA, stomach": {
+   "all": {
+    "called_cancer": 25,
+    "total": 139,
+    "share": 0.17985611510791366,
+    "interval": [
+     0.11990550141884324,
+     0.2539486688754241
+    ],
+    "left_out_blank": 0
+   },
+   "hepatitis": {
+    "called_cancer": 15,
+    "total": 46,
+    "share": 0.32608695652173914,
+    "interval": [
+     0.19532543667389438,
+     0.48017204063753477
+    ],
+    "left_out_blank": 0
+   },
+   "cirrhosis": {
+    "called_cancer": 10,
+    "total": 93,
+    "share": 0.10752688172043011,
+    "interval": [
+     0.05278219907570873,
+     0.1888675746684229
+    ],
+    "left_out_blank": 0
+   }
+  }
+ },
+ "same months": {
+  "thirteen cancer types": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 113,
+      "total": 123,
+      "share": 0.9186991869918699,
+      "interval": [
+       0.8555656770814676,
+       0.9603240503354615
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 596,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006170280208433352
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 19,
+      "total": 20,
+      "share": 0.95,
+      "interval": [
+       0.7512672372279722,
+       0.9987349105020502
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 119,
+      "total": 129,
+      "share": 0.9224806201550387,
+      "interval": [
+       0.8620589482348237,
+       0.9622010021526924
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 34,
+      "total": 38,
+      "share": 0.8947368421052632,
+      "interval": [
+       0.751950620782978,
+       0.9705654825542123
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9736842105263158,
+      "interval": [
+       0.9210526315789473,
+       1.0
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 28,
+      "total": 28,
+      "share": 1.0,
+      "interval": [
+       0.8765638814997362,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 581,
+      "share": 0.0034423407917383822,
+      "interval": [
+       0.0004171556462116666,
+       0.012379132949845204
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 35,
+      "total": 39,
+      "share": 0.8974358974358975,
+      "interval": [
+       0.7577902730493822,
+       0.9713398948739037
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 53,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.06723454630630113
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 34,
+      "total": 34,
+      "share": 1.0,
+      "interval": [
+       0.8971820757409874,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 122,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.029784160061428706
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "rebuilt four-microRNA model": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 123,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.029545625527072385
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 596,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006170280208433352
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8482975937141922,
+      "interval": [
+       0.8086583319692258,
+       0.8861406667757953
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 20,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1684334709830853
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.42016129032258065,
+      "interval": [
+       0.255625,
+       0.5992137096774193
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 129,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.028190969749726368
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 158,
+      "share": 0.012658227848101266,
+      "interval": [
+       0.0015366631863260578,
+       0.04497605475498547
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.11652438426062212,
+      "interval": [
+       0.07987439897949171,
+       0.15842409969581003
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 38,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.09251276141587829
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.1266829865361077,
+      "interval": [
+       0.06731946144430845,
+       0.19156976744186038
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 27,
+      "total": 28,
+      "share": 0.9642857142857143,
+      "interval": [
+       0.8165224024553763,
+       0.999096201244342
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 581,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006329076593516292
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.998586181460536,
+      "interval": [
+       0.9952053110400787,
+       1.0
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201612": {
+     "-20 C": {
+      "called_cancer": 27,
+      "total": 28,
+      "share": 0.9642857142857143,
+      "interval": [
+       0.8165224024553763,
+       0.999096201244342
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 581,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006329076593516292
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.998586181460536,
+      "interval": [
+       0.9952053110400787,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "oesophagus, four pairs": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 123,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.029545625527072385
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 596,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006170280208433352
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8451874283843509,
+      "interval": [
+       0.8008130081300813,
+       0.8853861447590986
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 20,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1684334709830853
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.875,
+      "interval": [
+       0.775,
+       0.975
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 129,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.028190969749726368
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8115739377882445,
+      "interval": [
+       0.7671689480914532,
+       0.8547045186929643
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 38,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.09251276141587829
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8173194614443084,
+      "interval": [
+       0.7414244186046511,
+       0.8904567013463892
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 22,
+      "total": 28,
+      "share": 0.7857142857142857,
+      "interval": [
+       0.5904689734941717,
+       0.9170393876123615
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 581,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006329076593516292
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201612": {
+     "-20 C": {
+      "called_cancer": 22,
+      "total": 28,
+      "share": 0.7857142857142857,
+      "interval": [
+       0.5904689734941717,
+       0.9170393876123615
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 20,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1684334709830853
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 1.0,
+      "interval": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "prostate": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 54,
+      "total": 123,
+      "share": 0.43902439024390244,
+      "interval": [
+       0.34970456964472796,
+       0.5313493357023573
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 4,
+      "total": 596,
+      "share": 0.006711409395973154,
+      "interval": [
+       0.0018315716243597806,
+       0.017094073730087103
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8488705189065313,
+      "interval": [
+       0.7956396300540187,
+       0.8957985485895128
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 8,
+      "total": 20,
+      "share": 0.4,
+      "interval": [
+       0.1911900607253072,
+       0.6394574126925103
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 62,
+      "share": 0.016129032258064516,
+      "interval": [
+       0.00040826837745732233,
+       0.0866210122069196
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8943548387096775,
+      "interval": [
+       0.7999798387096775,
+       0.9685685483870966
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 65,
+      "total": 129,
+      "share": 0.5038759689922481,
+      "interval": [
+       0.41451954349847847,
+       0.5930504596446947
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 158,
+      "share": 0.006329113924050633,
+      "interval": [
+       0.00016022645341031956,
+       0.03475760525687843
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8472671965459719,
+      "interval": [
+       0.7918715042684722,
+       0.8952077813757235
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 21,
+      "total": 38,
+      "share": 0.5526315789473685,
+      "interval": [
+       0.38299075116428966,
+       0.7137585009994039
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9121787025703795,
+      "interval": [
+       0.8338280293757651,
+       0.9785878212974296
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 26,
+      "total": 28,
+      "share": 0.9285714285714286,
+      "interval": [
+       0.7649652268254092,
+       0.9912295032964729
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 12,
+      "total": 581,
+      "share": 0.020654044750430294,
+      "interval": [
+       0.010716688976852483,
+       0.035800309623972015
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9948364888123924,
+      "interval": [
+       0.9894270961396607,
+       0.9985877182198181
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 54,
+      "total": 123,
+      "share": 0.43902439024390244,
+      "interval": [
+       0.34970456964472796,
+       0.5313493357023573
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 4,
+      "total": 596,
+      "share": 0.006711409395973154,
+      "interval": [
+       0.0018315716243597806,
+       0.017094073730087103
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8488705189065313,
+      "interval": [
+       0.7956396300540187,
+       0.8957985485895128
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 8,
+      "total": 20,
+      "share": 0.4,
+      "interval": [
+       0.1911900607253072,
+       0.6394574126925103
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 62,
+      "share": 0.016129032258064516,
+      "interval": [
+       0.00040826837745732233,
+       0.0866210122069196
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8943548387096775,
+      "interval": [
+       0.7999798387096775,
+       0.9685685483870966
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 65,
+      "total": 129,
+      "share": 0.5038759689922481,
+      "interval": [
+       0.41451954349847847,
+       0.5930504596446947
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 158,
+      "share": 0.006329113924050633,
+      "interval": [
+       0.00016022645341031956,
+       0.03475760525687843
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.8472671965459719,
+      "interval": [
+       0.7918715042684722,
+       0.8952077813757235
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 21,
+      "total": 38,
+      "share": 0.5526315789473685,
+      "interval": [
+       0.38299075116428966,
+       0.7137585009994039
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 83,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.0434711521664418
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9121750158528852,
+      "interval": [
+       0.8376347495244134,
+       0.9800412175015851
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 26,
+      "total": 28,
+      "share": 0.9285714285714286,
+      "interval": [
+       0.7649652268254092,
+       0.9912295032964729
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 12,
+      "total": 574,
+      "share": 0.020905923344947737,
+      "interval": [
+       0.010847933484167318,
+       0.03623346642782173
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9947735191637631,
+      "interval": [
+       0.9892966027874565,
+       0.998755599800896
+      ]
+     }
+    }
+   }
+  },
+  "five pairs, glioma": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 122,
+      "total": 123,
+      "share": 0.991869918699187,
+      "interval": [
+       0.9555350002165031,
+       0.9997941853454719
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 596,
+      "share": 0.003355704697986577,
+      "interval": [
+       0.0004066500759787504,
+       0.012068943260165483
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9942571070006002,
+      "interval": [
+       0.984449173350794,
+       1.0
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 14,
+      "total": 20,
+      "share": 0.7,
+      "interval": [
+       0.45721081772371086,
+       0.8810684095942722
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.85,
+      "interval": [
+       0.75,
+       0.95
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 114,
+      "total": 129,
+      "share": 0.8837209302325582,
+      "interval": [
+       0.8154753310506253,
+       0.9334381676136025
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 158,
+      "share": 0.006329113924050633,
+      "interval": [
+       0.00016022645341031956,
+       0.03475760525687843
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9386959081542537,
+      "interval": [
+       0.908399568246492,
+       0.9651162790697675
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 36,
+      "total": 38,
+      "share": 0.9473684210526315,
+      "interval": [
+       0.8225094096523592,
+       0.9935612832849081
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9736842105263158,
+      "interval": [
+       0.9342105263157895,
+       1.0
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 27,
+      "total": 28,
+      "share": 0.9642857142857143,
+      "interval": [
+       0.8165224024553763,
+       0.999096201244342
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 581,
+      "share": 0.0017211703958691911,
+      "interval": [
+       4.3575312159364196e-05,
+       0.009552103776128668
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9812822719449226,
+      "interval": [
+       0.9447074010327022,
+       1.0
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 122,
+      "total": 123,
+      "share": 0.991869918699187,
+      "interval": [
+       0.9555350002165031,
+       0.9997941853454719
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 2,
+      "total": 580,
+      "share": 0.0034482758620689655,
+      "interval": [
+       0.0004178753508015053,
+       0.012400380151230742
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.994210821418559,
+      "interval": [
+       0.9843566021867115,
+       1.0
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 14,
+      "total": 20,
+      "share": 0.7,
+      "interval": [
+       0.45721081772371086,
+       0.8810684095942722
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.85,
+      "interval": [
+       0.75,
+       0.95
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 113,
+      "total": 128,
+      "share": 0.8828125,
+      "interval": [
+       0.8140910983080725,
+       0.9329059181181221
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 153,
+      "share": 0.006535947712418301,
+      "interval": [
+       0.00016546217880187777,
+       0.035876545354653205
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9381382761437909,
+      "interval": [
+       0.9075265522875817,
+       0.96484375
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 36,
+      "total": 38,
+      "share": 0.9473684210526315,
+      "interval": [
+       0.8225094096523592,
+       0.9935612832849081
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 83,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.0434711521664418
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9736842105263158,
+      "interval": [
+       0.9342105263157895,
+       1.0
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 27,
+      "total": 28,
+      "share": 0.9642857142857143,
+      "interval": [
+       0.8165224024553763,
+       0.999096201244342
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 571,
+      "share": 0.0017513134851138354,
+      "interval": [
+       4.433843555891979e-05,
+       0.009718721787230601
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9812672004003002,
+      "interval": [
+       0.9446772579434576,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "thirteen pairs, ovary": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 10,
+      "total": 123,
+      "share": 0.08130081300813008,
+      "interval": [
+       0.039675949664538426,
+       0.1444343229185324
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 596,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006170280208433352
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.540650406504065,
+      "interval": [
+       0.5203252032520326,
+       0.5650406504065041
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 20,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.1684334709830853
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5,
+      "interval": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 2,
+      "total": 129,
+      "share": 0.015503875968992248,
+      "interval": [
+       0.0018831371984284393,
+       0.054882570369590294
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5077519379844961,
+      "interval": [
+       0.5,
+       0.5193798449612403
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 0,
+      "total": 38,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.09251276141587829
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5,
+      "interval": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 28,
+      "total": 28,
+      "share": 1.0,
+      "interval": [
+       0.8765638814997362,
+       1.0
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 1,
+      "total": 581,
+      "share": 0.0017211703958691911,
+      "interval": [
+       4.3575312159364196e-05,
+       0.009552103776128668
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.9991394148020654,
+      "interval": [
+       0.9974182444061962,
+       1.0
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 5,
+      "total": 65,
+      "share": 0.07692307692307693,
+      "interval": [
+       0.025448467019043026,
+       0.170456290488925
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 121,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.030026577222757825
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5384615384615384,
+      "interval": [
+       0.5076923076923077,
+       0.5769230769230769
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 1,
+      "total": 56,
+      "share": 0.017857142857142856,
+      "interval": [
+       0.00045200153052082546,
+       0.0955259026323396
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5089285714285714,
+      "interval": [
+       0.5,
+       0.5267857142857143
+      ]
+     }
+    }
+   }
+  },
+  "one microRNA, stomach": {
+   "all": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 6,
+      "total": 123,
+      "share": 0.04878048780487805,
+      "interval": [
+       0.01810941215296835,
+       0.10315189015943498
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 596,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006170280208433352
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.524390243902439,
+      "interval": [
+       0.508130081300813,
+       0.5447154471544715
+      ]
+     }
+    },
+    "201504": {
+     "-20 C": {
+      "called_cancer": 1,
+      "total": 20,
+      "share": 0.05,
+      "interval": [
+       0.0012650894979498038,
+       0.24873276277202777
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 62,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.057762634429290936
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.525,
+      "interval": [
+       0.5,
+       0.575
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 1,
+      "total": 129,
+      "share": 0.007751937984496124,
+      "interval": [
+       0.0001962428192559853,
+       0.04243342506529924
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5038759689922481,
+      "interval": [
+       0.5,
+       0.5116279069767442
+      ]
+     }
+    },
+    "201506": {
+     "-20 C": {
+      "called_cancer": 1,
+      "total": 38,
+      "share": 0.02631578947368421,
+      "interval": [
+       0.0006660362042023656,
+       0.13809902979242006
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 86,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.04198701530414447
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5131578947368421,
+      "interval": [
+       0.5,
+       0.5394736842105263
+      ]
+     }
+    },
+    "201612": {
+     "-20 C": {
+      "called_cancer": 15,
+      "total": 28,
+      "share": 0.5357142857142857,
+      "interval": [
+       0.33869907611460004,
+       0.7248914397034039
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 581,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.006329076593516292
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.7678571428571429,
+      "interval": [
+       0.6785714285714286,
+       0.8571428571428571
+      ]
+     }
+    }
+   },
+   "without the own series": {
+    "201503": {
+     "-20 C": {
+      "called_cancer": 4,
+      "total": 65,
+      "share": 0.06153846153846154,
+      "interval": [
+       0.017019971183020344,
+       0.15013340067050893
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 121,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.030026577222757825
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5307692307692308,
+      "interval": [
+       0.5076923076923077,
+       0.5615384615384615
+      ]
+     }
+    },
+    "201505": {
+     "-20 C": {
+      "called_cancer": 1,
+      "total": 56,
+      "share": 0.017857142857142856,
+      "interval": [
+       0.00045200153052082546,
+       0.0955259026323396
+      ],
+      "left_out_blank": 0
+     },
+     "-80 C": {
+      "called_cancer": 0,
+      "total": 158,
+      "share": 0.0,
+      "interval": [
+       0.0,
+       0.023076897989719514
+      ],
+      "left_out_blank": 0
+     },
+     "auc_of_route": {
+      "auc": 0.5089285714285714,
+      "interval": [
+       0.5,
+       0.5267857142857143
+      ]
+     }
+    }
+   }
+  }
+ }
+}

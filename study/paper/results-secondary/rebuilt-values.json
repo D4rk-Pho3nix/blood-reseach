@@ -1,0 +1,116 @@
+{
+ "thirteen cancer types": {
+  "forward": {
+   "cancers": {
+    "called_cancer": 9823,
+    "total": 9921,
+    "share": 0.9901219635117428,
+    "interval": [
+     0.9879748613239347,
+     0.9919734621712092
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_hospital": {
+    "called_cancer": 558,
+    "total": 568,
+    "share": 0.9823943661971831,
+    "interval": [
+     0.9678615431953879,
+     0.9915259436418498
+    ],
+    "left_out_blank": 0
+   },
+   "outside": {
+    "called_cancer": 17,
+    "total": 4541,
+    "share": 0.003743668795419511,
+    "interval": [
+     0.002182291140084074,
+     0.005987231404318574
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "reverse": {
+   "cancers": {
+    "called_cancer": 3,
+    "total": 263,
+    "share": 0.011406844106463879,
+    "interval": [
+     0.0023585714100301386,
+     0.03297187642827524
+    ],
+    "left_out_blank": 0
+   },
+   "healthy": {
+    "called_cancer": 0,
+    "total": 122,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.029784160061428706
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "reading": "the shape of the value distribution does not explain the missed cancers"
+ },
+ "rebuilt four-microRNA model": {
+  "forward": {
+   "cancers": {
+    "called_cancer": 7537,
+    "total": 9921,
+    "share": 0.7597016429795383,
+    "interval": [
+     0.7511682199309635,
+     0.7680823582618256
+    ],
+    "left_out_blank": 0
+   },
+   "cancer_hospital": {
+    "called_cancer": 22,
+    "total": 568,
+    "share": 0.03873239436619718,
+    "interval": [
+     0.024429756651405163,
+     0.0580560675262583
+    ],
+    "left_out_blank": 0
+   },
+   "outside": {
+    "called_cancer": 25,
+    "total": 4541,
+    "share": 0.005505395287381634,
+    "interval": [
+     0.0035658759762815786,
+     0.008116391772724033
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "reverse": {
+   "cancers": {
+    "called_cancer": 0,
+    "total": 263,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.013928249364834654
+    ],
+    "left_out_blank": 0
+   },
+   "healthy": {
+    "called_cancer": 0,
+    "total": 122,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.029784160061428706
+    ],
+    "left_out_blank": 0
+   }
+  },
+  "reading": "the shape of the value distribution does not explain the missed cancers"
+ }
+}

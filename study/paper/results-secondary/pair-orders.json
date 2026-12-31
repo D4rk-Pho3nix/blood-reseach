@@ -1,0 +1,632 @@
+{
+ "all": {
+  "breast_cancer_minus20": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 1188,
+    "total": 1205,
+    "share": 0.9858921161825727,
+    "interval": [
+     0.9775077332806038,
+     0.9917607343242036
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 1119,
+    "total": 1205,
+    "share": 0.9286307053941909,
+    "interval": [
+     0.912607581360375,
+     0.9425206744236888
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 1193,
+    "total": 1205,
+    "share": 0.9900414937759336,
+    "interval": [
+     0.9826691679663521,
+     0.9948440065842223
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 1167,
+    "total": 1205,
+    "share": 0.9684647302904564,
+    "interval": [
+     0.9569705948784755,
+     0.9775891142647339
+    ]
+   }
+  },
+  "breast_cancer_minus80": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 2,
+    "total": 74,
+    "share": 0.02702702702702703,
+    "interval": [
+     0.003290022718106618,
+     0.09424433948451921
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   }
+  },
+  "benign_breast_minus20": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 53,
+    "total": 54,
+    "share": 0.9814814814814815,
+    "interval": [
+     0.9010848404921488,
+     0.999531261596182
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 47,
+    "total": 54,
+    "share": 0.8703703703703703,
+    "interval": [
+     0.7509878075966819,
+     0.946257009311479
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 53,
+    "total": 54,
+    "share": 0.9814814814814815,
+    "interval": [
+     0.9010848404921488,
+     0.999531261596182
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 52,
+    "total": 54,
+    "share": 0.9629629629629629,
+    "interval": [
+     0.8725282277690526,
+     0.9954827437055395
+    ]
+   }
+  },
+  "prostate_disease_minus80": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 26,
+    "total": 93,
+    "share": 0.27956989247311825,
+    "interval": [
+     0.19143491714702338,
+     0.3822257499998775
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   }
+  }
+ },
+ "unseen in training": {
+  "breast_cancer_minus20": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 651,
+    "total": 660,
+    "share": 0.9863636363636363,
+    "interval": [
+     0.9742723325142855,
+     0.9937461341423438
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 578,
+    "total": 660,
+    "share": 0.8757575757575757,
+    "interval": [
+     0.8481434095388333,
+     0.8999543754519638
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 653,
+    "total": 660,
+    "share": 0.9893939393939394,
+    "interval": [
+     0.978270180270426,
+     0.9957254774460632
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 627,
+    "total": 660,
+    "share": 0.95,
+    "interval": [
+     0.9304950448141159,
+     0.9653358267917588
+    ]
+   }
+  },
+  "breast_cancer_minus80": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 2,
+    "total": 74,
+    "share": 0.02702702702702703,
+    "interval": [
+     0.003290022718106618,
+     0.09424433948451921
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 0,
+    "total": 74,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.04862761623798953
+    ]
+   }
+  },
+  "benign_breast_minus20": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 13,
+    "total": 13,
+    "share": 1.0,
+    "interval": [
+     0.752947361999529,
+     1.0
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 6,
+    "total": 13,
+    "share": 0.46153846153846156,
+    "interval": [
+     0.19223244180128798,
+     0.7486545177296964
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 12,
+    "total": 13,
+    "share": 0.9230769230769231,
+    "interval": [
+     0.6397025647321225,
+     0.9980543715026533
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 12,
+    "total": 13,
+    "share": 0.9230769230769231,
+    "interval": [
+     0.6397025647321225,
+     0.9980543715026533
+    ]
+   }
+  },
+  "prostate_disease_minus80": {
+   "hsa-miR-4258 > hsa-miR-4730": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   },
+   "hsa-miR-663a > hsa-miR-1228-5p": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   },
+   "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+    "called_cancer": 26,
+    "total": 93,
+    "share": 0.27956989247311825,
+    "interval": [
+     0.19143491714702338,
+     0.3822257499998775
+    ]
+   },
+   "hsa-miR-1469 > hsa-miR-1268a": {
+    "called_cancer": 0,
+    "total": 93,
+    "share": 0.0,
+    "interval": [
+     0.0,
+     0.0388889985342758
+    ]
+   }
+  }
+ },
+ "benign, September 2014": {
+  "miRBiT": {
+   "called_cancer": 8,
+   "total": 8,
+   "share": 1.0,
+   "interval": [
+    0.6305833524471807,
+    1.0
+   ],
+   "left_out_blank": 0
+  },
+  "Breast 2016": {
+   "called_cancer": 8,
+   "total": 8,
+   "share": 1.0,
+   "interval": [
+    0.6305833524471807,
+    1.0
+   ],
+   "left_out_blank": 0
+  },
+  "days": [
+   "20140903"
+  ],
+  "slides": [
+   "SH41T15",
+   "SH41T16",
+   "SH41T18"
+  ],
+  "also_in_GSE211692": 0
+ },
+ "benign, September 2014, other models": {
+  "thirteen cancers": {
+   "called_cancer": 7,
+   "total": 8,
+   "share": 0.875,
+   "interval": [
+    0.47349032912479344,
+    0.9968402764687481
+   ],
+   "left_out_blank": 0
+  },
+  "rebuilt": {
+   "called_cancer": 0,
+   "total": 8,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.3694166475528192
+   ],
+   "left_out_blank": 0
+  },
+  "four pairs, oesophagus": {
+   "called_cancer": 0,
+   "total": 8,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.3694166475528192
+   ],
+   "left_out_blank": 0
+  },
+  "prostate": {
+   "called_cancer": 0,
+   "total": 8,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.3694166475528192
+   ],
+   "left_out_blank": 0
+  },
+  "five pairs, glioma": {
+   "called_cancer": 5,
+   "total": 8,
+   "share": 0.625,
+   "interval": [
+    0.2448632163665516,
+    0.9147665858627465
+   ],
+   "left_out_blank": 0
+  },
+  "five pairs, glioma, strict reading": {
+   "called_cancer": 8,
+   "total": 8,
+   "share": 1.0,
+   "interval": [
+    0.6305833524471807,
+    1.0
+   ],
+   "left_out_blank": 0
+  },
+  "thirteen pairs, ovary": {
+   "called_cancer": 0,
+   "total": 8,
+   "share": 0.0,
+   "interval": [
+    0.0,
+    0.3694166475528192
+   ],
+   "left_out_blank": 0
+  },
+  "one microRNA, stomach": {
+   "called_cancer": 3,
+   "total": 8,
+   "share": 0.375,
+   "interval": [
+    0.08523341413725354,
+    0.7551367836334484
+   ],
+   "left_out_blank": 0
+  }
+ },
+ "AUC of the votes without one pair, unseen": {
+  "none": {
+   "auc": 0.7245920745920746,
+   "interval": [
+    0.6034921328671329,
+    0.8495046620046618
+   ]
+  },
+  "hsa-miR-4258 > hsa-miR-4730": {
+   "auc": 0.7291375291375292,
+   "interval": [
+    0.6083289627039626,
+    0.8544463869463869
+   ]
+  },
+  "hsa-miR-663a > hsa-miR-1228-5p": {
+   "auc": 0.5423659673659673,
+   "interval": [
+    0.4621212121212121,
+    0.6556570512820513
+   ]
+  },
+  "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+   "auc": 0.7237179487179487,
+   "interval": [
+    0.6043691724941724,
+    0.8458333333333332
+   ]
+  },
+  "hsa-miR-1469 > hsa-miR-1268a": {
+   "auc": 0.7018648018648018,
+   "interval": [
+    0.5707808857808858,
+    0.8330492424242424
+   ]
+  }
+ },
+ "unseen by scan day": {
+  "3 September 2014": {
+   "cancers": {
+    "hsa-miR-4258 > hsa-miR-4730": {
+     "called_cancer": 10,
+     "total": 10,
+     "share": 1.0,
+     "interval": [
+      0.6915028921812392,
+      1.0
+     ]
+    },
+    "hsa-miR-663a > hsa-miR-1228-5p": {
+     "called_cancer": 6,
+     "total": 10,
+     "share": 0.6,
+     "interval": [
+      0.26237807660694507,
+      0.8784477418801728
+     ]
+    },
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+     "called_cancer": 10,
+     "total": 10,
+     "share": 1.0,
+     "interval": [
+      0.6915028921812392,
+      1.0
+     ]
+    },
+    "hsa-miR-1469 > hsa-miR-1268a": {
+     "called_cancer": 10,
+     "total": 10,
+     "share": 1.0,
+     "interval": [
+      0.6915028921812392,
+      1.0
+     ]
+    }
+   },
+   "benign": {
+    "hsa-miR-4258 > hsa-miR-4730": {
+     "called_cancer": 8,
+     "total": 8,
+     "share": 1.0,
+     "interval": [
+      0.6305833524471807,
+      1.0
+     ]
+    },
+    "hsa-miR-663a > hsa-miR-1228-5p": {
+     "called_cancer": 1,
+     "total": 8,
+     "share": 0.125,
+     "interval": [
+      0.0031597235312519063,
+      0.5265096708752065
+     ]
+    },
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+     "called_cancer": 7,
+     "total": 8,
+     "share": 0.875,
+     "interval": [
+      0.47349032912479344,
+      0.9968402764687481
+     ]
+    },
+    "hsa-miR-1469 > hsa-miR-1268a": {
+     "called_cancer": 8,
+     "total": 8,
+     "share": 1.0,
+     "interval": [
+      0.6305833524471807,
+      1.0
+     ]
+    }
+   },
+   "auc": {
+    "auc": 0.7625,
+    "interval": [
+     0.56875,
+     0.9125
+    ]
+   }
+  },
+  "other days": {
+   "cancers": {
+    "hsa-miR-4258 > hsa-miR-4730": {
+     "called_cancer": 641,
+     "total": 650,
+     "share": 0.9861538461538462,
+     "interval": [
+      0.973878994279647,
+      0.9936496309482392
+     ]
+    },
+    "hsa-miR-663a > hsa-miR-1228-5p": {
+     "called_cancer": 572,
+     "total": 650,
+     "share": 0.88,
+     "interval": [
+      0.852508943940256,
+      0.9039790991090807
+     ]
+    },
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+     "called_cancer": 643,
+     "total": 650,
+     "share": 0.9892307692307692,
+     "interval": [
+      0.9779377897985841,
+      0.9956595533778588
+     ]
+    },
+    "hsa-miR-1469 > hsa-miR-1268a": {
+     "called_cancer": 617,
+     "total": 650,
+     "share": 0.9492307692307692,
+     "interval": [
+      0.9294369477138041,
+      0.9647986099734418
+     ]
+    }
+   },
+   "benign": {
+    "hsa-miR-4258 > hsa-miR-4730": {
+     "called_cancer": 5,
+     "total": 5,
+     "share": 1.0,
+     "interval": [
+      0.4781762498950185,
+      1.0
+     ]
+    },
+    "hsa-miR-663a > hsa-miR-1228-5p": {
+     "called_cancer": 5,
+     "total": 5,
+     "share": 1.0,
+     "interval": [
+      0.4781762498950185,
+      1.0
+     ]
+    },
+    "hsa-miR-6787-5p > hsa-miR-6800-5p": {
+     "called_cancer": 5,
+     "total": 5,
+     "share": 1.0,
+     "interval": [
+      0.4781762498950185,
+      1.0
+     ]
+    },
+    "hsa-miR-1469 > hsa-miR-1268a": {
+     "called_cancer": 4,
+     "total": 5,
+     "share": 0.8,
+     "interval": [
+      0.2835820638819105,
+      0.9949492366205319
+     ]
+    }
+   },
+   "auc": {
+    "auc": 0.5229230769230769,
+    "interval": [
+     0.4169230769230769,
+     0.7167923076923075
+    ]
+   }
+  }
+ }
+}

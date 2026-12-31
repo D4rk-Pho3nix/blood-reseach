@@ -4,7 +4,8 @@
   "with_a_cancer_free_label": 8873,
   "without_chip_code": 282,
   "also_cancer_or_mixed_label": 29,
-  "only_in_series_outside_the_audit": 2049,
+  "cancer_and_benign_under_one_label": 93,
+  "only_in_series_outside_the_audit": 1956,
   "audited": 6513,
   "audited_by_source": {
    "Yokohama": 1972,
@@ -206,6 +207,28 @@
      0.9783084274904522
     ]
    }
+  }
+ },
+ "benign patients and the model for 13 cancer types": {
+  "in the datasets": {
+   "called_cancer": 465,
+   "total": 486,
+   "share": 0.9567901234567902,
+   "interval": [
+    0.9347054519465464,
+    0.9730565929119102
+   ],
+   "left_out_blank": 0
+  },
+  "outside them": {
+   "called_cancer": 78,
+   "total": 82,
+   "share": 0.9512195121951219,
+   "interval": [
+    0.8797882377855503,
+    0.9865509663471719
+   ],
+   "left_out_blank": 0
   }
  },
  "datasets": {
